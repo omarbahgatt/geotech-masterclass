@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b1220'/%3E%3Crect x='6' y='9' width='20' height='5' fill='%236b5233'/%3E%3Crect x='6' y='14' width='20' height='6' fill='%234a3a28'/%3E%3Crect x='6' y='20' width='20' height='5' fill='%23394656'/%3E%3Crect x='14.5' y='5' width='3' height='22' fill='%23f5b041'/%3E%3C/svg%3E">
+<title>Capstone project · Geotechnical Engineering Masterclass</title><meta name="theme-color" content="#070c14"><meta name="description" content="Geotechnical Engineering Masterclass: 172 geotechnical methods with lectures, equations, calculators and cited worked examples.">
+<link rel="stylesheet" href="assets/katex/katex.min.css"><link rel="stylesheet" href="assets/style.css">
+</head><body>
+<header class="topbar"><button class="menu-btn" aria-label="Menu">☰</button>
+<a class="brand" href="index.html"><span class="logo">⛰</span><span><small>Masterclass</small><span class="full">Geotechnical Engineering</span></span></a>
+<div class="search-wrap"><input id="search" type="search" placeholder="Search lessons, methods, symbols…  (press /)" aria-label="Search"><div class="search-results"></div></div>
+<div class="toplinks"><a href="formulas.html">Formulas</a><a href="glossary.html">Glossary</a><a href="references.html">References</a></div></header>
+<div class="layout"><nav class="sidebar" aria-label="Course navigation">
+<h4>Course</h4>
+<div><a href="index.html" class=""><span class="num">⌂</span>Overview</a></div>
+<h4>Modules</h4>
+<div><a href="module-00.html" class="" data-module="M00"><span class="num">0</span><span>Orientation: the toolkit</span><span class="tick">✓</span></a></div>
+<div><a href="module-01.html" class="" data-module="M01"><span class="num">1</span><span>Site investigation and data capture</span><span class="tick">✓</span></a></div>
+<div><a href="module-02.html" class="" data-module="M02"><span class="num">2</span><span>Soil classification and index properties</span><span class="tick">✓</span></a></div>
+<div><a href="module-03.html" class="" data-module="M03"><span class="num">3</span><span>Effective stress and stresses in soil</span><span class="tick">✓</span></a></div>
+<div><a href="module-04.html" class="" data-module="M04"><span class="num">4</span><span>Permeability and seepage</span><span class="tick">✓</span></a></div>
+<div><a href="module-05.html" class="" data-module="M05"><span class="num">5</span><span>Consolidation and settlement</span><span class="tick">✓</span></a></div>
+<div><a href="module-06.html" class="" data-module="M06"><span class="num">6</span><span>Shear strength and critical state</span><span class="tick">✓</span></a></div>
+<div><a href="module-07.html" class="" data-module="M07"><span class="num">7</span><span>Bearing capacity and shallow foundations</span><span class="tick">✓</span></a></div>
+<div><a href="module-08.html" class="" data-module="M08"><span class="num">8</span><span>Deep foundations</span><span class="tick">✓</span></a></div>
+<div><a href="module-09.html" class="" data-module="M09"><span class="num">9</span><span>Earth pressure and retaining structures</span><span class="tick">✓</span></a></div>
+<div><a href="module-10.html" class="" data-module="M10"><span class="num">10</span><span>Slope stability</span><span class="tick">✓</span></a></div>
+<div><a href="module-11.html" class="" data-module="M11"><span class="num">11</span><span>Compaction and ground improvement</span><span class="tick">✓</span></a></div>
+<div><a href="module-12.html" class="" data-module="M12"><span class="num">12</span><span>Rock mechanics and rock mass classification</span><span class="tick">✓</span></a></div>
+<div><a href="module-13.html" class="" data-module="M13"><span class="num">13</span><span>Earthquake geotechnics</span><span class="tick">✓</span></a></div>
+<div><a href="module-14.html" class="" data-module="M14"><span class="num">14</span><span>Numerical modelling</span><span class="tick">✓</span></a></div>
+<div><a href="module-15.html" class="" data-module="M15"><span class="num">15</span><span>Difficult ground and foundation damage</span><span class="tick">✓</span></a></div>
+<div><a href="module-16.html" class="" data-module="M16"><span class="num">16</span><span>Design codes and reporting</span><span class="tick">✓</span></a></div>
+<div><a href="module-17.html" class="" data-module="M17"><span class="num">17</span><span>Offshore geotechnics</span><span class="tick">✓</span></a></div>
+<div><a href="capstone.html" class="active" data-module="CAP"><span class="num">★</span><span>Capstone project</span><span class="tick">✓</span></a></div>
+<h4>Reference</h4>
+<div><a href="architecture.html" class=""><span class="num">›</span>How the agentic tool works</a></div>
+<div><a href="calculators.html" class=""><span class="num">›</span>All calculators</a></div>
+<div><a href="formulas.html" class=""><span class="num">›</span>Formula sheet</a></div>
+<div><a href="glossary.html" class=""><span class="num">›</span>Glossary</a></div>
+<div><a href="references.html" class=""><span class="num">›</span>References</a></div>
+<div><a href="search.html" class=""><span class="num">›</span>Search</a></div>
+</nav>
+<main class="content"><div class="crumbs"><a href="index.html">Masterclass</a> › Capstone</div><div class="ep-head"><div><div class="epno">Capstone · 5:09</div><h1>Capstone project</h1></div></div>
+<section class="player-wrap" data-video="capstone">
+<div class="player"><video controls preload="metadata" playsinline poster="videos/capstone.jpg">
+<source src="videos/capstone.mp4" type="video/mp4"><track kind="captions" src="videos/capstone.vtt" srclang="en" label="English" default><track kind="chapters" src="videos/capstone.chapters.vtt" srclang="en" label="Chapters"></video>
+<div class="endcard" data-next="architecture.html" data-next-title="How the agentic tool works" data-next-video=""><small>Up next</small><b>How the agentic tool works</b><a class="btn big" href="architecture.html">Next lesson →</a></div></div>
+<aside class="chapters"><div class="ch-head"><span>Chapters</span><span>5:09</span></div><ol><li data-t="0.0"><span class="tm">0:00</span><a href="#l-cap">Capstone overview</a></li><li data-t="19.75"><span class="tm">0:20</span><a href="#l-cap">Step 1 · Capture</a></li></ol>
+<div class="player-tools"><label>Speed <select class="speed"><option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="1.75">1.75×</option><option value="2">2×</option></select></label>
+<button class="btn ghost cc-toggle" type="button">CC on</button><a class="btn ghost" href="videos/capstone.mp4" download>MP4 · 8 MB</a>
+<a class="btn" href="architecture.html">Next →</a></div></aside></section>
+<div class="watchbar"><div class="bar watch"><i></i></div><span>0% watched</span><span class="small">· keys: k play/pause, j/l ±10 s · captions and transcript from the narration script</span></div>
+<section class="lesson" id="l-cap"><div class="lesson-head"><h2>AGS4 data → ground model → analyses → GIR</h2><label class="done-toggle"><input type="checkbox" class="lesson-done" data-lesson="CAP-1"> Mark complete</label></div>
+<p class="lead">AGS4 data → ground model → foundation, wall and slope analyses → GIR with citations</p>
+<p>Work through the full agent pipeline on one site. Each step uses methods from earlier modules; every number in your report must come from the engine or a cited source page.</p>
+<div class="diagram"><svg viewBox="0 0 1000 676" role="img" aria-label="AGS4 groups to ground model to methods to report">
+<defs><marker id="ar2" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0b6e4f"/></marker></defs>
+<style>.g{fill:#e7f4ee;stroke:#0b6e4f}.gm{fill:#fff;stroke:#0b6e4f;stroke-width:2}.tx{font:12.5px system-ui;fill:#1b2430}.hx{font:700 14px system-ui;fill:#0f2a22}.ln{stroke:#9fcdb8;stroke-width:1.4;fill:none}.la{stroke:#0b6e4f;stroke-width:2.2;fill:none;marker-end:url(#ar2)}</style>
+<text class="hx" x="20" y="24">AGS4 group</text><text class="hx" x="330" y="24">Ground model</text><text class="hx" x="560" y="24">Feeds methods</text><text class="hx" x="880" y="24">Report</text>
+<rect class="g" x="20" y="40" width="250" height="34" rx="7"/><text class="tx" x="30" y="62"><tspan font-weight="700">PROJ</tspan> · project</text>
+<path class="ln" d="M270,57 C 300,57 300,348.0 320,348.0"/>
+<path class="ln" d="M500,348.0 C 530,348.0 530,57 550,57"/><text class="tx" x="556" y="62">report header</text>
+<path class="ln" d="M800,57 C 840,57 830,348.0 866,348.0"/>
+<rect class="g" x="20" y="84" width="250" height="34" rx="7"/><text class="tx" x="30" y="106"><tspan font-weight="700">LOCA</tspan> · holes: location and ground …</text>
+<path class="ln" d="M270,101 C 300,101 300,348.0 320,348.0"/>
+<path class="ln" d="M500,348.0 C 530,348.0 530,101 550,101"/><text class="tx" x="556" y="106">boring plan, cross sections</text>
+<path class="ln" d="M800,101 C 840,101 830,348.0 866,348.0"/>
+<rect class="g" x="20" y="128" width="250" height="34" rx="7"/><text class="tx" x="30" y="150"><tspan font-weight="700">GEOL</tspan> · stratum descriptions and …</text>
+<path class="ln" d="M270,145 C 300,145 300,348.0 320,348.0"/>
+<path class="ln" d="M500,348.0 C 530,348.0 530,145 550,145"/><text class="tx" x="556" y="150">ground model</text>
+<path class="ln" d="M800,145 C 840,145 830,348.0 866,348.0"/>
+<rect class="g" x="20" y="172" width="250" height="34" rx="7"/><text class="tx" x="30" y="194"><tspan font-weight="700">SAMP</tspan> · samples</text>
+<path class="ln" d="M270,189 C 300,189 300,348.0 320,348.0"/>
+<path class="ln" d="M500,348.0 C 530,348.0 530,189 550,189"/><text class="tx" x="556" y="194">QA</text>
+<path class="ln" d="M800,189 C 840,189 830,348.0 866,348.0"/>
+<rect class="g" x="20" y="216" width="250" height="34" rx="7"/><text class="tx" x="30" y="238"><tspan font-weight="700">ISPT</tspan> · SPT N-values</text>
+<path class="ln" d="M270,233 C 300,233 300,348.0 320,348.0"/>
+<path class="ln" d="M500,348.0 C 530,348.0 530,233 550,233"/><text class="tx" x="556" y="238">si.spt_*, bc.*, settle.hough_granular</text>
+<path class="ln" d="M800,233 C 840,233 830,348.0 866,348.0"/>
+<rect class="g" x="20" y="260" width="250" height="34" rx="7"/><text class="tx" x="30" y="282"><tspan font-weight="700">SCPT / SCPG</tspan> · CPT data</text>
+<path class="ln" d="M270,277 C 300,277 300,348.0 320,348.0"/>
+<path class="ln" d="M500,348.0 C 530,348.0 530,277 550,277"/><text class="tx" x="556" y="282">si.cpt_correlations …</text>
+<path class="ln" d="M800,277 C 840,277 830,348.0 866,348.0"/>
+<rect class="g" x="20" y="304" width="250" height="34" rx="7"/><text class="tx" x="30" y="326"><tspan font-weight="700">GRAT</tspan> · grading</text>
+<path class="ln" d="M270,321 C 300,321 300,348.0 320,348.0"/>
+<path class="ln" d="M500,348.0 C 530,348.0 530,321 550,321"/><text class="tx" x="556" y="326">index.gradation_coefficients …</text>
+<path class="ln" d="M800,321 C 840,321 830,348.0 866,348.0"/>
+<rect class="g" x="20" y="348" width="250" height="34" rx="7"/><text class="tx" x="30" y="370"><tspan font-weight="700">LLPL</tspan> · Atterberg limits</text>
+<path class="ln" d="M270,365 C 300,365 300,348.0 320,348.0"/>
+<path class="ln" d="M500,348.0 C 530,348.0 530,365 550,365"/><text class="tx" x="556" y="370">index.consistency_indices</text>
+<path class="ln" d="M800,365 C 840,365 830,348.0 866,348.0"/>
+<rect class="g" x="20" y="392" width="250" height="34" rx="7"/><text class="tx" x="30" y="414"><tspan font-weight="700">LNMC</tspan> · water content</text>
+<path class="ln" d="M270,409 C 300,409 300,348.0 320,348.0"/>
+<path class="ln" d="M500,348.0 C 530,348.0 530,409 550,409"/><text class="tx" x="556" y="414">phase relations</text>
+<path class="ln" d="M800,409 C 840,409 830,348.0 866,348.0"/>
+<rect class="g" x="20" y="436" width="250" height="34" rx="7"/><text class="tx" x="30" y="458"><tspan font-weight="700">TRIG / TRET</tspan> · triaxial tests</text>
+<path class="ln" d="M270,453 C 300,453 300,348.0 320,348.0"/>
+<path class="ln" d="M500,348.0 C 530,348.0 530,453 550,453"/><text class="tx" x="556" y="458">shear.*</text>
+<path class="ln" d="M800,453 C 840,453 830,348.0 866,348.0"/>
+<rect class="g" x="20" y="480" width="250" height="34" rx="7"/><text class="tx" x="30" y="502"><tspan font-weight="700">CONG / CONS</tspan> · oedometer tests</text>
+<path class="ln" d="M270,497 C 300,497 300,348.0 320,348.0"/>
+<path class="ln" d="M500,348.0 C 530,348.0 530,497 550,497"/><text class="tx" x="556" y="502">settle.*, consol.*</text>
+<path class="ln" d="M800,497 C 840,497 830,348.0 866,348.0"/>
+<rect class="g" x="20" y="524" width="250" height="34" rx="7"/><text class="tx" x="30" y="546"><tspan font-weight="700">RDEN</tspan> · density</text>
+<path class="ln" d="M270,541 C 300,541 300,348.0 320,348.0"/>
+<path class="ln" d="M500,348.0 C 530,348.0 530,541 550,541"/><text class="tx" x="556" y="546">index properties</text>
+<path class="ln" d="M800,541 C 840,541 830,348.0 866,348.0"/>
+<rect class="g" x="20" y="568" width="250" height="34" rx="7"/><text class="tx" x="30" y="590"><tspan font-weight="700">CORE</tspan> · core recovery and RQD</text>
+<path class="ln" d="M270,585 C 300,585 300,348.0 320,348.0"/>
+<path class="ln" d="M500,348.0 C 530,348.0 530,585 550,585"/><text class="tx" x="556" y="590">si.core_recovery_rqd, rock.*</text>
+<path class="ln" d="M800,585 C 840,585 830,348.0 866,348.0"/>
+<rect class="g" x="20" y="612" width="250" height="34" rx="7"/><text class="tx" x="30" y="634"><tspan font-weight="700">MONG / MOND</tspan> · piezometers</text>
+<path class="ln" d="M270,629 C 300,629 300,348.0 320,348.0"/>
+<path class="ln" d="M500,348.0 C 530,348.0 530,629 550,629"/><text class="tx" x="556" y="634">groundwater level</text>
+<path class="ln" d="M800,629 C 840,629 830,348.0 866,348.0"/>
+<rect class="gm" x="320" y="298.0" width="180" height="100" rx="12"/><text class="hx" x="334" y="328.0">Ground model</text><text class="tx" x="334" y="350.0">strata · GWL · parameter</text><text class="tx" x="334" y="368.0">sets with provenance</text>
+<rect class="gm" x="870" y="298.0" width="115" height="100" rx="12"/><text class="hx" x="882" y="328.0">GIR / GDR</text><text class="tx" x="882" y="350.0">calc sheets</text><text class="tx" x="882" y="368.0">citations</text>
+</svg></div>
+<h3>Steps</h3><ol>
+<li><b>Capture.</b> Read the AGS4 groups below into typed records; flag values outside the method input ranges (<a href="module-01.html">Module 1</a>).</li>
+<li><b>Ground model.</b> Build strata, groundwater and parameter sets with provenance (method id + source + inputs) following <code>ground_model.schema.json</code> (<a href="architecture.html">architecture</a>).</li>
+<li><b>Analyses.</b> Chain the methods as in the typical chains below: foundation, wall and slope checks with a cross-check method for each.</li>
+<li><b>Modelling.</b> Escalate to FEM/LEM where the hand methods do not cover geometry, layering or staging, and verify against the closest hand method (<a href="module-14.html">Module 14</a>).</li>
+<li><b>Report.</b> Fill the GIR template; attach the JSON requests as calculation sheets; list method ids and source pages (<a href="module-16.html">Module 16</a>).</li></ol>
+<h3>Typical method chains (from SKILL_DRAFT.md)</h3><h3>4. Chain methods</h3>
+<ul>
+<li><code>python3 -m geotech chain</code>, with stdin:
+<code>[{&quot;name&quot;: &quot;a&quot;, &quot;method&quot;: id1, &quot;inputs&quot;: {...}}, {&quot;name&quot;: &quot;b&quot;, &quot;method&quot;: id2, &quot;inputs&quot;: {&quot;x&quot;: &quot;$a.&lt;output&gt;&quot;}}]</code>
+<code>$a.out.0</code> indexes into a list output.</li>
+<li>Typical chains:
+<ul>
+<li>SPT → foundation: <a href="module-01.html#m-si-spt_n60"><code>si.spt_n60</code></a> → <a href="module-01.html#m-si-spt_overburden_correction"><code>si.spt_overburden_correction</code></a> → <a href="module-01.html#m-si-spt_friction_angle"><code>si.spt_friction_angle</code></a> → <a href="module-07.html#m-bc-vesic_general"><code>bc.vesic_general</code></a> / <a href="module-07.html#m-bc-meyerhof_general"><code>bc.meyerhof_general</code></a> → <a href="module-05.html#m-settle-hough_granular"><code>settle.hough_granular</code></a>.</li>
+<li>Lab → classification → settlement: <a href="module-02.html#m-index-gradation_coefficients"><code>index.gradation_coefficients</code></a> + <a href="module-02.html#m-index-consistency_indices"><code>index.consistency_indices</code></a> → <a href="module-02.html#m-index-uscs_classify"><code>index.uscs_classify</code></a>; <a href="module-05.html#m-settle-compression_index_correlations"><code>settle.compression_index_correlations</code></a> → <a href="module-05.html#m-settle-primary_consolidation"><code>settle.primary_consolidation</code></a> → <a href="module-05.html#m-consol-degree_of_consolidation"><code>consol.degree_of_consolidation</code></a>.</li>
+<li>Wall: <a href="module-09.html#m-ep-rankine"><code>ep.rankine</code></a> / <a href="module-09.html#m-ep-coulomb_active"><code>ep.coulomb_active</code></a> (+ <a href="module-09.html#m-ep-mononobe_okabe"><code>ep.mononobe_okabe</code></a>) → <a href="module-09.html#m-ep-retaining_wall_stability"><code>ep.retaining_wall_stability</code></a> → <a href="module-07.html#m-bc-vesic_general"><code>bc.vesic_general</code></a> for the toe bearing.</li>
+<li>LRFD footing: <a href="module-16.html#m-codes-aashto_load_combination"><code>codes.aashto_load_combination</code></a> → <a href="module-07.html#m-codes-eccentric_footing_effective_area"><code>codes.eccentric_footing_effective_area</code></a> → <a href="module-07.html#m-bc-vesic_general"><code>bc.vesic_general</code></a> → <a href="module-16.html#m-codes-lrfd_resistance_check"><code>codes.lrfd_resistance_check</code></a>.</li>
+<li>Slope: <a href="module-10.html#m-slope-infinite_slope"><code>slope.infinite_slope</code></a> / <a href="module-10.html#m-slope-taylor_chart"><code>slope.taylor_chart</code></a> screening → <a href="module-10.html#m-slope-bishop_simplified"><code>slope.bishop_simplified</code></a> with a slice table → compare with <a href="module-10.html#m-slope-ordinary_method_of_slices"><code>slope.ordinary_method_of_slices</code></a> and the rigorous <a href="module-10.html#m-slope-spencer"><code>slope.spencer</code></a> / <a href="module-10.html#m-slope-morgenstern_price"><code>slope.morgenstern_price</code></a> (same slice table; slices ordered toe to crest).</li>
+<li>Liquefaction: <a href="module-01.html#m-si-spt_n60"><code>si.spt_n60</code></a> → <a href="module-13.html#m-seismic-csr_seed_idriss"><code>seismic.csr_seed_idriss</code></a> → <a href="module-13.html#m-seismic-liquefaction_spt"><code>seismic.liquefaction_spt</code></a> (or CPT: <a href="module-13.html#m-seismic-liquefaction_cpt"><code>seismic.liquefaction_cpt</code></a>); fines screening with <a href="module-13.html#m-seismic-chinese_criteria"><code>seismic.chinese_criteria</code></a>; seismic slope: <a href="module-13.html#m-seismic-pseudostatic_planar_slope"><code>seismic.pseudostatic_planar_slope</code></a> → <a href="module-13.html#m-seismic-newmark_sliding_block"><code>seismic.newmark_sliding_block</code></a>.</li>
+<li>Piles: <a href="module-08.html#m-pile-layered_static_capacity"><code>pile.layered_static_capacity</code></a> → <a href="module-08.html#m-pile-group_block_capacity_clay"><code>pile.group_block_capacity_clay</code></a> → <a href="module-08.html#m-pile-group_settlement_clay_2to1"><code>pile.group_settlement_clay_2to1</code></a>; driving control with <a href="module-08.html#m-pile-hiley_formula"><code>pile.hiley_formula</code></a> / <a href="module-08.html#m-pile-enr_formula"><code>pile.enr_formula</code></a>; load tests with <a href="module-08.html#m-pile-ec7_load_test_resistance"><code>pile.ec7_load_test_resistance</code></a>; lateral: <a href="module-08.html#m-pile-broms_lateral_clay_long"><code>pile.broms_lateral_clay_long</code></a> for ultimate load, <a href="module-08.html#m-pile-py_soft_clay_matlock"><code>pile.py_soft_clay_matlock</code></a> / <a href="module-08.html#m-pile-py_api_sand"><code>pile.py_api_sand</code></a> springs per depth for a beam-on-springs model (API C1-C3 are chart inputs).</li>
+<li>Rock: <a href="module-12.html#m-rock-rmr89"><code>rock.rmr89</code></a> / <a href="module-12.html#m-rock-q_system"><code>rock.q_system</code></a> → GSI → <a href="module-12.html#m-rock-hb2002_parameters"><code>rock.hb2002_parameters</code></a> → <a href="module-12.html#m-rock-tunnel_weak_rock_duncan_fama"><code>rock.tunnel_weak_rock_duncan_fama</code></a> / <a href="module-12.html#m-rock-tunnel_strain_support_hoek"><code>rock.tunnel_strain_support_hoek</code></a> (required pi) → <a href="module-12.html#m-rock-support_capacity_hoek"><code>rock.support_capacity_hoek</code></a>; joints <a href="module-12.html#m-rock-barton_bandis_joint"><code>rock.barton_bandis_joint</code></a> → <a href="module-12.html#m-rock-plane_failure_hoek_bray"><code>rock.plane_failure_hoek_bray</code></a>; wedges <a href="module-12.html#m-rock-wedge_intersection_kinematics"><code>rock.wedge_intersection_kinematics</code></a> → <a href="module-12.html#m-rock-roof_wedge_support"><code>rock.roof_wedge_support</code></a> (grout via <a href="module-12.html#m-rock-cable_grout_properties"><code>rock.cable_grout_properties</code></a>).</li>
+<li>Rockfall: <a href="module-12.html#m-rock-rhrs_score"><code>rock.rhrs_score</code></a> (prioritise) → <a href="module-12.html#m-rock-rockfall_event_tree"><code>rock.rockfall_event_tree</code></a> (annual fatality risk) → <a href="module-12.html#m-rock-rockfall_impact_energy"><code>rock.rockfall_impact_energy</code></a> (fence check, velocity from a trajectory program).</li>
+<li>Retaining systems: soil nails <a href="module-09.html#m-ep-soil_nail_preliminary"><code>ep.soil_nail_preliminary</code></a> (chart L/H, tmax-s as inputs); MSE <a href="module-09.html#m-ep-mse_geosynthetic_internal"><code>ep.mse_geosynthetic_internal</code></a> → <a href="module-09.html#m-ep-mse_geosynthetic_external"><code>ep.mse_geosynthetic_external</code></a> (or <a href="module-09.html#m-ep-mse_metal_strip_wall"><code>ep.mse_metal_strip_wall</code></a>); cofferdams <a href="module-09.html#m-ep-cellular_cofferdam_tva"><code>ep.cellular_cofferdam_tva</code></a>.</li>
+<li>Offshore: <a href="module-17.html#m-offshore-tbar_ball_strength"><code>offshore.tbar_ball_strength</code></a> → <a href="module-17.html#m-offshore-api_clay_pile"><code>offshore.api_clay_pile</code></a>; <a href="module-17.html#m-offshore-skirt_penetration_clay"><code>offshore.skirt_penetration_clay</code></a> for suction caissons, then <a href="module-17.html#m-offshore-vhm_envelope"><code>offshore.vhm_envelope</code></a> for combined loads; <a href="module-17.html#m-offshore-pipe_embedment_undrained"><code>offshore.pipe_embedment_undrained</code></a> + <a href="module-17.html#m-offshore-pipe_soil_friction_low_stress"><code>offshore.pipe_soil_friction_low_stress</code></a> for pipelines; jack-ups: <a href="module-17.html#m-offshore-spudcan_clay"><code>offshore.spudcan_clay</code></a> / <a href="module-17.html#m-offshore-spudcan_sand"><code>offshore.spudcan_sand</code></a> over depth, <a href="module-17.html#m-offshore-spudcan_punch_through"><code>offshore.spudcan_punch_through</code></a> where sand overlies clay.</li>
+<li>Seismic slopes (slices): <a href="module-13.html#m-seismic-ec8_inertia_forces"><code>seismic.ec8_inertia_forces</code></a> (F_H) → <a href="module-13.html#m-seismic-pseudostatic_ordinary_slices"><code>seismic.pseudostatic_ordinary_slices</code></a>; site screening with <a href="module-13.html#m-seismic-site_period_1d"><code>seismic.site_period_1d</code></a> (<span class="supp-tag">supplementary</span>).</li>
+<li>Soft clay stability strength: <a href="module-06.html#m-shear-mobilized_su_mesri"><code>shear.mobilized_su_mesri</code></a> (0.22 sigma'_p) → <a href="module-10.html#m-slope-bishop_simplified"><code>slope.bishop_simplified</code></a> (TSA); creep with <a href="module-05.html#m-settle-secondary_mesri_ca_cc"><code>settle.secondary_mesri_ca_cc</code></a>.</li>
+</ul>
+</li>
+<li>Cross-check with a second method where one exists: Terzaghi vs Vesic, alpha vs lambda, OMS vs Bishop, Rankine vs Coulomb vs <a href="module-09.html#m-ep-coulomb_trial_wedge"><code>ep.coulomb_trial_wedge</code></a>, <a href="module-05.html#m-consol-wick_drain_time"><code>consol.wick_drain_time</code></a> vs <a href="module-11.html#m-gi-wick_drain_time_simplified"><code>gi.wick_drain_time_simplified</code></a>. Report any spread.</li>
+</ul>
+
+<h3>Chain runner</h3><p>Runs a chain in the browser with the same <code>"$step.output"</code> reference syntax as <code>python3 -m geotech chain</code>. The default chain is the one used in the knowledge-base test <code>tests/test_pipeline_docs.py</code>; replace it with your own site's steps.</p>
+<div class="calc"><textarea id="chain-json" style="width:100%;min-height:220px">[
+ {
+  &quot;name&quot;: &quot;ra&quot;,
+  &quot;method&quot;: &quot;ep.rankine&quot;,
+  &quot;inputs&quot;: {
+   &quot;phi_deg&quot;: 36,
+   &quot;c&quot;: 0,
+   &quot;gamma&quot;: 16,
+   &quot;H_m&quot;: 6
+  }
+ },
+ {
+  &quot;name&quot;: &quot;k0&quot;,
+  &quot;method&quot;: &quot;ep.at_rest&quot;,
+  &quot;inputs&quot;: {
+   &quot;phi_deg&quot;: 30,
+   &quot;OCR&quot;: 2
+  }
+ },
+ {
+  &quot;name&quot;: &quot;a&quot;,
+  &quot;method&quot;: &quot;seep.layered_k&quot;,
+  &quot;inputs&quot;: {
+   &quot;H&quot;: [
+    2,
+    3,
+    4
+   ],
+   &quot;k&quot;: [
+    0.0001,
+    0.032,
+    4.1e-05
+   ]
+  }
+ },
+ {
+  &quot;name&quot;: &quot;b&quot;,
+  &quot;method&quot;: &quot;seep.flow_net&quot;,
+  &quot;inputs&quot;: {
+   &quot;kx&quot;: &quot;$a.kH&quot;,
+   &quot;kz&quot;: &quot;$a.kV&quot;,
+   &quot;H1&quot;: 5,
+   &quot;H2&quot;: 0,
+   &quot;Nf&quot;: 3,
+   &quot;Nd&quot;: 6
+  }
+ }
+]</textarea><div class="actions"><button class="btn small" id="chain-run">Run chain</button></div><div id="chain-out" class="result"></div></div>
+<h3>AGS4 groups</h3><div class="callout supp"><span class="badge supp">Supplementary, not from sources</span> Subset of AGS4 groups/headings used by the geotech agent. AGS4 details are supplementary, not from the supplied sources; verify against the official AGS4 data dictionary before production use.</div><div class="tbl-wrap"><table class=""><tr><th>Group</th><th>Key fields</th><th>Headings (type)</th></tr><tr><td><code>PROJ</code></td><td><code>PROJ_ID</code></td><td><code>PROJ_ID</code> <span class='muted small'>ID</span>, <code>PROJ_NAME</code> <span class='muted small'>X</span>, <code>PROJ_LOC</code> <span class='muted small'>X</span>, <code>PROJ_CLNT</code> <span class='muted small'>X</span>, <code>PROJ_ENG</code> <span class='muted small'>X</span></td></tr><tr><td><code>LOCA</code></td><td><code>LOCA_ID</code></td><td><code>LOCA_ID</code> <span class='muted small'>ID</span>, <code>LOCA_TYPE</code> <span class='muted small'>PA</span>, <code>LOCA_NATE</code> <span class='muted small'>2DP m</span>, <code>LOCA_NATN</code> <span class='muted small'>2DP m</span>, <code>LOCA_GL</code> <span class='muted small'>2DP m</span>, <code>LOCA_FDEP</code> <span class='muted small'>2DP m</span></td></tr><tr><td><code>GEOL</code></td><td><code>LOCA_ID</code>, <code>GEOL_TOP</code>, <code>GEOL_BASE</code></td><td><code>GEOL_TOP</code> <span class='muted small'>2DP m</span>, <code>GEOL_BASE</code> <span class='muted small'>2DP m</span>, <code>GEOL_DESC</code> <span class='muted small'>X</span>, <code>GEOL_LEG</code> <span class='muted small'>PA</span>, <code>GEOL_GEOL</code> <span class='muted small'>PA</span></td></tr><tr><td><code>SAMP</code></td><td><code>LOCA_ID</code>, <code>SAMP_TOP</code>, <code>SAMP_REF</code>, <code>SAMP_TYPE</code>, <code>SAMP_ID</code></td><td><code>SAMP_TOP</code> <span class='muted small'>2DP m</span>, <code>SAMP_TYPE</code> <span class='muted small'>PA</span>, <code>SAMP_REF</code> <span class='muted small'>X</span></td></tr><tr><td><code>ISPT</code></td><td><code>LOCA_ID</code>, <code>ISPT_TOP</code></td><td><code>ISPT_TOP</code> <span class='muted small'>2DP m</span>, <code>ISPT_NVAL</code> <span class='muted small'>0DP</span>, <code>ISPT_ERAT</code> <span class='muted small'>0DP %</span>, <code>ISPT_REP</code> <span class='muted small'>X</span></td></tr><tr><td><code>SCPG</code></td><td><code>LOCA_ID</code>, <code>SCPG_TESN</code></td><td><code>SCPG_TYPE</code> <span class='muted small'>PA</span>, <code>SCPG_CAR</code> <span class='muted small'>2DP</span></td></tr><tr><td><code>SCPT</code></td><td><code>LOCA_ID</code>, <code>SCPG_TESN</code>, <code>SCPT_DPTH</code></td><td><code>SCPT_DPTH</code> <span class='muted small'>2DP m</span>, <code>SCPT_RES</code> <span class='muted small'>2DP MN/m2</span>, <code>SCPT_FRES</code> <span class='muted small'>3DP MN/m2</span>, <code>SCPT_PWP2</code> <span class='muted small'>3DP MN/m2</span></td></tr><tr><td><code>GRAT</code></td><td><code>LOCA_ID</code>, <code>SAMP_TOP</code>, <code>SAMP_REF</code>, <code>SAMP_TYPE</code>, <code>SAMP_ID</code>, <code>SPEC_REF</code>, <code>SPEC_DPTH</code>, <code>GRAT_SIZE</code></td><td><code>GRAT_SIZE</code> <span class='muted small'>3SF mm</span>, <code>GRAT_PERP</code> <span class='muted small'>0DP %</span></td></tr><tr><td><code>LLPL</code></td><td><code>LOCA_ID</code>, <code>SAMP_TOP</code>, <code>SAMP_REF</code>, <code>SAMP_TYPE</code>, <code>SAMP_ID</code>, <code>SPEC_REF</code>, <code>SPEC_DPTH</code></td><td><code>LLPL_LL</code> <span class='muted small'>0DP %</span>, <code>LLPL_PL</code> <span class='muted small'>0DP %</span>, <code>LLPL_PI</code> <span class='muted small'>0DP %</span>, <code>LLPL_425</code> <span class='muted small'>0DP %</span></td></tr><tr><td><code>LNMC</code></td><td><code>LOCA_ID</code>, <code>SAMP_TOP</code>, <code>SAMP_REF</code>, <code>SAMP_TYPE</code>, <code>SAMP_ID</code>, <code>SPEC_REF</code>, <code>SPEC_DPTH</code></td><td><code>LNMC_MC</code> <span class='muted small'>0DP %</span></td></tr><tr><td><code>RDEN</code></td><td><code>LOCA_ID</code>, <code>SAMP_TOP</code>, <code>SAMP_REF</code>, <code>SAMP_TYPE</code>, <code>SAMP_ID</code>, <code>SPEC_REF</code>, <code>SPEC_DPTH</code></td><td><code>RDEN_BDEN</code> <span class='muted small'>2DP Mg/m3</span>, <code>RDEN_DDEN</code> <span class='muted small'>2DP Mg/m3</span>, <code>RDEN_PDEN</code> <span class='muted small'>2DP Mg/m3</span></td></tr><tr><td><code>TRIG</code></td><td><code>LOCA_ID</code>, <code>SAMP_TOP</code>, <code>SAMP_REF</code>, <code>SAMP_TYPE</code>, <code>SAMP_ID</code>, <code>SPEC_REF</code>, <code>SPEC_DPTH</code></td><td><code>TRIG_TYPE</code> <span class='muted small'>PA</span>, <code>TRIG_COH</code> <span class='muted small'>0DP kN/m2</span>, <code>TRIG_PHI</code> <span class='muted small'>0DP deg</span></td></tr><tr><td><code>TRET</code></td><td><code>LOCA_ID</code>, <code>SAMP_TOP</code>, <code>SAMP_REF</code>, <code>SAMP_TYPE</code>, <code>SAMP_ID</code>, <code>SPEC_REF</code>, <code>SPEC_DPTH</code>, <code>TRET_TESN</code></td><td><code>TRET_CELL</code> <span class='muted small'>0DP kN/m2</span>, <code>TRET_DEVF</code> <span class='muted small'>0DP kN/m2</span>, <code>TRET_PWPF</code> <span class='muted small'>0DP kN/m2</span></td></tr><tr><td><code>CONG</code></td><td><code>LOCA_ID</code>, <code>SAMP_TOP</code>, <code>SAMP_REF</code>, <code>SAMP_TYPE</code>, <code>SAMP_ID</code>, <code>SPEC_REF</code>, <code>SPEC_DPTH</code></td><td><code>CONG_TYPE</code> <span class='muted small'>PA</span>, <code>CONG_IVR</code> <span class='muted small'>3DP</span>, <code>CONG_COND</code> <span class='muted small'>X</span></td></tr><tr><td><code>CONS</code></td><td><code>LOCA_ID</code>, <code>SAMP_TOP</code>, <code>SAMP_REF</code>, <code>SAMP_TYPE</code>, <code>SAMP_ID</code>, <code>SPEC_REF</code>, <code>SPEC_DPTH</code>, <code>CONS_INCN</code></td><td><code>CONS_INCF</code> <span class='muted small'>0DP kN/m2</span>, <code>CONS_INCE</code> <span class='muted small'>3DP</span>, <code>CONS_INMV</code> <span class='muted small'>3SF m2/MN</span>, <code>CONS_INCV</code> <span class='muted small'>3SF m2/yr</span></td></tr><tr><td><code>CORE</code></td><td><code>LOCA_ID</code>, <code>CORE_TOP</code>, <code>CORE_BASE</code></td><td><code>CORE_PREC</code> <span class='muted small'>0DP %</span>, <code>CORE_SREC</code> <span class='muted small'>0DP %</span>, <code>CORE_RQD</code> <span class='muted small'>0DP %</span></td></tr><tr><td><code>MONG</code></td><td><code>LOCA_ID</code>, <code>MONG_ID</code></td><td><code>MONG_TYPE</code> <span class='muted small'>PA</span>, <code>MONG_TRZA</code> <span class='muted small'>2DP m</span>, <code>MONG_BRZA</code> <span class='muted small'>2DP m</span></td></tr><tr><td><code>MOND</code></td><td><code>LOCA_ID</code>, <code>MONG_ID</code>, <code>MOND_DTIM</code>, <code>MOND_TYPE</code></td><td><code>MOND_RDNG</code> <span class='muted small'>XN</span>, <code>MOND_UNIT</code> <span class='muted small'>PU</span></td></tr></table></div>
+<h3>Ground model schema</h3><details><summary>schemas/ground_model.schema.json</summary><pre><code>{
+ &quot;$schema&quot;: &quot;https://json-schema.org/draft/2020-12/schema&quot;,
+ &quot;title&quot;: &quot;Geotech agent ground model (supplementary design, not from sources)&quot;,
+ &quot;type&quot;: &quot;object&quot;,
+ &quot;required&quot;: [
+  &quot;project&quot;,
+  &quot;strata&quot;,
+  &quot;groundwater&quot;
+ ],
+ &quot;properties&quot;: {
+  &quot;project&quot;: {
+   &quot;type&quot;: &quot;object&quot;,
+   &quot;properties&quot;: {
+    &quot;id&quot;: {
+     &quot;type&quot;: &quot;string&quot;
+    },
+    &quot;name&quot;: {
+     &quot;type&quot;: &quot;string&quot;
+    },
+    &quot;units&quot;: {
+     &quot;const&quot;: &quot;SI&quot;
+    }
+   }
+  },
+  &quot;locations&quot;: {
+   &quot;type&quot;: &quot;array&quot;,
+   &quot;items&quot;: {
+    &quot;type&quot;: &quot;object&quot;,
+    &quot;properties&quot;: {
+     &quot;id&quot;: {
+      &quot;type&quot;: &quot;string&quot;
+     },
+     &quot;x&quot;: {
+      &quot;type&quot;: &quot;number&quot;
+     },
+     &quot;y&quot;: {
+      &quot;type&quot;: &quot;number&quot;
+     },
+     &quot;ground_level_m&quot;: {
+      &quot;type&quot;: &quot;number&quot;
+     }
+    }
+   }
+  },
+  &quot;strata&quot;: {
+   &quot;type&quot;: &quot;array&quot;,
+   &quot;items&quot;: {
+    &quot;type&quot;: &quot;object&quot;,
+    &quot;required&quot;: [
+     &quot;name&quot;,
+     &quot;top_m&quot;,
+     &quot;base_m&quot;,
+     &quot;parameters&quot;
+    ],
+    &quot;properties&quot;: {
+     &quot;name&quot;: {
+      &quot;type&quot;: &quot;string&quot;
+     },
+     &quot;uscs&quot;: {
+      &quot;type&quot;: &quot;string&quot;
+     },
+     &quot;description&quot;: {
+      &quot;type&quot;: &quot;string&quot;
+     },
+     &quot;top_m&quot;: {
+      &quot;type&quot;: &quot;number&quot;
+     },
+     &quot;base_m&quot;: {
+      &quot;type&quot;: &quot;number&quot;
+     },
+     &quot;parameters&quot;: {
+      &quot;type&quot;: &quot;object&quot;,
+      &quot;additionalProperties&quot;: {
+       &quot;type&quot;: &quot;object&quot;,
+       &quot;required&quot;: [
+        &quot;value&quot;,
+        &quot;unit&quot;
+       ],
+       &quot;properties&quot;: {
+        &quot;value&quot;: {
+         &quot;type&quot;: &quot;number&quot;
+        },
+        &quot;unit&quot;: {
+         &quot;type&quot;: &quot;string&quot;
+        },
+        &quot;basis&quot;: {
+         &quot;enum&quot;: [
+          &quot;measured&quot;,
+          &quot;derived&quot;,
+          &quot;assumed&quot;,
+          &quot;characteristic&quot;,
+          &quot;design&quot;
+         ]
+        },
+        &quot;method&quot;: {
+         &quot;type&quot;: &quot;string&quot;,
+         &quot;description&quot;: &quot;geotech method id that derived it&quot;
+        },
+        &quot;source&quot;: {
+         &quot;type&quot;: &quot;string&quot;,
+         &quot;description&quot;: &quot;source key + PDF page or test reference&quot;
+        },
+        &quot;n_tests&quot;: {
+         &quot;type&quot;: &quot;integer&quot;
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  &quot;groundwater&quot;: {
+   &quot;type&quot;: &quot;object&quot;,
+   &quot;properties&quot;: {
+    &quot;regime&quot;: {
+     &quot;enum&quot;: [
+      &quot;hydrostatic&quot;,
+      &quot;artesian&quot;,
+      &quot;seepage&quot;,
+      &quot;perched&quot;
+     ]
+    },
+    &quot;level_m&quot;: {
+     &quot;type&quot;: &quot;number&quot;
+    },
+    &quot;artesian_head_m&quot;: {
+     &quot;type&quot;: &quot;number&quot;
+    }
+   }
+  },
+  &quot;structures&quot;: {
+   &quot;type&quot;: &quot;array&quot;,
+   &quot;items&quot;: {
+    &quot;type&quot;: &quot;object&quot;,
+    &quot;properties&quot;: {
+     &quot;type&quot;: {
+      &quot;enum&quot;: [
+       &quot;footing&quot;,
+       &quot;raft&quot;,
+       &quot;pile&quot;,
+       &quot;pile_group&quot;,
+       &quot;wall&quot;,
+       &quot;slope&quot;,
+       &quot;excavation&quot;,
+       &quot;embankment&quot;
+      ]
+     },
+     &quot;geometry&quot;: {
+      &quot;type&quot;: &quot;object&quot;
+     },
+     &quot;loads&quot;: {
+      &quot;type&quot;: &quot;object&quot;
+     }
+    }
+   }
+  },
+  &quot;analyses&quot;: {
+   &quot;type&quot;: &quot;array&quot;,
+   &quot;items&quot;: {
+    &quot;type&quot;: &quot;object&quot;,
+    &quot;properties&quot;: {
+     &quot;request&quot;: {
+      &quot;type&quot;: &quot;object&quot;
+     },
+     &quot;result&quot;: {
+      &quot;type&quot;: &quot;object&quot;
+     }
+    }
+   }
+  }
+ }
+}</code></pre></details>
+<h3>GIR template</h3><h1>Geotechnical Interpretative Report - {{project.name}}</h1>
+<blockquote>
+<p>Structure follows the soil exploration report contents of Das PGE7 sec 18.8 (PDF p.667), the factual vs interpretative split of Lancellotta (PDF p.287) and GEC6 report expectations (PDF p.34, 139-144). Section numbering and Eurocode 7 style headings are <span class="supp-tag">supplementary, not from sources</span>.</p>
+</blockquote>
+<h2>1. Introduction and scope of investigation</h2>
+<ul>
+<li>Client, project, purpose; scope and limitations of the investigation (Das item 1, 10).</li>
+</ul>
+<h2>2. Proposed development</h2>
+<ul>
+<li>Description of the structure, loads, levels, tolerable movements (Das item 2; topic 16 serviceability criteria).</li>
+</ul>
+<h2>3. Site description and desk study</h2>
+<ul>
+<li>Location plan; topography, drainage (Das items 3-4); geology from maps; history, mining, made ground, trees (Charles ch.5, ch.7-8).</li>
+</ul>
+<h2>4. Fieldwork and laboratory testing (factual)</h2>
+<ul>
+<li>Borehole/trial pit/CPT locations plan and logs (Das items 5-6; attachments 1-3); in-situ tests; laboratory tests (attachment 4). AGS4 file reference.</li>
+</ul>
+<h2>5. Ground and groundwater conditions</h2>
+<ul>
+<li>Stratigraphy table (from ground model): stratum, depth range, description, USCS.</li>
+<li>Groundwater observations and design levels (Das item 7).</li>
+</ul>
+<h2>6. Derivation of geotechnical parameters</h2>
+<p>For each stratum: table of parameter, measured values, correlation used (<code>method id</code>), characteristic value, source citation.
+{{#each parameters}}| {{stratum}} | {{name}} | {{value}} {{unit}} | <code>{{method}}</code> | {{source}} |{{/each}}</p>
+<h2>7. Geotechnical analyses and recommendations (interpretative)</h2>
+<p>For each analysis run (rendered from <code>geotech run</code> JSON):</p>
+<ul>
+<li><strong>Method:</strong> <code>{{method}}</code> - {{name}}; equation(s) from the method doc.</li>
+<li><strong>Inputs:</strong> table with units. <strong>Results:</strong> table with units. <strong>Warnings:</strong> list.</li>
+<li><strong>Basis:</strong> {{sources}} (source key, PDF pages).
+Subsections as applicable: 7.1 Shallow foundations (bearing, settlement); 7.2 Piles; 7.3 Retaining structures / excavations; 7.4 Slopes; 7.5 Ground improvement; 7.6 Seismic considerations; 7.7 Numerical modelling summary and verification against hand methods.</li>
+<li>Foundation recommendations and alternatives (Das item 8).</li>
+</ul>
+<h2>8. Construction considerations</h2>
+<ul>
+<li>Anticipated construction problems (Das item 9): groundwater control, excavation support, inspection and monitoring (GEC6 ch.10, PDF p.143-154).</li>
+</ul>
+<h2>9. Limitations</h2>
+<h2>Appendices</h2>
+<p>A. Site location plan. B. Exploratory hole location plan. C. Logs. D. Laboratory results. E. Calculation sheets (one per method run, with JSON request). F. Method register: method ids, package version, tests passed.</p>
+
+</section>
+<div class="pager"><a href="module-17.html">← Module 17</a><a class="next" href="architecture.html">How the agentic tool works →</a></div>
+<div class="footer">Generated from the knowledge base <code>/workspace/geotech-kb</code> (methods.json v1, 172 methods) by <code>generate.py</code>. Page numbers are PDF page numbers of the source files. Content not drawn from the sources is labelled <span class="supp-tag">supplementary, not from sources</span>.</div>
+</main></div>
+<script src="assets/data/course-data.js"></script><script src="assets/data/methods-data.js"></script><script src="assets/data/search-index.js"></script>
+<script src="assets/data/videos-data.js"></script><script src="assets/calc.js"></script><script src="assets/app.js"></script><script src="assets/player.js"></script>
+</body></html>
