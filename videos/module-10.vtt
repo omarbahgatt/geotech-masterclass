@@ -1,0 +1,442 @@
+WEBVTT
+
+1
+00:00:00.450 --> 00:00:05.810
+Welcome to episode 10 of the Geotechnical Engineering Masterclass: Slope stability.
+
+2
+00:00:05.760 --> 00:00:09.584
+In this episode we cover 5 lessons: Infinite slopes and
+
+3
+00:00:09.584 --> 00:00:14.242
+seepage; Planar and chart methods; Method of slices; Sliding blocks
+
+4
+00:00:14.242 --> 00:00:19.317
+and stabilisation; Rigorous methods of slices Spencer, Morgenstern-Price.
+
+5
+00:00:20.530 --> 00:00:24.215
+Lesson 10.1: Infinite slopes and seepage.
+
+6
+00:00:24.165 --> 00:00:29.320
+Definitions, translational, rotational, compound, block failures.
+
+7
+00:00:29.320 --> 00:00:31.137
+design FS values.
+
+8
+00:00:31.137 --> 00:00:35.827
+Effect of water: drawdown, seepage, pore pressure ratio ru.
+
+9
+00:00:35.827 --> 00:00:39.114
+Total stress versus effective stress analysis.
+
+10
+00:00:39.114 --> 00:00:43.830
+Methods in this lesson: Infinite slope factor of safety and safe angle.
+
+11
+00:00:45.050 --> 00:00:48.104
+Infinite slope factor of safety and safe angle.
+
+12
+00:00:48.054 --> 00:00:51.224
+Translational failure parallel to a long slope.
+
+13
+00:00:51.224 --> 00:00:54.188
+also safe slope angle for cohesionless soil.
+
+14
+00:00:54.188 --> 00:00:56.353
+The governing equations are on screen.
+
+15
+00:00:56.353 --> 00:01:01.108
+The procedure: Compute normal and shear stress on slip plane with pore pressure.
+
+16
+00:01:01.108 --> 00:01:02.087
+FS.
+
+17
+00:01:02.087 --> 00:01:03.827
+Inverse for safe angle.
+
+18
+00:01:03.827 --> 00:01:08.028
+Key assumption: Infinite slope, seepage parallel to slope.
+
+19
+00:01:09.260 --> 00:01:13.692
+Worked example, from Soil Mechanics and Foundations, 3rd ed.
+
+20
+00:01:13.642 --> 00:01:20.740
+The inputs are: friction angle, 30 degrees; cohesion, 0 kilopascals; unit weight
+
+21
+00:01:20.740 --> 00:01:27.928
+above WT, 17 kilonewtons per cubic metre; saturated unit weight, 17.5 kilonewtons
+
+22
+00:01:27.928 --> 00:01:33.695
+per cubic metre; depth of slip plane, 1 metres; slope angle, 24.8
+
+23
+00:01:33.695 --> 00:01:39.374
+degrees; water table height above slip plane z, 0; target FS for
+
+24
+00:01:39.374 --> 00:01:44.609
+safe angle, 1.25; gamma w, 9.8 kilonewtons per cubic metre.
+
+25
+00:01:45.830 --> 00:01:46.873
+Step 1.
+
+26
+00:01:46.823 --> 00:01:50.586
+Compute normal and shear stress on slip plane with pore pressure.
+
+27
+00:01:50.586 --> 00:01:55.135
+beta safe dry degrees comes out at 24.79 degrees.
+
+28
+00:01:55.135 --> 00:01:58.872
+factor of safety at beta comes out at 1.25.
+
+29
+00:02:00.080 --> 00:02:01.175
+Step 2.
+
+30
+00:02:01.125 --> 00:02:02.104
+FS.
+
+31
+00:02:02.104 --> 00:02:06.473
+beta safe seepage degrees comes out at 11.49 degrees.
+
+32
+00:02:07.680 --> 00:02:09.484
+Now compare with the source.
+
+33
+00:02:09.434 --> 00:02:16.044
+The source gives beta safe dry degrees as 24.8; the engine gives 24.79.
+
+34
+00:02:16.044 --> 00:02:19.221
+The source gives factor of safety at
+
+35
+00:02:19.221 --> 00:02:22.398
+beta as 1.25; the engine gives 1.25.
+
+36
+00:02:22.398 --> 00:02:28.055
+Every value agrees within the example's relative tolerance of 0.005.
+
+37
+00:02:28.055 --> 00:02:31.985
+You can repeat this in the calculator below the video with Load example.
+
+38
+00:02:33.210 --> 00:02:36.766
+Lesson 10.2: Planar and chart methods.
+
+39
+00:02:36.716 --> 00:02:38.907
+Vertical cut in cohesive soil.
+
+40
+00:02:38.907 --> 00:02:41.394
+critical failure-surface search guidance.
+
+41
+00:02:41.394 --> 00:02:42.863
+design charts.
+
+42
+00:02:42.863 --> 00:02:44.216
+sliding block.
+
+43
+00:02:44.216 --> 00:02:51.884
+Simplified Janbu and Spencer methods are described qualitatively in FHWA G06 section 6.4.
+
+44
+00:02:51.884 --> 00:02:56.020
+Das FGE3 chapter 9 uses Spencer charts in problems.
+
+45
+00:02:56.020 --> 00:02:58.005
+Briaud lists a Spencer chart.
+
+46
+00:02:58.005 --> 00:03:02.322
+A rigorous Spencer or Morgenstern-Price solver is available as and.
+
+47
+00:03:02.322 --> 00:03:04.764
+FE strength reduction is not worked in
+
+48
+00:03:04.764 --> 00:03:07.721
+the sources and is planned in ARCHITECTURE.md.
+
+49
+00:03:08.970 --> 00:03:12.616
+Culmann planar failure: maximum height for given FS.
+
+50
+00:03:12.566 --> 00:03:15.878
+Finite slope height using a plane failure through the toe.
+
+51
+00:03:15.878 --> 00:03:18.043
+The governing equations are on screen.
+
+52
+00:03:18.043 --> 00:03:20.943
+The procedure: Mobilised parameters.
+
+53
+00:03:20.943 --> 00:03:22.231
+Culmann formula.
+
+54
+00:03:22.231 --> 00:03:24.899
+Key assumption: Plane failure through toe.
+
+55
+00:03:24.899 --> 00:03:27.244
+reasonable for near-vertical slopes.
+
+56
+00:03:28.480 --> 00:03:34.175
+Taylor stability number: critical height phi equals 0 and c-phi check of FS.
+
+57
+00:03:34.125 --> 00:03:39.589
+Use Taylor's stability number m to obtain critical height or verify FS iteratively.
+
+58
+00:03:39.589 --> 00:03:41.754
+The governing equations are on screen.
+
+59
+00:03:41.754 --> 00:03:48.357
+The procedure: phi equals 0: read m from chart, Hcr. c-phi: assume
+
+60
+00:03:48.357 --> 00:03:53.159
+FS phi, read Ns at phi d, compute FS c, iterate.
+
+61
+00:03:53.159 --> 00:03:56.806
+Key assumption: Homogeneous slope, no seepage.
+
+62
+00:03:58.020 --> 00:04:02.543
+Bishop-Morgenstern chart FS equals m prime - n prime ru.
+
+63
+00:04:02.493 --> 00:04:07.918
+Quick FS for slopes with pore pressure ratio ru using chart stability coefficients.
+
+64
+00:04:07.918 --> 00:04:10.083
+The governing equations are on screen.
+
+65
+00:04:10.083 --> 00:04:15.597
+The procedure: Read m prime, n prime from Bishop-Morgenstern tables for
+
+66
+00:04:15.597 --> 00:04:18.936
+c prime or gamma H, phi prime, slope and D.
+
+67
+00:04:18.936 --> 00:04:23.317
+Take lowest FS over D. Key assumption: Chart geometry.
+
+68
+00:04:24.540 --> 00:04:27.952
+Janbu chart method FS equals Ncf c Pd. FS
+
+69
+00:04:27.952 --> 00:04:32.362
+from Janbu stability charts cohesive and c-phi soils.
+
+70
+00:04:32.312 --> 00:04:34.477
+The governing equations are on screen.
+
+71
+00:04:34.477 --> 00:04:40.224
+The procedure: Locate circle, weight cohesion by arc. Pd with correction factors.
+
+72
+00:04:40.224 --> 00:04:41.745
+Ncf from chart.
+
+73
+00:04:41.745 --> 00:04:44.116
+Key assumption: Chart geometry.
+
+74
+00:04:45.340 --> 00:04:48.600
+Lesson 10.3: Method of slices.
+
+75
+00:04:48.550 --> 00:04:52.326
+Methods in this lesson: Ordinary method of slices;
+
+76
+00:04:52.326 --> 00:04:56.101
+Bishop's simplified method of slices, ESA and TSA.
+
+77
+00:04:57.310 --> 00:04:59.384
+Ordinary method of slices.
+
+78
+00:04:59.334 --> 00:05:03.406
+FS of a circular slip surface ignoring interslice forces.
+
+79
+00:05:03.406 --> 00:05:05.571
+The governing equations are on screen.
+
+80
+00:05:05.571 --> 00:05:08.613
+The procedure: Divide mass into slices.
+
+81
+00:05:08.613 --> 00:05:11.216
+Tabulate W, alpha, dL.
+
+82
+00:05:11.216 --> 00:05:12.015
+Sum.
+
+83
+00:05:12.015 --> 00:05:14.540
+Key assumption: Circular surface.
+
+84
+00:05:14.540 --> 00:05:16.796
+conservative for high pore pressure.
+
+85
+00:05:18.040 --> 00:05:22.885
+Worked example, from Principles of Geotechnical Engineering, 7th ed.
+
+86
+00:05:22.835 --> 00:05:27.674
+The inputs are: c, 20 kilopascals; phi degrees, 20
+
+87
+00:05:27.674 --> 00:05:31.546
+degrees; slice data, a list of 7 slices.
+
+88
+00:05:32.770 --> 00:05:33.813
+Step 1.
+
+89
+00:05:33.763 --> 00:05:35.735
+Divide mass into slices.
+
+90
+00:05:35.735 --> 00:05:38.763
+FS comes out at 1.554.
+
+91
+00:05:38.763 --> 00:05:44.060
+sum W sin comes out at 776.1 kilonewtons per metre.
+
+92
+00:05:45.290 --> 00:05:46.385
+Step 2.
+
+93
+00:05:46.335 --> 00:05:48.938
+Tabulate W, alpha, dL.
+
+94
+00:05:48.938 --> 00:05:54.028
+sum W cos comes out at 1638 kilonewtons per metre.
+
+95
+00:05:55.250 --> 00:05:57.054
+Now compare with the source.
+
+96
+00:05:57.004 --> 00:06:02.854
+The source gives FS as 1.55; the engine gives 1.554.
+
+97
+00:06:02.854 --> 00:06:10.187
+The source gives sum W sin as 776.8; the engine gives 776.1.
+
+98
+00:06:10.187 --> 00:06:15.973
+The source gives sum W cos as 1638; the engine gives 1638.
+
+99
+00:06:15.973 --> 00:06:21.630
+Every value agrees within the example's relative tolerance of 0.005.
+
+100
+00:06:21.630 --> 00:06:25.560
+You can repeat this in the calculator below the video with Load example.
+
+101
+00:06:26.780 --> 00:06:30.826
+Lesson 10.4: Sliding blocks and stabilisation.
+
+102
+00:06:30.776 --> 00:06:34.036
+Methods in this lesson: Sliding block analysis.
+
+103
+00:06:35.250 --> 00:06:40.868
+Lesson 10.5: Rigorous methods of slices Spencer, Morgenstern-Price.
+
+104
+00:06:40.818 --> 00:06:45.369
+Methods in this lesson: Spencer's method of slices - circular slip;
+
+105
+00:06:45.369 --> 00:06:50.870
+Morgenstern-Price method of slices half-sine interslice function - circular slip.
+
+106
+00:06:52.090 --> 00:06:57.916
+To recap, this episode covered Infinite slopes and seepage; Planar and chart methods;
+
+107
+00:06:57.916 --> 00:07:05.182
+Method of slices; Sliding blocks and stabilisation; Rigorous methods of slices Spencer, Morgenstern-Price.
+
+108
+00:07:05.132 --> 00:07:09.134
+Below the video you will find the lesson notes with their sources, every
+
+109
+00:07:09.134 --> 00:07:13.302
+equation, the calculators with their worked examples, the quiz and the lab.
+
+110
+00:07:13.302 --> 00:07:17.748
+Next episode: Episode 11: Compaction and ground improvement.
+

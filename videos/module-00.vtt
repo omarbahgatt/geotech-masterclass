@@ -1,0 +1,486 @@
+WEBVTT
+
+1
+00:00:00.450 --> 00:00:06.648
+Welcome to episode 0 of the Geotechnical Engineering Masterclass: Orientation: the toolkit.
+
+2
+00:00:06.598 --> 00:00:10.206
+In this episode we cover 2 lessons: Workflow and the
+
+3
+00:00:10.206 --> 00:00:14.717
+registry or spec pattern; Running, chaining and converting units.
+
+4
+00:00:15.930 --> 00:00:18.971
+Lesson 0.1: Analysis engine.
+
+5
+00:00:18.921 --> 00:00:20.364
+Registry pattern.
+
+6
+00:00:20.364 --> 00:00:24.243
+Every calculation is a pure Python function decorated with.
+
+7
+00:00:24.243 --> 00:00:25.635
+The spec carries:.
+
+8
+00:00:25.635 --> 00:00:27.851
+purpose and LaTeX equations.
+
+9
+00:00:27.851 --> 00:00:31.846
+inputs with units, descriptions and ranges, plus outputs.
+
+10
+00:00:31.846 --> 00:00:34.977
+procedure, assumptions and supplementary notes.
+
+11
+00:00:34.977 --> 00:00:40.106
+sources with PDF pages, and worked examples with the expected source answers.
+
+12
+00:00:40.106 --> 00:00:41.447
+Runner contract.
+
+13
+00:00:41.447 --> 00:00:42.568
+returns.
+
+14
+00:00:42.568 --> 00:00:45.145
+Errors from the CLI come back as JSON.
+
+15
+00:00:45.145 --> 00:00:46.382
+Interfaces:.
+
+16
+00:00:46.382 --> 00:00:47.555
+from Python:.
+
+17
+00:00:47.555 --> 00:00:52.581
+a thin HTTP wrapper such as FastAPI exposes the same JSON.
+
+18
+00:00:52.581 --> 00:00:53.457
+Chaining.
+
+19
+00:00:54.710 --> 00:00:57.635
+Lesson 0.1: Data capture.
+
+20
+00:00:57.585 --> 00:01:03.171
+Inputs: AGS4 files from site investigation contractors, CSV or
+
+21
+00:01:03.171 --> 00:01:08.036
+XLSX lab sheets, CPT files, and scanned borehole logs.
+
+22
+00:01:08.036 --> 00:01:09.840
+AGS4 parser.
+
+23
+00:01:09.840 --> 00:01:15.626
+AGS4 is a quoted-CSV format organised as GROUP HEADING UNIT TYPE DATA rows.
+
+24
+00:01:15.626 --> 00:01:18.036
+The minimum supported groups are listed in.
+
+25
+00:01:18.036 --> 00:01:20.020
+Validation from the sources.
+
+26
+00:01:20.020 --> 00:01:23.964
+Each method input carries min and max plausibility ranges.
+
+27
+00:01:23.964 --> 00:01:27.997
+These come from Look's typical-value tables and the textbook ranges.
+
+28
+00:01:29.240 --> 00:01:32.075
+Lesson 0.1: Ground model.
+
+29
+00:01:32.025 --> 00:01:33.751
+defines the ground model.
+
+30
+00:01:33.751 --> 00:01:37.708
+It holds strata with top or bottom depths and parameter sets.
+
+31
+00:01:37.708 --> 00:01:41.000
+Each parameter set records a value, the method that
+
+32
+00:01:41.000 --> 00:01:44.679
+derived it, the source and a characteristic-value choice.
+
+33
+00:01:44.679 --> 00:01:48.661
+It also holds the groundwater regime and the structure geometry.
+
+34
+00:01:48.661 --> 00:01:53.331
+Characteristic and design values follow the variability guidance in Look chapter
+
+35
+00:01:53.331 --> 00:01:56.367
+10 and the factor approach of the code that applies.
+
+36
+00:01:57.600 --> 00:02:00.718
+Lesson 0.1: Reporting pipeline.
+
+37
+00:02:00.668 --> 00:02:03.663
+Factual report: AGS4 to tables and logs,
+
+38
+00:02:03.663 --> 00:02:06.583
+and a test summary with range warnings.
+
+39
+00:02:06.583 --> 00:02:10.810
+Geotechnical Interpretative Report Geotechnical Design Report.
+
+40
+00:02:10.810 --> 00:02:11.660
+Template:.
+
+41
+00:02:11.660 --> 00:02:16.114
+Its structure follows Das PGE7 section 18.8, factual
+
+42
+00:02:16.114 --> 00:02:21.338
+versus interpretative reporting and GEC6 report expectations.
+
+43
+00:02:21.338 --> 00:02:24.534
+Eurocode 7 GDR headings are supplementary.
+
+44
+00:02:24.534 --> 00:02:26.119
+Calculation sheets.
+
+45
+00:02:26.119 --> 00:02:27.485
+One per method run.
+
+46
+00:02:27.485 --> 00:02:30.410
+reproducible from the stored JSON request.
+
+47
+00:02:30.410 --> 00:02:31.248
+QA.
+
+48
+00:02:31.248 --> 00:02:34.494
+Each report lists the method ids and package version,
+
+49
+00:02:34.494 --> 00:02:37.189
+and the example tests passing at build time.
+
+50
+00:02:38.420 --> 00:02:41.306
+Lesson 0.2: Find the method.
+
+51
+00:02:41.256 --> 00:02:44.143
+1. Map the request to a topic folder:.
+
+52
+00:02:44.143 --> 00:02:49.734
+01 site investigation · 02 classification · 03 stresses · 04
+
+53
+00:02:49.734 --> 00:02:55.418
+seepage · 05 consolidation or settlement · 06 shear strength.
+
+54
+00:02:55.418 --> 00:03:00.685
+07 shallow foundations · 08 piles · 09 earth pressure or walls
+
+55
+00:03:00.685 --> 00:03:05.187
+· 10 slopes · 11 compaction or improvement · 12 rock.
+
+56
+00:03:06.420 --> 00:03:08.984
+Lesson 0.2: Run it.
+
+57
+00:03:08.934 --> 00:03:10.042
+Single run:.
+
+58
+00:03:10.042 --> 00:03:14.849
+The output is JSON: outputs, units, warnings, sources.
+
+59
+00:03:14.849 --> 00:03:16.653
+Inspect a method first:.
+
+60
+00:03:16.653 --> 00:03:20.480
+It shows the full spec, including the source worked examples.
+
+61
+00:03:20.480 --> 00:03:22.955
+Several independent runs: with stdin.
+
+62
+00:03:22.955 --> 00:03:25.375
+An error comes back as, for example a
+
+63
+00:03:25.375 --> 00:03:28.187
+missing required input or an unknown input.
+
+64
+00:03:28.187 --> 00:03:29.565
+Fix the inputs.
+
+65
+00:03:29.565 --> 00:03:31.911
+never guess the missing values silently.
+
+66
+00:03:33.150 --> 00:03:36.616
+Lesson 0.2: Check units and ranges.
+
+67
+00:03:36.566 --> 00:03:42.862
+Units are SI unless the input description says "consistent": kPa, kN,
+
+68
+00:03:42.862 --> 00:03:47.880
+kN over m3, m, s, degrees, decimals versus % as stated.
+
+69
+00:03:47.880 --> 00:03:49.362
+Convert at the edges:.
+
+70
+00:03:49.362 --> 00:03:56.619
+Supported dimensions: pressure, unit weight, length, force, force per length, velocity,
+
+71
+00:03:56.619 --> 00:04:01.540
+area, volume, mv, cv. Treat every warnings entry as a flag.
+
+72
+00:04:01.540 --> 00:04:04.917
+Confirm the input or explain the warning in the write-up.
+
+73
+00:04:06.150 --> 00:04:09.126
+Lesson 0.2: Chain methods.
+
+74
+00:04:09.076 --> 00:04:10.094
+with stdin.
+
+75
+00:04:10.094 --> 00:04:11.447
+Typical chains:.
+
+76
+00:04:11.447 --> 00:04:13.922
+SPT to foundation: to to to to.
+
+77
+00:04:13.922 --> 00:04:17.066
+Lab to classification to settlement: plus to.
+
+78
+00:04:17.066 --> 00:04:17.981
+to to.
+
+79
+00:04:17.981 --> 00:04:23.008
+Cross-check with a second method where one exists: Terzaghi versus Vesic,
+
+80
+00:04:23.008 --> 00:04:28.380
+alpha versus lambda, OMS versus Bishop, Rankine versus Coulomb versus, versus.
+
+81
+00:04:28.380 --> 00:04:29.862
+Report any spread.
+
+82
+00:04:31.080 --> 00:04:34.417
+Lesson 0.2: Write up with citations.
+
+83
+00:04:34.367 --> 00:04:36.506
+For each calculation, give:.
+
+84
+00:04:36.506 --> 00:04:41.326
+the method name and id, the equations, and an inputs table with units.
+
+85
+00:04:41.326 --> 00:04:45.063
+the results with units, the warnings, and the assumptions.
+
+86
+00:04:45.063 --> 00:04:48.449
+the citation: source title plus PDF page, taken
+
+87
+00:04:48.449 --> 00:04:51.403
+from the run's sources field and the doc.
+
+88
+00:04:51.403 --> 00:04:55.501
+Quote only numbers produced by the engine or found on cited pages.
+
+89
+00:04:55.501 --> 00:04:57.524
+Label general-knowledge additions "".
+
+90
+00:04:57.524 --> 00:05:00.939
+Mention known source issues listed in the method doc notes.
+
+91
+00:05:02.180 --> 00:05:10.646
+Bearing capacity factors Nc, Nq, N gamma Prandtl-Reissner, Terzaghi, Meyerhof, Vesic, Hansen.
+
+92
+00:05:10.596 --> 00:05:13.711
+Compute bearing capacity factors for a friction angle
+
+93
+00:05:13.711 --> 00:05:15.944
+using the closed forms in the sources.
+
+94
+00:05:15.944 --> 00:05:18.109
+The governing equations are on screen.
+
+95
+00:05:18.109 --> 00:05:21.137
+The procedure: Evaluate closed forms.
+
+96
+00:05:21.137 --> 00:05:24.668
+Terzaghi N gamma interpolated from Kumbhojkar values.
+
+97
+00:05:24.668 --> 00:05:27.671
+Key assumption: Rough base, general shear.
+
+98
+00:05:28.890 --> 00:05:33.735
+Worked example, from Principles of Geotechnical Engineering, 7th ed.
+
+99
+00:05:33.685 --> 00:05:36.971
+The inputs are: friction angle, 20 degrees.
+
+100
+00:05:38.200 --> 00:05:39.243
+Step 1.
+
+101
+00:05:39.193 --> 00:05:41.139
+Evaluate closed forms.
+
+102
+00:05:41.139 --> 00:05:44.670
+Terzaghi N gamma interpolated from Kumbhojkar values.
+
+103
+00:05:44.670 --> 00:05:48.085
+Nc terzaghi comes out at 17.69.
+
+104
+00:05:48.085 --> 00:05:51.577
+Nq terzaghi comes out at 7.439.
+
+105
+00:05:52.790 --> 00:05:53.885
+Step 2.
+
+106
+00:05:53.835 --> 00:05:56.837
+Ng terzaghi comes out at 3.64.
+
+107
+00:05:56.837 --> 00:05:59.660
+Nc comes out at 14.83.
+
+108
+00:06:00.870 --> 00:06:02.016
+Step 3.
+
+109
+00:06:01.966 --> 00:06:04.853
+Nq comes out at 6.399.
+
+110
+00:06:04.853 --> 00:06:08.113
+Ng vesic comes out at 5.386.
+
+111
+00:06:09.340 --> 00:06:11.144
+Now compare with the source.
+
+112
+00:06:11.094 --> 00:06:17.563
+The source gives Nc terzaghi as 17.69; the engine gives 17.69.
+
+113
+00:06:17.563 --> 00:06:23.851
+The source gives Nq terzaghi as 7.44; the engine gives 7.439.
+
+114
+00:06:23.851 --> 00:06:29.470
+The source gives Ng terzaghi as 3.64; the engine gives 3.64.
+
+115
+00:06:29.470 --> 00:06:34.947
+Every value agrees within the example's relative tolerance of 0.003.
+
+116
+00:06:34.947 --> 00:06:38.877
+You can repeat this in the calculator below the video with Load example.
+
+117
+00:06:40.100 --> 00:06:43.882
+To recap, this episode covered Workflow and the registry
+
+118
+00:06:43.882 --> 00:06:47.664
+or spec pattern; Running, chaining and converting units.
+
+119
+00:06:47.614 --> 00:06:51.616
+Below the video you will find the lesson notes with their sources, every
+
+120
+00:06:51.616 --> 00:06:55.784
+equation, the calculators with their worked examples, the quiz and the lab.
+
+121
+00:06:55.784 --> 00:07:00.655
+Next episode: Episode 1: Site investigation and data capture.
+

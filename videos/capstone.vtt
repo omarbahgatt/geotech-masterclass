@@ -1,0 +1,322 @@
+WEBVTT
+
+1
+00:00:00.450 --> 00:00:04.535
+Welcome to the capstone of the Geotechnical Engineering Masterclass.
+
+2
+00:00:04.485 --> 00:00:08.913
+One site, the full agent pipeline: AGS4 data to ground model
+
+3
+00:00:08.913 --> 00:00:13.415
+to foundation, wall and slope analyses to GIR with citations.
+
+4
+00:00:13.415 --> 00:00:18.969
+Five steps: capture, ground model, analyses, modelling and report.
+
+5
+00:00:20.200 --> 00:00:22.223
+Step 1: Capture.
+
+6
+00:00:22.173 --> 00:00:25.131
+Read the AGS4 groups into typed records;
+
+7
+00:00:25.131 --> 00:00:28.384
+flag values outside the method input ranges.
+
+8
+00:00:29.600 --> 00:00:31.661
+Step 2: Ground model.
+
+9
+00:00:31.611 --> 00:00:36.280
+Build strata, groundwater and parameter sets with provenance: method
+
+10
+00:00:36.280 --> 00:00:40.194
+id, source and inputs, following the ground model schema.
+
+11
+00:00:41.430 --> 00:00:43.672
+Step 3: Analyses.
+
+12
+00:00:43.622 --> 00:00:46.515
+Chain the methods: foundation, wall and slope
+
+13
+00:00:46.515 --> 00:00:49.215
+checks with a cross-check method for each.
+
+14
+00:00:50.430 --> 00:00:52.491
+Step 4: Modelling.
+
+15
+00:00:52.441 --> 00:00:56.150
+Escalate to FEM or LEM where the hand methods do not cover
+
+16
+00:00:56.150 --> 00:01:00.882
+geometry, layering or staging, and verify against the closest hand method.
+
+17
+00:01:02.110 --> 00:01:04.120
+Step 5: Report.
+
+18
+00:01:04.070 --> 00:01:07.498
+Fill the GIR template; attach the JSON requests as
+
+19
+00:01:07.498 --> 00:01:11.132
+calculation sheets; list method ids and source pages.
+
+20
+00:01:12.350 --> 00:01:17.852
+The skill defines typical method chains, shown on screen: SPT to foundation.
+
+21
+00:01:17.802 --> 00:01:20.083
+Lab to classification to settlement.
+
+22
+00:01:20.083 --> 00:01:20.843
+Wall.
+
+23
+00:01:20.843 --> 00:01:22.261
+LRFD footing.
+
+24
+00:01:22.261 --> 00:01:23.189
+Slope.
+
+25
+00:01:23.189 --> 00:01:26.903
+Each step passes its outputs to the next with the dollar step dot
+
+26
+00:01:26.903 --> 00:01:30.959
+output reference syntax, exactly as the chain runner on this page does.
+
+27
+00:01:32.190 --> 00:01:35.093
+General bearing capacity - Vesic N gamma,
+
+28
+00:01:35.093 --> 00:01:39.058
+De Beer shape, Hansen depth, Meyerhof-Hanna inclination.
+
+29
+00:01:39.008 --> 00:01:42.770
+Ultimate bearing capacity with the factor set
+
+30
+00:01:42.770 --> 00:01:45.696
+used in Das FGE3 and FHWA practice.
+
+31
+00:01:45.696 --> 00:01:47.861
+The governing equations are on screen.
+
+32
+00:01:47.861 --> 00:01:54.188
+The procedure: Factors from Das FGE3 Tables 12.2-12.3.
+
+33
+00:01:54.188 --> 00:01:55.542
+qu, q all.
+
+34
+00:01:55.542 --> 00:02:02.024
+Key assumption: phi equals 0: Fcd equals 1 plus 0.4 Df over B.
+
+35
+00:02:03.240 --> 00:02:08.033
+Worked example, from Fundamentals of Geotechnical Engineering, 3rd ed.
+
+36
+00:02:07.983 --> 00:02:16.227
+The inputs are: cohesion, 0 kilopascals; friction angle, 32 degrees; unit weight below
+
+37
+00:02:16.227 --> 00:02:24.758
+base, 9.69 kilonewtons per cubic metre; width, 1.2 metres; length, 1.2 metres; embedment,
+
+38
+00:02:24.758 --> 00:02:31.372
+1 metres; overburden at base, 12.84 kilopascals; factor of safety, 3.
+
+39
+00:02:32.590 --> 00:02:33.633
+Step 1.
+
+40
+00:02:33.583 --> 00:02:38.519
+Factors from Das FGE3 Tables 12.2-12.3.
+
+41
+00:02:38.519 --> 00:02:42.501
+ultimate comes out at 700.5 kilopascals.
+
+42
+00:02:42.501 --> 00:02:47.539
+allowable load B x L comes out at 336.2 kilonewtons.
+
+43
+00:02:48.760 --> 00:02:49.855
+Step 2.
+
+44
+00:02:49.805 --> 00:02:51.158
+qu, q all.
+
+45
+00:02:51.158 --> 00:02:55.694
+allowable comes out at 233.5 kilopascals.
+
+46
+00:02:56.920 --> 00:02:58.724
+Now compare with the source.
+
+47
+00:02:58.674 --> 00:03:04.589
+The source gives ultimate as 700.5; the engine gives 700.5.
+
+48
+00:03:04.589 --> 00:03:08.323
+The source gives allowable load B x
+
+49
+00:03:08.323 --> 00:03:11.844
+L as 336; the engine gives 336.2.
+
+50
+00:03:11.844 --> 00:03:16.844
+Every value agrees within the example's relative tolerance of 0.01.
+
+51
+00:03:16.844 --> 00:03:20.774
+You can repeat this in the calculator below the video with Load example.
+
+52
+00:03:22.020 --> 00:03:24.094
+Ordinary method of slices.
+
+53
+00:03:24.044 --> 00:03:28.116
+FS of a circular slip surface ignoring interslice forces.
+
+54
+00:03:28.116 --> 00:03:30.281
+The governing equations are on screen.
+
+55
+00:03:30.281 --> 00:03:33.323
+The procedure: Divide mass into slices.
+
+56
+00:03:33.323 --> 00:03:35.926
+Tabulate W, alpha, dL.
+
+57
+00:03:35.926 --> 00:03:36.725
+Sum.
+
+58
+00:03:36.725 --> 00:03:39.250
+Key assumption: Circular surface.
+
+59
+00:03:39.250 --> 00:03:41.506
+conservative for high pore pressure.
+
+60
+00:03:42.750 --> 00:03:47.595
+Worked example, from Principles of Geotechnical Engineering, 7th ed.
+
+61
+00:03:47.545 --> 00:03:52.384
+The inputs are: c, 20 kilopascals; phi degrees, 20
+
+62
+00:03:52.384 --> 00:03:56.256
+degrees; slice data, a list of 7 slices.
+
+63
+00:03:57.480 --> 00:03:58.523
+Step 1.
+
+64
+00:03:58.473 --> 00:04:00.445
+Divide mass into slices.
+
+65
+00:04:00.445 --> 00:04:03.473
+FS comes out at 1.554.
+
+66
+00:04:03.473 --> 00:04:08.770
+sum W sin comes out at 776.1 kilonewtons per metre.
+
+67
+00:04:10.000 --> 00:04:11.095
+Step 2.
+
+68
+00:04:11.045 --> 00:04:13.648
+Tabulate W, alpha, dL.
+
+69
+00:04:13.648 --> 00:04:18.738
+sum W cos comes out at 1638 kilonewtons per metre.
+
+70
+00:04:19.960 --> 00:04:21.764
+Now compare with the source.
+
+71
+00:04:21.714 --> 00:04:27.564
+The source gives FS as 1.55; the engine gives 1.554.
+
+72
+00:04:27.564 --> 00:04:34.897
+The source gives sum W sin as 776.8; the engine gives 776.1.
+
+73
+00:04:34.897 --> 00:04:40.683
+The source gives sum W cos as 1638; the engine gives 1638.
+
+74
+00:04:40.683 --> 00:04:46.340
+Every value agrees within the example's relative tolerance of 0.005.
+
+75
+00:04:46.340 --> 00:04:50.270
+You can repeat this in the calculator below the video with Load example.
+
+76
+00:04:51.490 --> 00:04:57.082
+To recap: capture, ground model, analyses, modelling and report.
+
+77
+00:04:57.032 --> 00:04:59.382
+Every number in your report must come from
+
+78
+00:04:59.382 --> 00:05:01.285
+the engine or a cited source page.
+
+79
+00:05:01.285 --> 00:05:04.898
+Use the chain runner, the AGS4 group table, the ground
+
+80
+00:05:04.898 --> 00:05:08.244
+model schema and the GIR template below the video.
+

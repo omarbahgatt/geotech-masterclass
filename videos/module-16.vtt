@@ -1,0 +1,354 @@
+WEBVTT
+
+1
+00:00:00.450 --> 00:00:06.854
+Welcome to episode 16 of the Geotechnical Engineering Masterclass: Design codes and reporting.
+
+2
+00:00:06.804 --> 00:00:13.026
+In this episode we cover 4 lessons: Building regulations, Eurocode 7, ASD and
+
+3
+00:00:13.026 --> 00:00:20.541
+LRFD; LRFD load combinations and resistance checks; Serviceability criteria; Writing the GIR.
+
+4
+00:00:21.760 --> 00:00:28.499
+Lesson 16.1: Building regulations, Eurocode 7, ASD and LRFD.
+
+5
+00:00:28.449 --> 00:00:36.260
+UK Building Regulations and Approved Documents, planning, contaminated land regime, codes and
+
+6
+00:00:36.260 --> 00:00:42.560
+standards BS 8004, BS 5930, Eurocode 7 parts 1-2, insurance and litigation.
+
+7
+00:00:42.560 --> 00:00:45.266
+Eurocode 7 limit-state concepts.
+
+8
+00:00:45.266 --> 00:00:51.168
+AASHTO LRFD for bridge footings: limit states, load factors, resistance factors.
+
+9
+00:00:51.168 --> 00:00:54.506
+ASD versus LRFD in foundation design.
+
+10
+00:00:54.506 --> 00:00:58.037
+building codes UBC or IBC for buildings.
+
+11
+00:00:59.270 --> 00:01:04.166
+Building regulations, Eurocode 7, ASD and LRFD.
+
+12
+00:01:04.116 --> 00:01:08.794
+Material and testing variability and the choice of characteristic values.
+
+13
+00:01:10.020 --> 00:01:15.148
+Lesson 16.2: LRFD load combinations and resistance checks.
+
+14
+00:01:15.098 --> 00:01:19.550
+Methods in this lesson: AASHTO LRFD factored load combination;
+
+15
+00:01:19.550 --> 00:01:24.145
+LRFD resistance check: factored resistance versus factored load.
+
+16
+00:01:25.350 --> 00:01:28.442
+AASHTO LRFD factored load combination.
+
+17
+00:01:28.392 --> 00:01:32.903
+Combine load components with limit-state load factors for foundation checks.
+
+18
+00:01:32.903 --> 00:01:35.068
+The governing equations are on screen.
+
+19
+00:01:35.068 --> 00:01:37.606
+The procedure: Select limit state.
+
+20
+00:01:37.606 --> 00:01:42.323
+Apply gamma max for bearing, gamma min for sliding or eccentricity.
+
+21
+00:01:42.323 --> 00:01:48.147
+Key assumption: AASHTO 1998 LRFD as used in GEC6.
+
+22
+00:01:49.370 --> 00:01:54.666
+Worked example, from FHWA Geotechnical Engineering Circular No. 6.
+
+23
+00:01:54.616 --> 00:01:55.853
+The inputs are: .
+
+24
+00:01:57.070 --> 00:01:58.113
+Step 1.
+
+25
+00:01:58.063 --> 00:01:59.455
+Select limit state.
+
+26
+00:01:59.455 --> 00:02:02.574
+factored load comes out at 8353.
+
+27
+00:02:03.790 --> 00:02:05.594
+Now compare with the source.
+
+28
+00:02:05.544 --> 00:02:11.471
+The source gives factored load as 8353; the engine gives 8353.
+
+29
+00:02:11.471 --> 00:02:16.871
+Every value agrees within the example's relative tolerance of 0.001.
+
+30
+00:02:16.871 --> 00:02:20.801
+You can repeat this in the calculator below the video with Load example.
+
+31
+00:02:22.030 --> 00:02:26.656
+LRFD resistance check: factored resistance versus factored load.
+
+32
+00:02:26.606 --> 00:02:30.742
+Verify phiR n at least factored effect for bearing and sliding.
+
+33
+00:02:30.742 --> 00:02:32.907
+The governing equations are on screen.
+
+34
+00:02:32.907 --> 00:02:35.755
+The procedure: Factored resistances.
+
+35
+00:02:35.755 --> 00:02:36.709
+Compare.
+
+36
+00:02:37.940 --> 00:02:43.236
+Worked example, from FHWA Geotechnical Engineering Circular No. 6.
+
+37
+00:02:43.186 --> 00:02:53.346
+The inputs are: nominal bearing resistance, 3764 kilopascals; bearing resistance factor, 0.35;
+
+38
+00:02:53.346 --> 00:03:02.640
+q applied, 475 kilopascals; vertical load for sliding, 5760 kilonewtons; base friction
+
+39
+00:03:02.640 --> 00:03:11.395
+coefficient, 0.7; sliding factor, 0.8; factored horizontal load, 224 kilonewtons.
+
+40
+00:03:12.620 --> 00:03:13.663
+Step 1.
+
+41
+00:03:13.613 --> 00:03:15.353
+Factored resistances.
+
+42
+00:03:15.353 --> 00:03:18.923
+q R comes out at 1317 kilopascals.
+
+43
+00:03:18.923 --> 00:03:21.010
+bearing ok comes out at yes.
+
+44
+00:03:22.240 --> 00:03:23.335
+Step 2.
+
+45
+00:03:23.285 --> 00:03:24.238
+Compare.
+
+46
+00:03:24.238 --> 00:03:28.182
+Q R comes out at 3226 kilonewtons.
+
+47
+00:03:28.182 --> 00:03:30.398
+sliding ok comes out at yes.
+
+48
+00:03:31.620 --> 00:03:33.424
+Now compare with the source.
+
+49
+00:03:33.374 --> 00:03:38.631
+The source gives q R as 1317; the engine gives 1317.
+
+50
+00:03:38.631 --> 00:03:42.420
+The source gives bearing ok as yes, and so does the engine.
+
+51
+00:03:42.420 --> 00:03:47.974
+The source gives Q R as 3226; the engine gives 3226.
+
+52
+00:03:47.974 --> 00:03:51.892
+The source gives sliding ok as yes, and so does the engine.
+
+53
+00:03:51.892 --> 00:03:57.343
+Every value agrees within the example's relative tolerance of 0.002.
+
+54
+00:03:57.343 --> 00:04:01.273
+You can repeat this in the calculator below the video with Load example.
+
+55
+00:04:02.500 --> 00:04:06.520
+Lesson 16.3: Serviceability criteria.
+
+56
+00:04:06.470 --> 00:04:10.980
+Tolerable movements, angular distortion limits, damage categories.
+
+57
+00:04:10.980 --> 00:04:13.865
+Methods in this lesson: Building damage category
+
+58
+00:04:13.865 --> 00:04:16.689
+from crack width and angular distortion limits.
+
+59
+00:04:17.900 --> 00:04:22.165
+Building damage category from crack width and angular distortion limits.
+
+60
+00:04:22.115 --> 00:04:26.728
+Classify visible damage and compare angular distortion with limiting values.
+
+61
+00:04:26.728 --> 00:04:28.893
+The governing equations are on screen.
+
+62
+00:04:28.893 --> 00:04:31.703
+The procedure: Crack width to category.
+
+63
+00:04:31.703 --> 00:04:33.636
+beta versus Wahls limits.
+
+64
+00:04:33.636 --> 00:04:38.146
+Key assumption: Crack width alone should not be used to assess category.
+
+65
+00:04:39.380 --> 00:04:45.294
+Worked example, from Geotechnics for Building Professionals, BRE BR 473.
+
+66
+00:04:45.244 --> 00:04:50.628
+The inputs are: maximum crack width, 3 millimetres; differential
+
+67
+00:04:50.628 --> 00:04:55.592
+settlement, 0.02 metres; distance between points, 6 metres.
+
+68
+00:04:56.820 --> 00:04:57.863
+Step 1.
+
+69
+00:04:57.813 --> 00:04:59.463
+Crack width to category.
+
+70
+00:04:59.463 --> 00:05:01.589
+0-5 comes out at 2.
+
+71
+00:05:01.589 --> 00:05:06.873
+angular distortion comes out at 0.003333.
+
+72
+00:05:08.100 --> 00:05:09.904
+Now compare with the source.
+
+73
+00:05:09.854 --> 00:05:13.385
+The source gives 0-5 as 2; the engine gives 2.
+
+74
+00:05:13.385 --> 00:05:17.508
+Every value agrees within the example's relative tolerance of 0.
+
+75
+00:05:17.508 --> 00:05:21.439
+You can repeat this in the calculator below the video with Load example.
+
+76
+00:05:22.660 --> 00:05:26.036
+Lesson 16.4: Writing the GIR.
+
+77
+00:05:25.986 --> 00:05:32.777
+Plans, specifications, special provisions, making the geotechnical report available to contractors.
+
+78
+00:05:32.777 --> 00:05:35.934
+inspection and construction monitoring of footings.
+
+79
+00:05:35.934 --> 00:05:39.311
+arriving at acceptable solutions and means and methods.
+
+80
+00:05:39.311 --> 00:05:42.764
+Soil exploration report contents and attachments.
+
+81
+00:05:42.764 --> 00:05:45.612
+factual versus interpretative reports.
+
+82
+00:05:45.612 --> 00:05:50.122
+geotechnical report requirements for foundation design and construction.
+
+83
+00:05:50.122 --> 00:05:50.973
+Template:.
+
+84
+00:05:52.200 --> 00:05:58.462
+To recap, this episode covered Building regulations, Eurocode 7, ASD and LRFD;
+
+85
+00:05:58.462 --> 00:06:05.447
+LRFD load combinations and resistance checks; Serviceability criteria; Writing the GIR.
+
+86
+00:06:05.397 --> 00:06:09.399
+Below the video you will find the lesson notes with their sources, every
+
+87
+00:06:09.399 --> 00:06:13.567
+equation, the calculators with their worked examples, the quiz and the lab.
+
+88
+00:06:13.567 --> 00:06:18.013
+Next episode: Episode 17: Offshore geotechnics.
+

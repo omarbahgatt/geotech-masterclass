@@ -1,0 +1,446 @@
+WEBVTT
+
+1
+00:00:00.450 --> 00:00:03.781
+Welcome to episode 3 of the Geotechnical Engineering
+
+2
+00:00:03.781 --> 00:00:07.047
+Masterclass: Effective stress and stresses in soil.
+
+3
+00:00:06.997 --> 00:00:10.978
+In this episode we cover 5 lessons: Effective stress,
+
+4
+00:00:10.978 --> 00:00:15.710
+capillarity, artesian heave; Mohr's circle and the pole; Point,
+
+5
+00:00:15.710 --> 00:00:20.593
+line and strip loads; Circular, rectangular and embankment loads.
+
+6
+00:00:20.593 --> 00:00:23.235
+2:1; Further concepts.
+
+7
+00:00:24.450 --> 00:00:29.501
+Lesson 3.1: Effective stress, capillarity, artesian heave.
+
+8
+00:00:29.451 --> 00:00:32.095
+sigma prime equals sigma - u. total
+
+9
+00:00:32.095 --> 00:00:36.023
+stress, pore pressure and effective stress profiles.
+
+10
+00:00:36.023 --> 00:00:37.505
+capillary rise.
+
+11
+00:00:37.505 --> 00:00:38.987
+seepage forces.
+
+12
+00:00:38.987 --> 00:00:43.626
+Methods in this lesson: Total stress, pore pressure and effective stress
+
+13
+00:00:43.626 --> 00:00:48.008
+profile; Maximum excavation depth in clay above an artesian aquifer.
+
+14
+00:00:49.240 --> 00:00:53.299
+Total stress, pore pressure and effective stress profile.
+
+15
+00:00:53.249 --> 00:00:56.485
+Compute sigma v, u and sigma prime v at requested
+
+16
+00:00:56.485 --> 00:00:59.589
+depths in a layered profile with a water table.
+
+17
+00:00:59.589 --> 00:01:01.754
+The governing equations are on screen.
+
+18
+00:01:01.754 --> 00:01:05.027
+The procedure: Integrate unit weights from surface.
+
+19
+00:01:05.027 --> 00:01:09.041
+Hydrostatic u below WT. sigma prime equals sigma
+
+20
+00:01:09.041 --> 00:01:13.055
+- u. Key assumption: Hydrostatic pore pressures.
+
+21
+00:01:14.290 --> 00:01:19.135
+Worked example, from Principles of Geotechnical Engineering, 7th ed.
+
+22
+00:01:19.085 --> 00:01:23.028
+The inputs are: layers from surface down, a list of
+
+23
+00:01:23.028 --> 00:01:27.281
+2 slices; depth of water table below surface, 6 metres;
+
+24
+00:01:27.281 --> 00:01:30.374
+list of depths for output, 6, 19 metres.
+
+25
+00:01:31.590 --> 00:01:32.633
+Step 1.
+
+26
+00:01:32.583 --> 00:01:34.748
+Integrate unit weights from surface.
+
+27
+00:01:34.748 --> 00:01:41.320
+total vertical stress at each depth comes out at 99, 349.2 kilopascals.
+
+28
+00:01:41.320 --> 00:01:46.759
+pore water pressure comes out at 0, 127.5 kilopascals.
+
+29
+00:01:47.980 --> 00:01:49.075
+Step 2.
+
+30
+00:01:49.025 --> 00:01:57.388
+Hydrostatic u below WT. effective vertical stress comes out at 99, 221.7 kilopascals.
+
+31
+00:01:58.610 --> 00:02:00.414
+Now compare with the source.
+
+32
+00:02:00.364 --> 00:02:04.746
+The source gives total vertical stress at each depth
+
+33
+00:02:04.746 --> 00:02:07.864
+as 99, 349.2, and so does the engine.
+
+34
+00:02:07.864 --> 00:02:11.375
+The source gives pore water pressure as
+
+35
+00:02:11.375 --> 00:02:14.346
+0, 127.5, and so does the engine.
+
+36
+00:02:14.346 --> 00:02:18.280
+The source gives effective vertical stress as
+
+37
+00:02:18.280 --> 00:02:21.253
+99, 221.7, and so does the engine.
+
+38
+00:02:21.253 --> 00:02:26.652
+Every value agrees within the example's relative tolerance of 0.001.
+
+39
+00:02:26.652 --> 00:02:30.583
+You can repeat this in the calculator below the video with Load example.
+
+40
+00:02:31.820 --> 00:02:35.711
+Maximum excavation depth in clay above an artesian aquifer.
+
+41
+00:02:35.661 --> 00:02:38.169
+Depth of cut at which the clay plug at the base
+
+42
+00:02:38.169 --> 00:02:42.117
+heaves because the artesian pore pressure equals the remaining overburden.
+
+43
+00:02:42.117 --> 00:02:44.282
+The governing equations are on screen.
+
+44
+00:02:44.282 --> 00:02:48.471
+The procedure: Write total stress at top of aquifer after cut.
+
+45
+00:02:48.471 --> 00:02:51.228
+Set equal to FS x artesian pressure.
+
+46
+00:02:51.228 --> 00:02:55.764
+Solve for H. Key assumption: No shear resistance of clay plug.
+
+47
+00:02:56.990 --> 00:03:00.469
+Lesson 3.2: Mohr's circle and the pole.
+
+48
+00:03:00.419 --> 00:03:05.039
+Principal stresses, pole method, invariants p, q. Methods in this
+
+49
+00:03:05.039 --> 00:03:09.375
+lesson: Principal stresses and stresses on an inclined plane.
+
+50
+00:03:10.590 --> 00:03:13.850
+Principal stresses and stresses on an inclined plane.
+
+51
+00:03:13.800 --> 00:03:16.055
+Transform a 2-D stress state.
+
+52
+00:03:16.055 --> 00:03:20.462
+principal stresses, max shear and stresses on a plane at angle theta.
+
+53
+00:03:20.462 --> 00:03:22.627
+The governing equations are on screen.
+
+54
+00:03:22.627 --> 00:03:26.119
+The procedure: Centre and radius of Mohr circle.
+
+55
+00:03:26.119 --> 00:03:27.627
+Principal stresses.
+
+56
+00:03:27.627 --> 00:03:29.496
+Stresses on plane theta.
+
+57
+00:03:29.496 --> 00:03:31.970
+Key assumption: Plane stress state.
+
+58
+00:03:31.970 --> 00:03:33.516
+compression positive.
+
+59
+00:03:34.750 --> 00:03:39.324
+Lesson 3.3: Point, line and strip loads.
+
+60
+00:03:39.274 --> 00:03:44.449
+Methods in this lesson: Vertical stress increase under a point load; Vertical stress
+
+61
+00:03:44.449 --> 00:03:49.377
+increase under a line load; Vertical stress increase under a uniform strip load.
+
+62
+00:03:50.590 --> 00:03:53.502
+Vertical stress increase under a point load.
+
+63
+00:03:53.452 --> 00:03:56.521
+Elastic vertical stress increase at depth z and
+
+64
+00:03:56.521 --> 00:03:59.264
+radial offset r from a surface point load.
+
+65
+00:03:59.264 --> 00:04:01.429
+The governing equations are on screen.
+
+66
+00:04:01.429 --> 00:04:05.759
+The procedure: r equals square root x squared plus y squared.
+
+67
+00:04:05.759 --> 00:04:06.918
+Compute I1.
+
+68
+00:04:06.918 --> 00:04:09.728
+Delta sigma equals P I1 z squared.
+
+69
+00:04:09.728 --> 00:04:14.792
+Key assumption: Linear elastic, homogeneous, isotropic half-space.
+
+70
+00:04:16.030 --> 00:04:20.875
+Worked example, from Principles of Geotechnical Engineering, 7th ed.
+
+71
+00:04:20.825 --> 00:04:24.887
+The inputs are: point load, 5 kilonewtons; depth,
+
+72
+00:04:24.887 --> 00:04:28.866
+2 metres; radial distance square root, 5 metres.
+
+73
+00:04:30.090 --> 00:04:31.133
+Step 1.
+
+74
+00:04:31.083 --> 00:04:34.150
+r equals square root x squared plus y squared.
+
+75
+00:04:34.150 --> 00:04:40.439
+vertical stress increase comes out at 0.004217 kilopascals.
+
+76
+00:04:40.439 --> 00:04:45.671
+influence factor comes out at 0.003374.
+
+77
+00:04:46.890 --> 00:04:48.694
+Now compare with the source.
+
+78
+00:04:48.644 --> 00:04:57.677
+The source gives vertical stress increase as 0.0043; the engine gives 0.004217.
+
+79
+00:04:57.677 --> 00:05:02.806
+Every value agrees within the example's relative tolerance of 0.03.
+
+80
+00:05:02.806 --> 00:05:06.736
+You can repeat this in the calculator below the video with Load example.
+
+81
+00:05:07.960 --> 00:05:10.846
+Vertical stress increase under a line load.
+
+82
+00:05:10.796 --> 00:05:14.572
+Stress increase at below a vertical line load q per unit length.
+
+83
+00:05:14.572 --> 00:05:16.737
+The governing equations are on screen.
+
+84
+00:05:16.737 --> 00:05:19.211
+The procedure: Apply formula.
+
+85
+00:05:19.211 --> 00:05:21.337
+superpose for several lines.
+
+86
+00:05:21.337 --> 00:05:23.979
+Key assumption: Elastic half-space.
+
+87
+00:05:25.210 --> 00:05:28.728
+Vertical stress increase under a uniform strip load.
+
+88
+00:05:28.678 --> 00:05:31.076
+Stress increase at below a flexible strip
+
+89
+00:05:31.076 --> 00:05:33.123
+of width B with uniform pressure q.
+
+90
+00:05:33.123 --> 00:05:35.288
+The governing equations are on screen.
+
+91
+00:05:35.288 --> 00:05:39.077
+The procedure: Compute angles subtended by strip edges.
+
+92
+00:05:39.077 --> 00:05:40.417
+Apply formula.
+
+93
+00:05:40.417 --> 00:05:44.064
+Key assumption: Elastic half-space, flexible load.
+
+94
+00:05:45.290 --> 00:05:50.380
+Lesson 3.4: Circular, rectangular and embankment loads.
+
+95
+00:05:50.330 --> 00:05:55.910
+2:1. Newmark influence chart - chart method, not implemented as a function.
+
+96
+00:05:55.910 --> 00:05:57.855
+use superposition instead.
+
+97
+00:05:57.855 --> 00:06:03.319
+Layered elastic systems and deformation of layered soil: Verruijt chapter 31.
+
+98
+00:06:03.319 --> 00:06:08.520
+Methods in this lesson: Vertical stress increase under a uniformly loaded flexible
+
+99
+00:06:08.520 --> 00:06:13.530
+circular area; Vertical stress under the corner of a uniformly loaded rectangle
+
+100
+00:06:13.530 --> 00:06:19.428
+with superposition; Vertical stress under an embankment; 2:1 approximate stress distribution.
+
+101
+00:06:20.640 --> 00:06:23.977
+Lesson 3.5: Further concepts.
+
+102
+00:06:23.927 --> 00:06:29.417
+Elastic parameters E, nu, G, K, drained and undrained.
+
+103
+00:06:29.417 --> 00:06:33.077
+tangent moduli - Verruijt chapter 12-13.
+
+104
+00:06:33.077 --> 00:06:34.571
+Budhu chapter 7.
+
+105
+00:06:34.571 --> 00:06:36.092
+Potts chapter 5.
+
+106
+00:06:37.320 --> 00:06:44.285
+To recap, this episode covered Effective stress, capillarity, artesian heave; Mohr's circle and
+
+107
+00:06:44.285 --> 00:06:50.296
+the pole; Point, line and strip loads; Circular, rectangular and embankment loads.
+
+108
+00:06:50.246 --> 00:06:52.888
+2:1; Further concepts.
+
+109
+00:06:52.888 --> 00:06:56.890
+Below the video you will find the lesson notes with their sources, every
+
+110
+00:06:56.890 --> 00:07:01.058
+equation, the calculators with their worked examples, the quiz and the lab.
+
+111
+00:07:01.058 --> 00:07:05.530
+Next episode: Episode 4: Permeability and seepage.
+

@@ -1,0 +1,482 @@
+WEBVTT
+
+1
+00:00:00.450 --> 00:00:03.017
+Welcome to episode 6 of the Geotechnical
+
+2
+00:00:03.017 --> 00:00:06.803
+Engineering Masterclass: Shear strength and critical state.
+
+3
+00:00:06.753 --> 00:00:11.730
+In this episode we cover 4 lessons: Mohr-Coulomb and test interpretation;
+
+4
+00:00:11.730 --> 00:00:17.867
+Undrained behaviour and pore pressures; Critical state soil mechanics; Mobilised undrained
+
+5
+00:00:17.867 --> 00:00:22.912
+strength for stability, s u equals 0.22 sigma prime p Terzaghi-Peck-Mesri.
+
+6
+00:00:24.130 --> 00:00:28.176
+Lesson 6.1: Mohr-Coulomb and test interpretation.
+
+7
+00:00:28.126 --> 00:00:32.334
+Failure envelope tau equals c prime plus sigma prime tan phi
+
+8
+00:00:32.334 --> 00:00:38.435
+prime, drained or undrained parameters, peak versus critical-state strength, dilatancy.
+
+9
+00:00:38.435 --> 00:00:44.111
+Methods in this lesson: Fit Mohr-Coulomb envelope to direct shear data; Friction angle
+
+10
+00:00:44.111 --> 00:00:48.862
+from a triaxial failure circle c equals 0 and failure plane angle; Major
+
+11
+00:00:48.862 --> 00:00:54.208
+principal stress at failure Mohr-Coulomb; Modified failure envelope in p-q space.
+
+12
+00:00:55.420 --> 00:00:58.242
+Fit Mohr-Coulomb envelope to direct shear data.
+
+13
+00:00:58.192 --> 00:01:01.346
+Least-squares straight line tau f equals c plus sigma
+
+14
+00:01:01.346 --> 00:01:04.738
+tan through direct-shear or any sigma-tau failure points.
+
+15
+00:01:04.738 --> 00:01:07.522
+optionally from forces and specimen area.
+
+16
+00:01:07.522 --> 00:01:09.687
+The governing equations are on screen.
+
+17
+00:01:09.687 --> 00:01:12.741
+The procedure: Convert forces to stresses.
+
+18
+00:01:12.741 --> 00:01:14.455
+Regress tau on sigma.
+
+19
+00:01:14.455 --> 00:01:17.029
+Report c prime, phi prime and phi r.
+
+20
+00:01:17.029 --> 00:01:21.104
+Key assumption: Linear envelope over stress range tested.
+
+21
+00:01:22.340 --> 00:01:25.543
+Friction angle from a triaxial failure circle
+
+22
+00:01:25.543 --> 00:01:28.035
+c equals 0 and failure plane angle.
+
+23
+00:01:27.985 --> 00:01:32.728
+Friction angle from principal stresses at failure, and failure-plane inclination.
+
+24
+00:01:32.728 --> 00:01:34.893
+The governing equations are on screen.
+
+25
+00:01:34.893 --> 00:01:39.210
+The procedure: sigma1 equals sigma3 plus deviator.
+
+26
+00:01:39.210 --> 00:01:42.625
+Apply sin formula to total and effective circles.
+
+27
+00:01:42.625 --> 00:01:45.885
+theta equals 45 plus phi prime over 2.
+
+28
+00:01:45.885 --> 00:01:48.501
+Key assumption: Envelope through origin.
+
+29
+00:01:49.720 --> 00:01:52.645
+Major principal stress at failure Mohr-Coulomb.
+
+30
+00:01:52.595 --> 00:01:57.466
+Predict sigma1 at failure for a given confining stress and strength parameters.
+
+31
+00:01:57.466 --> 00:01:59.631
+The governing equations are on screen.
+
+32
+00:01:59.631 --> 00:02:02.002
+The procedure: Apply equation.
+
+33
+00:02:02.002 --> 00:02:06.087
+12.8. Key assumption: Linear M-C envelope.
+
+34
+00:02:07.310 --> 00:02:10.338
+Modified failure envelope in p-q space.
+
+35
+00:02:10.288 --> 00:02:14.515
+Convert Mohr-Coulomb to the p-q MIT or Lambe s-t envelope
+
+36
+00:02:14.515 --> 00:02:18.149
+q equals m plus p tan used for stress-path plots.
+
+37
+00:02:18.149 --> 00:02:20.314
+The governing equations are on screen.
+
+38
+00:02:20.314 --> 00:02:22.891
+The procedure: Apply relations.
+
+39
+00:02:24.130 --> 00:02:28.975
+Worked example, from Principles of Geotechnical Engineering, 7th ed.
+
+40
+00:02:28.925 --> 00:02:34.608
+The inputs are: friction angle, 30 degrees; cohesion, 10 kilopascals.
+
+41
+00:02:35.840 --> 00:02:36.883
+Step 1.
+
+42
+00:02:36.833 --> 00:02:38.290
+Apply relations.
+
+43
+00:02:38.290 --> 00:02:43.354
+slope angle of Kf line comes out at 26.57 degrees.
+
+44
+00:02:43.354 --> 00:02:47.039
+intercept comes out at 8.66 kilopascals.
+
+45
+00:02:48.270 --> 00:02:50.074
+Now compare with the source.
+
+46
+00:02:50.024 --> 00:02:53.620
+The source gives slope angle of Kf
+
+47
+00:02:53.620 --> 00:02:57.640
+line as 26.57; the engine gives 26.57.
+
+48
+00:02:57.640 --> 00:03:03.142
+The source gives intercept as 8.66; the engine gives 8.66.
+
+49
+00:03:03.142 --> 00:03:07.039
+Every value agrees within the example's relative tolerance of
+
+50
+00:03:07.039 --> 00:03:09.147
+1 times ten to the power minus 9.
+
+51
+00:03:09.147 --> 00:03:13.078
+You can repeat this in the calculator below the video with Load example.
+
+52
+00:03:14.310 --> 00:03:18.562
+Lesson 6.2: Undrained behaviour and pore pressures.
+
+53
+00:03:18.512 --> 00:03:24.569
+Direct shear, triaxial, unconfined compression, vane, simple shear, Dutch cell.
+
+54
+00:03:24.569 --> 00:03:27.185
+Skempton A and B parameters -.
+
+55
+00:03:27.185 --> 00:03:29.633
+undrained behaviour and stress paths.
+
+56
+00:03:29.633 --> 00:03:33.689
+Methods in this lesson: Undrained shear strength from unconfined
+
+57
+00:03:33.689 --> 00:03:37.365
+compression UU; Skempton pore pressure parameters A and B.
+
+58
+00:03:38.590 --> 00:03:41.772
+Undrained shear strength from unconfined compression UU.
+
+59
+00:03:41.722 --> 00:03:44.686
+cu as half the deviator stress at failure.
+
+60
+00:03:44.686 --> 00:03:48.166
+sensitivity from undisturbed or remoulded strengths.
+
+61
+00:03:48.166 --> 00:03:50.331
+The governing equations are on screen.
+
+62
+00:03:50.331 --> 00:03:53.552
+The procedure: cu equals qu over 2.
+
+63
+00:03:53.552 --> 00:03:55.576
+St from remoulded test.
+
+64
+00:03:55.576 --> 00:04:00.009
+Key assumption: Saturated clay, phi equals 0 analysis.
+
+65
+00:04:01.240 --> 00:04:06.806
+Skempton pore pressure parameters A and B. Excess pore pressure in undrained loading
+
+66
+00:04:06.806 --> 00:04:11.510
+from changes in total stress, or back-calculate A and B from test data.
+
+67
+00:04:11.460 --> 00:04:13.625
+The governing equations are on screen.
+
+68
+00:04:13.625 --> 00:04:17.079
+The procedure: Determine B in saturation stage.
+
+69
+00:04:17.079 --> 00:04:19.849
+A at failure Af from deviator stage.
+
+70
+00:04:19.849 --> 00:04:21.151
+Apply equation.
+
+71
+00:04:21.151 --> 00:04:23.496
+Key assumption: Undrained loading.
+
+72
+00:04:24.730 --> 00:04:28.518
+Lesson 6.3: Critical state soil mechanics.
+
+73
+00:04:28.468 --> 00:04:33.303
+Normal consolidation line, critical state line, yield surface, prediction
+
+74
+00:04:33.303 --> 00:04:37.476
+of drained and undrained response, undrained strength from CSM.
+
+75
+00:04:37.476 --> 00:04:43.017
+Small-strain stiffness, anisotropy, effects of stress path, rate, structure.
+
+76
+00:04:43.017 --> 00:04:45.504
+partially saturated soil, suction.
+
+77
+00:04:45.504 --> 00:04:49.899
+Methods in this lesson: Undrained shear strength from the critical state model.
+
+78
+00:04:51.130 --> 00:04:55.796
+Lesson 6.4: Mobilised undrained strength for stability, s
+
+79
+00:04:55.796 --> 00:04:59.725
+u equals 0.22 sigma prime p Terzaghi-Peck-Mesri.
+
+80
+00:04:59.675 --> 00:05:05.925
+phi prime from SPT or CPT and Dr. su from SPT, CPT, vane.
+
+81
+00:05:05.925 --> 00:05:07.652
+typical strength tables.
+
+82
+00:05:07.652 --> 00:05:13.593
+Mobilised undrained strength for stability of soft clays: Bjerrum-corrected vane s u
+
+83
+00:05:13.593 --> 00:05:17.200
+equals mu s u. Mesri s u equals 0.22 sigma prime p.
+
+84
+00:05:17.200 --> 00:05:23.141
+Methods in this lesson: Mobilised undrained shear strength for stability analysis: s
+
+85
+00:05:23.141 --> 00:05:29.507
+u equals 0.22 sigma prime p, Bjerrum-corrected vane, and initial slope-failure correction.
+
+86
+00:05:30.730 --> 00:05:35.626
+Mobilised undrained shear strength for stability analysis: s u equals
+
+87
+00:05:35.626 --> 00:05:41.374
+0.22 sigma prime p, Bjerrum-corrected vane, and initial slope-failure correction.
+
+88
+00:05:41.324 --> 00:05:45.750
+Undrained strength of soft inorganic clays to use in embankment, footing and
+
+89
+00:05:45.750 --> 00:05:50.293
+excavation stability, and for initial failures of natural slopes in soft clay.
+
+90
+00:05:50.293 --> 00:05:52.458
+The governing equations are on screen.
+
+91
+00:05:52.458 --> 00:05:58.837
+The procedure: sigma prime p from B-to-A quality oedometer tests or piezocone correlations.
+
+92
+00:05:58.837 --> 00:06:01.027
+equation 20.10.
+
+93
+00:06:01.027 --> 00:06:03.244
+Cross-check with Bjerrum-corrected vane.
+
+94
+00:06:03.244 --> 00:06:08.076
+For initial failures of slopes in soft clays use equation 20.14.
+
+95
+00:06:09.320 --> 00:06:14.010
+Worked example, from Soil Mechanics in Engineering Practice, 3rd ed.
+
+96
+00:06:13.960 --> 00:06:22.378
+The inputs are: preconsolidation pressure, 100 kilopascals; field vane strength, 30 kilopascals; Bjerrum
+
+97
+00:06:22.378 --> 00:06:28.934
+correction factor for PI, 0.8; in situ vertical effective stress, 50 kilopascals.
+
+98
+00:06:30.150 --> 00:06:31.193
+Step 1.
+
+99
+00:06:31.143 --> 00:06:36.285
+sigma prime p from B-to-A quality oedometer tests or piezocone correlations.
+
+100
+00:06:36.285 --> 00:06:40.525
+equation 20.10 comes out at 22 kilopascals.
+
+101
+00:06:40.525 --> 00:06:44.468
+equation 20.9 comes out at 24 kilopascals.
+
+102
+00:06:45.700 --> 00:06:46.795
+Step 2.
+
+103
+00:06:46.745 --> 00:06:48.936
+equation 20.10.
+
+104
+00:06:48.936 --> 00:06:54.013
+slope correction sigma primevo or sigma primep comes out at 0.5.
+
+105
+00:06:54.013 --> 00:06:58.175
+equation 20.14 comes out at 15 kilopascals.
+
+106
+00:06:59.400 --> 00:07:01.204
+Now compare with the source.
+
+107
+00:07:01.154 --> 00:07:06.502
+The source gives equation 20.10 as 22; the engine gives 22.
+
+108
+00:07:06.502 --> 00:07:11.811
+The source gives equation 20.9 as 24; the engine gives 24.
+
+109
+00:07:11.811 --> 00:07:15.985
+The source gives slope correction sigma primevo or
+
+110
+00:07:15.985 --> 00:07:19.491
+sigma primep as 0.5; the engine gives 0.5.
+
+111
+00:07:19.491 --> 00:07:24.504
+The source gives equation 20.14 as 15; the engine gives 15.
+
+112
+00:07:24.504 --> 00:07:28.401
+Every value agrees within the example's relative tolerance of
+
+113
+00:07:28.401 --> 00:07:30.509
+1 times ten to the power minus 9.
+
+114
+00:07:30.509 --> 00:07:34.440
+You can repeat this in the calculator below the video with Load example.
+
+115
+00:07:35.660 --> 00:07:41.657
+To recap, this episode covered Mohr-Coulomb and test interpretation; Undrained behaviour
+
+116
+00:07:41.657 --> 00:07:47.314
+and pore pressures; Critical state soil mechanics; Mobilised undrained strength for
+
+117
+00:07:47.314 --> 00:07:51.471
+stability, s u equals 0.22 sigma prime p Terzaghi-Peck-Mesri.
+
+118
+00:07:51.421 --> 00:07:55.423
+Below the video you will find the lesson notes with their sources, every
+
+119
+00:07:55.423 --> 00:07:59.591
+equation, the calculators with their worked examples, the quiz and the lab.
+
+120
+00:07:59.591 --> 00:08:04.914
+Next episode: Episode 7: Bearing capacity and shallow foundations.
+

@@ -1,0 +1,394 @@
+WEBVTT
+
+1
+00:00:00.450 --> 00:00:06.712
+Welcome to episode 11 of the Geotechnical Engineering Masterclass: Compaction and ground improvement.
+
+2
+00:00:06.662 --> 00:00:11.869
+In this episode we cover 6 lessons: Field compaction control; Earthworks
+
+3
+00:00:11.869 --> 00:00:20.619
+quantities; Vibro-techniques; Preloading, drains, grouting and stabilisation; Prefabricated drains; Geosynthetic filters.
+
+4
+00:00:21.830 --> 00:00:25.270
+Lesson 11.1: Field compaction control.
+
+5
+00:00:25.220 --> 00:00:32.862
+Standard and modified Proctor tests, zero-air-voids curve, optimum moisture content, factors affecting compaction.
+
+6
+00:00:32.862 --> 00:00:39.241
+Rollers smooth-wheel, sheepsfoot, pneumatic, vibratory, impact rollers, lift thickness.
+
+7
+00:00:39.241 --> 00:00:42.888
+Specification by relative compaction or end-product.
+
+8
+00:00:42.888 --> 00:00:46.470
+sand-cone, rubber balloon and nuclear density tests.
+
+9
+00:00:46.470 --> 00:00:52.154
+Methods in this lesson: Field unit weight by sand-cone method and relative compaction;
+
+10
+00:00:52.154 --> 00:00:57.242
+Field compaction control by core cutter: bulk or dry unit weight, void ratio,
+
+11
+00:00:57.242 --> 00:01:02.926
+saturation; Dry density of compacted soil from water content and degree of saturation.
+
+12
+00:01:04.160 --> 00:01:07.729
+Field unit weight by sand-cone method and relative compaction.
+
+13
+00:01:07.679 --> 00:01:14.135
+Field compaction control: in-place dry unit weight and relative compaction against laboratory maximum.
+
+14
+00:01:14.135 --> 00:01:16.300
+The governing equations are on screen.
+
+15
+00:01:16.300 --> 00:01:18.607
+The procedure: Weigh sand used.
+
+16
+00:01:18.607 --> 00:01:19.921
+Volume of hole.
+
+17
+00:01:19.921 --> 00:01:21.094
+Unit weights.
+
+18
+00:01:21.094 --> 00:01:25.849
+Compare with Proctor maximum spec typically R at least 90-95%.
+
+19
+00:01:25.849 --> 00:01:28.697
+Key assumption: Sand density calibrated.
+
+20
+00:01:29.930 --> 00:01:33.310
+Field compaction control by core cutter: bulk
+
+21
+00:01:33.310 --> 00:01:36.540
+or dry unit weight, void ratio, saturation.
+
+22
+00:01:36.490 --> 00:01:41.014
+In-place density and state of a compacted fill from a driven cylinder sample.
+
+23
+00:01:41.014 --> 00:01:43.178
+The governing equations are on screen.
+
+24
+00:01:43.178 --> 00:01:46.297
+The procedure: Weigh wet and oven-dry soil.
+
+25
+00:01:46.297 --> 00:01:51.529
+Unit weights, w, e, S. Compare gamma d with Proctor maximum.
+
+26
+00:01:51.529 --> 00:01:54.261
+Key assumption: Cylinder fully filled.
+
+27
+00:01:55.510 --> 00:01:59.399
+Worked example, from Geotechnical Engineering: Principles and
+
+28
+00:01:59.399 --> 00:02:02.906
+Practices of Soil Mechanics and Foundation Engineering.
+
+29
+00:02:02.856 --> 00:02:10.862
+The inputs are: cylinder volume, 600; wet soil mass, 1100 grams; dry soil
+
+30
+00:02:10.862 --> 00:02:18.320
+mass, 910 grams; Gs, 2.7; gamma w, 9.81 kilonewtons per cubic metre.
+
+31
+00:02:19.530 --> 00:02:20.573
+Step 1.
+
+32
+00:02:20.523 --> 00:02:22.482
+Weigh wet and oven-dry soil.
+
+33
+00:02:22.482 --> 00:02:27.147
+gamma t comes out at 17.98 kilonewtons per cubic metre.
+
+34
+00:02:27.147 --> 00:02:30.562
+w comes out at 0.2088.
+
+35
+00:02:31.790 --> 00:02:32.885
+Step 2.
+
+36
+00:02:32.835 --> 00:02:36.299
+Unit weights, w, e, S. gamma d comes
+
+37
+00:02:36.299 --> 00:02:40.245
+out at 14.88 kilonewtons per cubic metre.
+
+38
+00:02:40.245 --> 00:02:43.350
+e comes out at 0.7802.
+
+39
+00:02:44.580 --> 00:02:45.726
+Step 3.
+
+40
+00:02:45.676 --> 00:02:48.125
+Compare gamma d with Proctor maximum.
+
+41
+00:02:48.125 --> 00:02:51.321
+S comes out at 0.7225.
+
+42
+00:02:52.540 --> 00:02:54.344
+Now compare with the source.
+
+43
+00:02:54.294 --> 00:03:00.711
+The source gives gamma t as 17.99; the engine gives 17.98.
+
+44
+00:03:00.711 --> 00:03:07.361
+The source gives w as 0.209; the engine gives 0.2088.
+
+45
+00:03:07.361 --> 00:03:13.263
+The source gives gamma d as 14.88; the engine gives 14.88.
+
+46
+00:03:13.263 --> 00:03:19.191
+The source gives e as 0.78; the engine gives 0.7802.
+
+47
+00:03:19.191 --> 00:03:26.136
+The source gives S as 0.7235; the engine gives 0.7225.
+
+48
+00:03:26.136 --> 00:03:31.136
+Every value agrees within the example's relative tolerance of 0.01.
+
+49
+00:03:31.136 --> 00:03:35.067
+You can repeat this in the calculator below the video with Load example.
+
+50
+00:03:36.310 --> 00:03:41.103
+Dry density of compacted soil from water content and degree of saturation.
+
+51
+00:03:41.053 --> 00:03:44.623
+Back-estimate dry density or plot saturation lines.
+
+52
+00:03:44.623 --> 00:03:46.788
+The governing equations are on screen.
+
+53
+00:03:46.788 --> 00:03:51.827
+The procedure: Assume Gs if unknown 2.6-2.7.
+
+54
+00:03:51.827 --> 00:03:53.064
+Phase relation.
+
+55
+00:03:54.280 --> 00:03:57.772
+Lesson 11.1b: Earthworks quantities.
+
+56
+00:03:57.722 --> 00:04:00.958
+Methods in this lesson: Borrow pit excavation volume
+
+57
+00:04:00.958 --> 00:04:03.572
+and water to add for compacted embankment.
+
+58
+00:04:04.790 --> 00:04:09.158
+Borrow pit excavation volume and water to add for compacted embankment.
+
+59
+00:04:09.108 --> 00:04:12.613
+Earthworks quantities from borrow and compacted states.
+
+60
+00:04:12.613 --> 00:04:14.778
+The governing equations are on screen.
+
+61
+00:04:14.778 --> 00:04:17.987
+The procedure: Dry mass in compacted fill.
+
+62
+00:04:17.987 --> 00:04:19.134
+Borrow volume.
+
+63
+00:04:19.134 --> 00:04:20.435
+Water difference.
+
+64
+00:04:20.435 --> 00:04:24.533
+Key assumption: No losses or shrinkage beyond density change.
+
+65
+00:04:25.760 --> 00:04:28.917
+Lesson 11.2: Vibro-techniques.
+
+66
+00:04:28.867 --> 00:04:33.248
+Methods in this lesson: Vibroflotation backfill suitability number.
+
+67
+00:04:34.470 --> 00:04:37.549
+Vibroflotation backfill suitability number.
+
+68
+00:04:37.499 --> 00:04:39.845
+Rate backfill for vibroflotation.
+
+69
+00:04:39.845 --> 00:04:42.010
+The governing equations are on screen.
+
+70
+00:04:42.010 --> 00:04:46.146
+The procedure: Read D10, D20, D50.
+
+71
+00:04:46.146 --> 00:04:47.731
+SN, rating.
+
+72
+00:04:47.731 --> 00:04:50.244
+Key assumption: Granular backfill.
+
+73
+00:04:51.480 --> 00:04:57.098
+Lesson 11.3: Preloading, drains, grouting and stabilisation.
+
+74
+00:04:57.048 --> 00:05:02.989
+Specification and quality management of ground treatment: Charles section 9.10.
+
+75
+00:05:02.989 --> 00:05:06.172
+Subgrades and pavements: Look chapter 13.
+
+76
+00:05:07.390 --> 00:05:10.920
+Lesson 11.4: Prefabricated drains.
+
+77
+00:05:10.870 --> 00:05:16.437
+Core-cutter field density, dry density from w and S, borrow-pit quantities.
+
+78
+00:05:16.437 --> 00:05:20.533
+Prefabricated vertical drains: equivalent diameter and the
+
+79
+00:05:20.533 --> 00:05:23.641
+simplified Barron or Hansbo time equation -.
+
+80
+00:05:23.641 --> 00:05:25.819
+Compare with Budhu's form with smear in.
+
+81
+00:05:25.819 --> 00:05:31.876
+Geosynthetics: functions, polymer types, AASHTO M288 survivability.
+
+82
+00:05:31.876 --> 00:05:35.296
+geotextile filter retention AOS at most B
+
+83
+00:05:35.296 --> 00:05:39.968
+D85, permeability, permittivity and clogging criteria -.
+
+84
+00:05:39.968 --> 00:05:43.869
+MSE walls and reinforced slopes are worked in
+
+85
+00:05:43.869 --> 00:05:47.597
+Xiao SP 8.1-8.2 and Murthy full chapter 19.
+
+86
+00:05:48.830 --> 00:05:51.935
+Equivalent diameter of a prefabricated drain.
+
+87
+00:05:51.885 --> 00:05:55.738
+Convert a band drain to an equivalent circular drain diameter.
+
+88
+00:05:55.738 --> 00:05:57.903
+The governing equations are on screen.
+
+89
+00:05:57.903 --> 00:06:02.684
+The procedure: Perimeter-equivalent diameter for consolidation formulas.
+
+90
+00:06:02.684 --> 00:06:05.210
+Void-area and sand-drain equivalents.
+
+91
+00:06:05.210 --> 00:06:10.455
+Key assumption: d sand equals square root follows Koerner's void-area equivalence.
+
+92
+00:06:11.670 --> 00:06:15.175
+Lesson 11.5: Geosynthetic filters.
+
+93
+00:06:15.125 --> 00:06:22.960
+Methods in this lesson: Geotextile filter design: retention, permeability, permittivity and survivability.
+
+94
+00:06:24.170 --> 00:06:29.861
+To recap, this episode covered Field compaction control; Earthworks quantities;
+
+95
+00:06:29.861 --> 00:06:37.713
+Vibro-techniques; Preloading, drains, grouting and stabilisation; Prefabricated drains; Geosynthetic filters.
+
+96
+00:06:37.663 --> 00:06:41.665
+Below the video you will find the lesson notes with their sources, every
+
+97
+00:06:41.665 --> 00:06:45.833
+equation, the calculators with their worked examples, the quiz and the lab.
+
+98
+00:06:45.833 --> 00:06:51.168
+Next episode: Episode 12: Rock mechanics and rock mass classification.
+

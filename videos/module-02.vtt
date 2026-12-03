@@ -1,0 +1,478 @@
+WEBVTT
+
+1
+00:00:00.450 --> 00:00:03.095
+Welcome to episode 2 of the Geotechnical
+
+2
+00:00:03.095 --> 00:00:07.460
+Engineering Masterclass: Soil classification and index properties.
+
+3
+00:00:07.410 --> 00:00:12.889
+In this episode we cover 7 lessons: Soil origin and clay minerals;
+
+4
+00:00:12.889 --> 00:00:21.108
+Phase relationships; Grading; Plasticity; USCS and AASHTO; Laboratory compaction; Further concepts.
+
+5
+00:00:22.330 --> 00:00:26.092
+Lesson 2.1: Soil origin and clay minerals.
+
+6
+00:00:26.042 --> 00:00:32.563
+Rock cycle, weathering, transported soils, residual soils: Das PGE7 chapter 2.
+
+7
+00:00:32.563 --> 00:00:34.006
+Budhu chapter 2.
+
+8
+00:00:34.006 --> 00:00:35.462
+Murthy chapter 2.
+
+9
+00:00:35.462 --> 00:00:37.099
+Lancellotta chapter 1.
+
+10
+00:00:37.099 --> 00:00:38.697
+Charles chapter 3.
+
+11
+00:00:38.697 --> 00:00:40.707
+Verruijt chapter 2-3.
+
+12
+00:00:40.707 --> 00:00:43.968
+BCE303 lectures 1-2, 7.
+
+13
+00:00:43.968 --> 00:00:45.888
+Briaud chapter 2-3.
+
+14
+00:00:45.888 --> 00:00:52.434
+Clay minerals, diffuse double layer, soil structure: Das PGE7 chapter 2-4.
+
+15
+00:00:52.434 --> 00:00:54.960
+BCE303 lecture 7.
+
+16
+00:00:54.960 --> 00:00:56.597
+Lancellotta chapter 1.
+
+17
+00:00:57.850 --> 00:01:01.084
+Lesson 2.2: Phase relationships.
+
+18
+00:01:01.034 --> 00:01:07.155
+Definitions of e, n, w, S, Gs, unit weights and their identities.
+
+19
+00:01:07.155 --> 00:01:08.508
+Relative density.
+
+20
+00:01:08.508 --> 00:01:13.423
+Methods in this lesson: Phase relations from total mass, volume,
+
+21
+00:01:13.423 --> 00:01:18.338
+water content and Gs; Moist and saturated density from porosity,
+
+22
+00:01:18.338 --> 00:01:21.717
+Gs and w; Relative density of granular soil.
+
+23
+00:01:22.930 --> 00:01:27.967
+Phase relations from total mass, volume, water content and Gs. Compute
+
+24
+00:01:27.967 --> 00:01:33.291
+moist density, dry density, void ratio, porosity, degree of saturation and
+
+25
+00:01:33.291 --> 00:01:37.968
+water volume of a soil sample from basic laboratory measurements.
+
+26
+00:01:37.918 --> 00:01:40.083
+The governing equations are on screen.
+
+27
+00:01:40.083 --> 00:01:46.052
+The procedure: Compute bulk density M over V. Dry density equals bulk 1
+
+28
+00:01:46.052 --> 00:01:50.592
+plus w. Void ratio from rho d equals Gsrho w 1 plus e.
+
+29
+00:01:50.592 --> 00:01:55.972
+Porosity n equals e 1 plus e. Key assumption: Three-phase model.
+
+30
+00:01:57.200 --> 00:02:02.045
+Worked example, from Principles of Geotechnical Engineering, 7th ed.
+
+31
+00:02:01.995 --> 00:02:09.178
+The inputs are: total sample volume, 1.2 cubic metres; total mass,
+
+32
+00:02:09.178 --> 00:02:16.905
+2350 kilograms; water content, 0.086; specific gravity of solids, 2.71.
+
+33
+00:02:18.120 --> 00:02:19.163
+Step 1.
+
+34
+00:02:19.113 --> 00:02:22.928
+Compute bulk density M over V. moist density
+
+35
+00:02:22.928 --> 00:02:26.742
+comes out at 1958 kilograms per cubic metre.
+
+36
+00:02:26.742 --> 00:02:31.678
+dry density comes out at 1803 kilograms per cubic metre.
+
+37
+00:02:32.900 --> 00:02:33.995
+Step 2.
+
+38
+00:02:33.945 --> 00:02:40.723
+Dry density equals bulk 1 plus w. void ratio comes out at 0.5028.
+
+39
+00:02:40.723 --> 00:02:44.551
+porosity comes out at 0.3346.
+
+40
+00:02:45.780 --> 00:02:46.926
+Step 3.
+
+41
+00:02:46.876 --> 00:02:50.535
+Void ratio from rho d equals Gsrho w 1
+
+42
+00:02:50.535 --> 00:02:55.253
+plus e. degree of saturation comes out at 0.4635.
+
+43
+00:02:55.253 --> 00:02:59.686
+volume of water comes out at 0.1861 cubic metres.
+
+44
+00:03:00.900 --> 00:03:02.704
+Now compare with the source.
+
+45
+00:03:02.654 --> 00:03:08.465
+The source gives moist density as 1958; the engine gives 1958.
+
+46
+00:03:08.465 --> 00:03:13.955
+The source gives dry density as 1803; the engine gives 1803.
+
+47
+00:03:13.955 --> 00:03:21.262
+The source gives void ratio as 0.503; the engine gives 0.5028.
+
+48
+00:03:21.262 --> 00:03:28.375
+The source gives porosity as 0.335; the engine gives 0.3346.
+
+49
+00:03:28.375 --> 00:03:35.824
+The source gives degree of saturation as 0.463; the engine gives 0.4635.
+
+50
+00:03:35.824 --> 00:03:41.481
+Every value agrees within the example's relative tolerance of 0.005.
+
+51
+00:03:41.481 --> 00:03:45.411
+You can repeat this in the calculator below the video with Load example.
+
+52
+00:03:46.640 --> 00:03:50.303
+Moist and saturated density from porosity, Gs and
+
+53
+00:03:50.303 --> 00:03:53.817
+w. Moist and saturated densities from porosity.
+
+54
+00:03:53.767 --> 00:03:56.718
+mass of water needed to saturate a given volume.
+
+55
+00:03:56.718 --> 00:03:58.883
+The governing equations are on screen.
+
+56
+00:03:58.883 --> 00:04:04.052
+The procedure: Moist density from n, Gs, w. Saturated density
+
+57
+00:04:04.052 --> 00:04:08.458
+from n, Gs. Difference x volume equals water to add.
+
+58
+00:04:08.458 --> 00:04:11.770
+Key assumption: Void ratio unchanged on wetting.
+
+59
+00:04:12.990 --> 00:04:15.490
+Relative density of granular soil.
+
+60
+00:04:15.440 --> 00:04:18.490
+Relative density Dr of a sand from in-situ
+
+61
+00:04:18.490 --> 00:04:20.813
+void ratio and its emax or emin.
+
+62
+00:04:20.813 --> 00:04:23.442
+optionally compute e from moist unit weight.
+
+63
+00:04:23.442 --> 00:04:25.607
+The governing equations are on screen.
+
+64
+00:04:25.607 --> 00:04:30.581
+The procedure: If e not given, compute from gamma, w, Gs.
+
+65
+00:04:30.581 --> 00:04:33.120
+Dr equals emax-e emax-emin.
+
+66
+00:04:33.120 --> 00:04:45.646
+Describe: 0-15% very loose, 15-50% loose, 50-70% medium, 70-85% dense, 85-100% very dense.
+
+67
+00:04:45.646 --> 00:04:49.976
+Key assumption: emax or emin from standard tests on the same soil.
+
+68
+00:04:51.220 --> 00:04:53.823
+Lesson 2.3: Grading.
+
+69
+00:04:53.773 --> 00:04:58.902
+Sieve and hydrometer analysis, D10 or D30 or D60,
+
+70
+00:04:58.902 --> 00:05:03.193
+Cu and Cc, gap or uniform or well graded.
+
+71
+00:05:03.193 --> 00:05:06.667
+Methods in this lesson: Particle size D x from sieve
+
+72
+00:05:06.667 --> 00:05:12.213
+data log-linear interpolation; Uniformity coefficient and coefficient of gradation.
+
+73
+00:05:13.440 --> 00:05:17.550
+Particle size D x from sieve data log-linear interpolation.
+
+74
+00:05:17.500 --> 00:05:20.754
+Interpolate any characteristic size from a sieve or
+
+75
+00:05:20.754 --> 00:05:24.072
+hydrometer table instead of reading a plotted curve.
+
+76
+00:05:24.072 --> 00:05:26.237
+The governing equations are on screen.
+
+77
+00:05:26.237 --> 00:05:28.866
+The procedure: Sort by size.
+
+78
+00:05:28.866 --> 00:05:30.593
+Find bracketing points.
+
+79
+00:05:30.593 --> 00:05:33.505
+Interpolate linearly in percent versus log.
+
+80
+00:05:33.505 --> 00:05:37.500
+Key assumption: PSD curve is smooth between sieves.
+
+81
+00:05:38.730 --> 00:05:42.338
+Uniformity coefficient and coefficient of gradation.
+
+82
+00:05:42.288 --> 00:05:45.606
+Describe grading of coarse soil from D10, D30,
+
+83
+00:05:45.606 --> 00:05:49.285
+D60 read from the particle-size distribution curve.
+
+84
+00:05:49.285 --> 00:05:51.450
+The governing equations are on screen.
+
+85
+00:05:51.450 --> 00:05:55.644
+The procedure: Read D10, D30, D60 from PSD curve
+
+86
+00:05:55.644 --> 00:06:00.625
+interpolate on log scale minus see index.psd interpolate.
+
+87
+00:06:00.625 --> 00:06:05.303
+Compute Cu, Cc. Compare with USCS grading criteria.
+
+88
+00:06:05.303 --> 00:06:12.326
+Key assumption: Sieve plus hydrometer analysis per DAS-PGE7 section 2.5.
+
+89
+00:06:13.550 --> 00:06:16.281
+Lesson 2.4: Plasticity.
+
+90
+00:06:16.231 --> 00:06:21.128
+Atterberg limits, PI, LI, consistency index, activity.
+
+91
+00:06:21.128 --> 00:06:25.534
+Methods in this lesson: Plasticity, liquidity, consistency index
+
+92
+00:06:25.534 --> 00:06:28.976
+and activity; Shrinkage limit from shrinkage test.
+
+93
+00:06:30.200 --> 00:06:34.401
+Plasticity, liquidity, consistency index and activity.
+
+94
+00:06:34.351 --> 00:06:39.492
+Derived Atterberg indices used to judge consistency and clay mineral activity.
+
+95
+00:06:39.492 --> 00:06:41.657
+The governing equations are on screen.
+
+96
+00:06:41.657 --> 00:06:47.327
+The procedure: PI equals LL-PL. LI, CI from natural w.
+
+97
+00:06:47.327 --> 00:06:49.402
+A equals PI clay fraction.
+
+98
+00:06:49.402 --> 00:06:53.603
+Key assumption: LL, PL on minus No.40 fraction.
+
+99
+00:06:54.840 --> 00:06:59.066
+Lesson 2.5: USCS and AASHTO.
+
+100
+00:06:59.016 --> 00:07:00.692
+USCS -.
+
+101
+00:07:00.692 --> 00:07:02.947
+AASHTO with group index -.
+
+102
+00:07:02.947 --> 00:07:05.163
+Indian Standard classification.
+
+103
+00:07:05.163 --> 00:07:08.076
+field description per BS 5930.
+
+104
+00:07:08.076 --> 00:07:12.255
+Methods in this lesson: Unified Soil Classification System
+
+105
+00:07:12.255 --> 00:07:16.362
+group symbol; AASHTO soil classification and group index.
+
+106
+00:07:17.590 --> 00:07:20.824
+Lesson 2.6: Laboratory compaction.
+
+107
+00:07:20.774 --> 00:07:25.160
+Methods in this lesson: Proctor compaction curve, maximum dry unit
+
+108
+00:07:25.160 --> 00:07:29.879
+weight and saturation lines; Empirical modified Proctor max dry density
+
+109
+00:07:29.879 --> 00:07:33.867
+and optimum moisture; Relative compaction and field density.
+
+110
+00:07:35.080 --> 00:07:38.211
+Lesson 2.7: Further concepts.
+
+111
+00:07:38.161 --> 00:07:44.114
+Look's handbook gives typical ranges of unit weight, strength, stiffness,
+
+112
+00:07:44.114 --> 00:07:48.599
+permeability, for screening data: chapter 5, 7, 10, 11.
+
+113
+00:07:48.599 --> 00:07:50.803
+Use these as plausibility checks.
+
+114
+00:07:50.803 --> 00:07:54.643
+method inputs carry min over max ranges that raise warnings.
+
+115
+00:07:55.860 --> 00:08:01.369
+To recap, this episode covered Soil origin and clay minerals; Phase
+
+116
+00:08:01.369 --> 00:08:09.017
+relationships; Grading; Plasticity; USCS and AASHTO; Laboratory compaction; Further concepts.
+
+117
+00:08:08.967 --> 00:08:12.969
+Below the video you will find the lesson notes with their sources, every
+
+118
+00:08:12.969 --> 00:08:17.137
+equation, the calculators with their worked examples, the quiz and the lab.
+
+119
+00:08:17.137 --> 00:08:22.021
+Next episode: Episode 3: Effective stress and stresses in soil.
+

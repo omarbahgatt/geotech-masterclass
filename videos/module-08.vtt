@@ -1,0 +1,514 @@
+WEBVTT
+
+1
+00:00:00.450 --> 00:00:06.004
+Welcome to episode 8 of the Geotechnical Engineering Masterclass: Deep foundations.
+
+2
+00:00:05.954 --> 00:00:10.747
+In this episode we cover 9 lessons: Piles in sand; Piles in clay.
+
+3
+00:00:10.747 --> 00:00:16.935
+alpha, lambda and beta methods; Downdrag and groups; Pile settlement; Layered static
+
+4
+00:00:16.935 --> 00:00:23.860
+capacity and Eurocode 7 load-test resistance; Pile-driving formulae; Uplift, drilled piers and
+
+5
+00:00:23.860 --> 00:00:28.943
+groups; Laterally loaded piles; p-y curves for lateral pile analysis.
+
+6
+00:00:30.160 --> 00:00:33.059
+Lesson 8.1: Piles in sand.
+
+7
+00:00:33.009 --> 00:00:36.604
+Driven, bored or cast-in-place, drilled shafts.
+
+8
+00:00:36.604 --> 00:00:39.027
+displacement versus non-displacement.
+
+9
+00:00:39.027 --> 00:00:40.509
+when piles are needed.
+
+10
+00:00:40.509 --> 00:00:46.394
+Methods in this lesson: Pile point end-bearing capacity in sand - Meyerhof; Pile
+
+11
+00:00:46.394 --> 00:00:51.617
+skin friction in sand with critical depth K, delta, L prime equals 15D.
+
+12
+00:00:52.860 --> 00:00:56.249
+Pile point end-bearing capacity in sand - Meyerhof.
+
+13
+00:00:56.199 --> 00:00:59.368
+Ultimate point load of a driven pile in sand from
+
+14
+00:00:59.368 --> 00:01:02.861
+Nq with limiting unit point resistance, or from SPT N.
+
+15
+00:01:02.861 --> 00:01:05.026
+The governing equations are on screen.
+
+16
+00:01:05.026 --> 00:01:08.041
+The procedure: Nq from Meyerhof chart.
+
+17
+00:01:08.041 --> 00:01:10.773
+Compute strength-based and limiting values.
+
+18
+00:01:10.773 --> 00:01:11.946
+take smaller.
+
+19
+00:01:11.946 --> 00:01:13.660
+SPT form with limit.
+
+20
+00:01:13.660 --> 00:01:18.621
+Key assumption: Homogeneous sand, tip embedded at least critical ratio.
+
+21
+00:01:19.860 --> 00:01:24.653
+Worked example, from Fundamentals of Geotechnical Engineering, 3rd ed.
+
+22
+00:01:24.603 --> 00:01:31.866
+The inputs are: pile tip area, 0.0929 square metres; effective vertical
+
+23
+00:01:31.866 --> 00:01:39.846
+stress at tip, 201.6 kilopascals; Meyerhof bearing factor, 120; friction angle
+
+24
+00:01:39.846 --> 00:01:46.291
+at tip, 35 degrees; average N60 near tip, 16; embedment length,
+
+25
+00:01:46.291 --> 00:01:51.201
+12 metres; pile width or diameter, 0.305 metres.
+
+26
+00:01:52.420 --> 00:01:53.463
+Step 1.
+
+27
+00:01:53.413 --> 00:01:55.282
+Nq from Meyerhof chart.
+
+28
+00:01:55.282 --> 00:02:00.321
+Ap q prime Nq comes out at 2247 kilonewtons.
+
+29
+00:02:00.321 --> 00:02:04.302
+Ap ql comes out at 390.3 kilonewtons.
+
+30
+00:02:05.520 --> 00:02:06.615
+Step 2.
+
+31
+00:02:06.565 --> 00:02:09.297
+Compute strength-based and limiting values.
+
+32
+00:02:09.297 --> 00:02:10.470
+take smaller.
+
+33
+00:02:10.470 --> 00:02:14.761
+governing strength-based comes out at 390.3 kilonewtons.
+
+34
+00:02:14.761 --> 00:02:19.129
+SPT-based comes out at 2339 kilonewtons.
+
+35
+00:02:20.350 --> 00:02:21.496
+Step 3.
+
+36
+00:02:21.446 --> 00:02:23.160
+SPT form with limit.
+
+37
+00:02:23.160 --> 00:02:27.580
+SPT limit comes out at 594.6 kilonewtons.
+
+38
+00:02:27.580 --> 00:02:32.439
+min of SPT forms comes out at 594.6 kilonewtons.
+
+39
+00:02:33.670 --> 00:02:35.474
+Now compare with the source.
+
+40
+00:02:35.424 --> 00:02:41.918
+The source gives Ap q prime Nq as 2247; the engine gives 2247.
+
+41
+00:02:41.918 --> 00:02:48.684
+The source gives Ap ql as 390.3; the engine gives 390.3.
+
+42
+00:02:48.684 --> 00:02:55.630
+The source gives governing strength-based as 390.3; the engine gives 390.3.
+
+43
+00:02:55.630 --> 00:03:01.313
+The source gives SPT-based as 2339; the engine gives 2339.
+
+44
+00:03:01.313 --> 00:03:08.851
+The source gives SPT limit as 594.6; the engine gives 594.6.
+
+45
+00:03:08.851 --> 00:03:14.328
+Every value agrees within the example's relative tolerance of 0.003.
+
+46
+00:03:14.328 --> 00:03:18.259
+You can repeat this in the calculator below the video with Load example.
+
+47
+00:03:19.510 --> 00:03:22.637
+Pile skin friction in sand with critical
+
+48
+00:03:22.637 --> 00:03:25.373
+depth K, delta, L prime equals 15D.
+
+49
+00:03:25.323 --> 00:03:28.592
+Frictional resistance of a pile in sand assuming effective
+
+50
+00:03:28.592 --> 00:03:31.805
+stress increases to a critical depth then stays constant.
+
+51
+00:03:31.805 --> 00:03:33.970
+The governing equations are on screen.
+
+52
+00:03:33.970 --> 00:03:37.101
+The procedure: Critical depth 15D.
+
+53
+00:03:37.101 --> 00:03:41.418
+Integrate triangular part to L prime and rectangular part below.
+
+54
+00:03:41.418 --> 00:03:42.217
+Sum.
+
+55
+00:03:42.217 --> 00:03:48.119
+Key assumption: Uniform sand, dry or above WT or gamma prime used.
+
+56
+00:03:49.360 --> 00:03:52.143
+Lesson 8.2: Piles in clay.
+
+57
+00:03:52.093 --> 00:03:54.748
+alpha, lambda and beta methods.
+
+58
+00:03:54.748 --> 00:03:59.496
+Methods in this lesson: Pile capacity in clay - alpha and lambda methods
+
+59
+00:03:59.496 --> 00:04:04.309
+with point load 9 cu Ap; Effective-stress method for pile shaft friction.
+
+60
+00:04:05.530 --> 00:04:09.151
+Pile capacity in clay - alpha and lambda methods with
+
+61
+00:04:09.151 --> 00:04:13.046
+point load 9 cu Ap. Ultimate and allowable axial capacity
+
+62
+00:04:13.046 --> 00:04:16.599
+of a pile in saturated clay by total-stress methods.
+
+63
+00:04:16.549 --> 00:04:18.714
+The governing equations are on screen.
+
+64
+00:04:18.714 --> 00:04:23.418
+The procedure: Qp equals 9 cu Ap. alpha from chart.
+
+65
+00:04:23.418 --> 00:04:27.864
+lambda from table with mean sigma prime and cu. Allowable with FS.
+
+66
+00:04:27.864 --> 00:04:32.168
+Key assumption: Saturated clay, phi equals 0 for point.
+
+67
+00:04:33.410 --> 00:04:36.386
+Effective-stress method for pile shaft friction.
+
+68
+00:04:36.336 --> 00:04:41.114
+Shaft friction in clay or sand from beta equals K tan with K
+
+69
+00:04:41.114 --> 00:04:46.530
+equals 1 minus sin phi OCR to the power 0.5, integrated over layers.
+
+70
+00:04:46.530 --> 00:04:48.695
+The governing equations are on screen.
+
+71
+00:04:48.695 --> 00:04:52.174
+The procedure: Compute mean sigma primez per layer.
+
+72
+00:04:52.174 --> 00:04:53.398
+beta per layer.
+
+73
+00:04:53.398 --> 00:04:54.197
+Sum.
+
+74
+00:04:54.197 --> 00:04:57.341
+Key assumption: Drained long-term shaft friction.
+
+75
+00:04:57.341 --> 00:04:59.352
+delta equals phi cs.
+
+76
+00:05:00.600 --> 00:05:03.898
+Lesson 8.3: Downdrag and groups.
+
+77
+00:05:03.848 --> 00:05:07.168
+Methods in this lesson: Negative skin friction on a
+
+78
+00:05:07.168 --> 00:05:11.464
+pile; Pile group capacity in clay and Converse-Labarre efficiency.
+
+79
+00:05:12.690 --> 00:05:14.996
+Negative skin friction on a pile.
+
+80
+00:05:14.946 --> 00:05:18.645
+Drag load where settling soil moves down relative to the pile.
+
+81
+00:05:18.645 --> 00:05:20.810
+The governing equations are on screen.
+
+82
+00:05:20.810 --> 00:05:23.889
+The procedure: Identify settling layers.
+
+83
+00:05:23.889 --> 00:05:25.835
+Compute drag with beta method.
+
+84
+00:05:25.835 --> 00:05:27.884
+Deduct from allowable capacity.
+
+85
+00:05:27.884 --> 00:05:31.518
+Key assumption: Full mobilisation of negative friction.
+
+86
+00:05:32.750 --> 00:05:36.577
+Pile group capacity in clay and Converse-Labarre efficiency.
+
+87
+00:05:36.527 --> 00:05:39.258
+Ultimate group capacity as the smaller of the
+
+88
+00:05:39.258 --> 00:05:42.171
+sum of single-pile capacities and block failure.
+
+89
+00:05:42.171 --> 00:05:43.550
+group efficiency.
+
+90
+00:05:43.550 --> 00:05:45.715
+The governing equations are on screen.
+
+91
+00:05:45.715 --> 00:05:50.779
+The procedure: Group dims Lg equals n1-1 s plus D, Bg
+
+92
+00:05:50.779 --> 00:05:56.321
+equals n2-1 s plus D. Compute both mechanisms, take lower.
+
+93
+00:05:56.321 --> 00:05:59.014
+Key assumption: Rigid cap, clay.
+
+94
+00:06:00.250 --> 00:06:03.149
+Lesson 8.4: Pile settlement.
+
+95
+00:06:03.099 --> 00:06:06.901
+Methods in this lesson: Elastic settlement of a single pile.
+
+96
+00:06:08.120 --> 00:06:14.150
+Lesson 8.5: Layered static capacity and Eurocode 7 load-test resistance.
+
+97
+00:06:14.100 --> 00:06:19.789
+Drilled shafts in clay Nc, alpha, O primeNeill and Reese are described in
+
+98
+00:06:19.789 --> 00:06:25.479
+Das FGE3 PDF page 580 - the relationship tables were only partly legible.
+
+99
+00:06:25.479 --> 00:06:27.000
+not separately coded.
+
+100
+00:06:27.000 --> 00:06:31.201
+Pile driving formulas: Hiley and Engineering News Record -.
+
+101
+00:06:31.201 --> 00:06:35.028
+Das FGE3's own pages on ENR are font-damaged.
+
+102
+00:06:35.028 --> 00:06:37.657
+Wave-equation analysis is not coded.
+
+103
+00:06:37.657 --> 00:06:42.670
+Layered static capacity and Eurocode 7 resistance from static load tests.
+
+104
+00:06:42.670 --> 00:06:44.680
+Load tests and pile testing.
+
+105
+00:06:45.920 --> 00:06:49.180
+Lesson 8.6: Pile-driving formulae.
+
+106
+00:06:49.130 --> 00:06:53.933
+Methods in this lesson: Hiley dynamic pile driving formula; Engineering
+
+107
+00:06:53.933 --> 00:06:58.872
+News Record pile driving formula drop, single- and double-acting hammers.
+
+108
+00:07:00.100 --> 00:07:04.378
+Lesson 8.7: Uplift, drilled piers and groups.
+
+109
+00:07:04.328 --> 00:07:06.763
+Uplift of piles in clay and sand.
+
+110
+00:07:06.763 --> 00:07:12.343
+Drilled piers in clay: base Nc equals 9, effective shaft length, alpha.
+
+111
+00:07:12.343 --> 00:07:18.505
+Pile groups: block failure in clay, group efficiency, consolidation settlement of
+
+112
+00:07:18.505 --> 00:07:21.776
+groups by the 2:1 method from 2 over 3 L -.
+
+113
+00:07:21.776 --> 00:07:22.975
+see also.
+
+114
+00:07:22.975 --> 00:07:28.851
+Laterally loaded piles: Broms ultimate lateral resistance of long piles in clay -.
+
+115
+00:07:28.851 --> 00:07:34.702
+the chart-based Broms examples 16.5-16.9 remain chart-dependent.
+
+116
+00:07:35.950 --> 00:07:39.287
+Lesson 8.8: Laterally loaded piles.
+
+117
+00:07:39.237 --> 00:07:42.738
+Methods in this lesson: Broms ultimate lateral resistance
+
+118
+00:07:42.738 --> 00:07:44.765
+of a long free-head pile in clay.
+
+119
+00:07:45.980 --> 00:07:50.374
+Lesson 8.9: p-y curves for lateral pile analysis.
+
+120
+00:07:50.324 --> 00:07:55.094
+Methods in this lesson: p-y curves for laterally loaded piles in soft
+
+121
+00:07:55.094 --> 00:08:00.002
+clay, static and cyclic; p-y curves for laterally loaded piles in sand.
+
+122
+00:08:01.220 --> 00:08:05.768
+To recap, this episode covered Piles in sand; Piles in clay.
+
+123
+00:08:05.718 --> 00:08:10.781
+alpha, lambda and beta methods; Downdrag and groups; Pile settlement;
+
+124
+00:08:10.781 --> 00:08:16.871
+Layered static capacity and Eurocode 7 load-test resistance; Pile-driving formulae;
+
+125
+00:08:16.871 --> 00:08:21.054
+Uplift, drilled piers and groups; Laterally loaded piles.
+
+126
+00:08:21.054 --> 00:08:25.056
+Below the video you will find the lesson notes with their sources, every
+
+127
+00:08:25.056 --> 00:08:29.224
+equation, the calculators with their worked examples, the quiz and the lab.
+
+128
+00:08:29.224 --> 00:08:34.211
+Next episode: Episode 9: Earth pressure and retaining structures.
+

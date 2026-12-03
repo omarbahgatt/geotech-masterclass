@@ -1,0 +1,466 @@
+WEBVTT
+
+1
+00:00:00.450 --> 00:00:03.027
+Welcome to episode 1 of the Geotechnical
+
+2
+00:00:03.027 --> 00:00:06.957
+Engineering Masterclass: Site investigation and data capture.
+
+3
+00:00:06.907 --> 00:00:13.028
+In this episode we cover 6 lessons: Planning: desk study, walk-over survey, phases.
+
+4
+00:00:13.028 --> 00:00:18.874
+number and depth of borings; Boring, sampling and disturbance; SPT:
+
+5
+00:00:18.874 --> 00:00:24.807
+energy, overburden, correlations; CPT and vane; Rock coring and RQD.
+
+6
+00:00:24.807 --> 00:00:29.304
+geophysics; Logs, descriptions and AGS4 data.
+
+7
+00:00:30.520 --> 00:00:35.867
+Lesson 1.1: Planning: desk study, walk-over survey, phases.
+
+8
+00:00:35.817 --> 00:00:37.738
+number and depth of borings.
+
+9
+00:00:37.738 --> 00:00:43.781
+Desk study, walk-over survey, direct investigation, then laboratory and in-situ testing.
+
+10
+00:00:43.781 --> 00:00:47.789
+Sources: Das PGE7 section 18.1.
+
+11
+00:00:47.789 --> 00:00:52.080
+Charles chapter 5 section 5.1-5.5.
+
+12
+00:00:52.080 --> 00:00:55.173
+Budhu chapter 3 section 3.4.
+
+13
+00:00:55.173 --> 00:00:56.397
+Look chapter 1.
+
+14
+00:00:56.397 --> 00:00:58.524
+GEC6 chapter 4.
+
+15
+00:00:58.524 --> 00:01:01.578
+Lancellotta chapter 7 section 7.1.
+
+16
+00:01:01.578 --> 00:01:03.691
+Weber section 2.0.
+
+17
+00:01:03.691 --> 00:01:08.034
+Planning the number, spacing and depth of borings: see method.
+
+18
+00:01:09.280 --> 00:01:14.099
+Preliminary boring plan: Sowers minimum depth and boring spacing guide.
+
+19
+00:01:14.049 --> 00:01:19.229
+First-pass number or depth of borings for building, highway and dam projects.
+
+20
+00:01:19.229 --> 00:01:21.394
+The governing equations are on screen.
+
+21
+00:01:21.394 --> 00:01:26.034
+The procedure: Depth from Sowers and Sowers or ASCE stress rule.
+
+22
+00:01:26.034 --> 00:01:28.469
+Spacing from Table 18.1.
+
+23
+00:01:28.469 --> 00:01:32.258
+at least one boring at each corner and one at centre for buildings.
+
+24
+00:01:32.258 --> 00:01:34.423
+Extend through unsuitable material.
+
+25
+00:01:34.423 --> 00:01:36.652
+refine as information arrives.
+
+26
+00:01:36.652 --> 00:01:39.075
+Key assumption: Planning guide only.
+
+27
+00:01:39.075 --> 00:01:41.137
+codes and local practice govern.
+
+28
+00:01:42.370 --> 00:01:46.738
+Lesson 1.2: Boring, sampling and disturbance.
+
+29
+00:01:46.688 --> 00:01:50.423
+Boring methods: hand or continuous-flight or hollow-stem
+
+30
+00:01:50.423 --> 00:01:53.892
+augers, wash boring, percussion and rotary drilling.
+
+31
+00:01:53.892 --> 00:01:58.634
+Sampling: split-spoon, thin-walled Shelby tubes, piston samplers.
+
+32
+00:01:58.634 --> 00:02:01.778
+area ratio and sample disturbance - method.
+
+33
+00:02:01.778 --> 00:02:05.528
+Groundwater observation: standpipes and piezometers.
+
+34
+00:02:05.528 --> 00:02:08.737
+record seepage on drilling and equilibrium levels.
+
+35
+00:02:08.737 --> 00:02:11.894
+Methods in this lesson: Sampler area ratio.
+
+36
+00:02:13.130 --> 00:02:14.985
+Sampler area ratio.
+
+37
+00:02:14.935 --> 00:02:18.234
+Judge degree of disturbance of a tube or spoon sample.
+
+38
+00:02:18.234 --> 00:02:21.366
+Ar at most 10% generally 'undisturbed'.
+
+39
+00:02:21.366 --> 00:02:23.531
+The governing equations are on screen.
+
+40
+00:02:23.531 --> 00:02:27.709
+The procedure: Compute Ar. Ar at most 10% to treat as
+
+41
+00:02:27.709 --> 00:02:33.621
+undisturbed thin-wall tubes about 13.8% treated as undisturbed in practice.
+
+42
+00:02:34.850 --> 00:02:39.695
+Worked example, from Principles of Geotechnical Engineering, 7th ed.
+
+43
+00:02:39.645 --> 00:02:46.848
+The inputs are: outside diameter, 2 millimetres; inside diameter, 1.38 millimetres.
+
+44
+00:02:48.070 --> 00:02:49.113
+Step 1.
+
+45
+00:02:49.063 --> 00:02:53.161
+Compute Ar. area ratio comes out at 110 percent.
+
+46
+00:02:54.380 --> 00:02:56.184
+Now compare with the source.
+
+47
+00:02:56.134 --> 00:03:01.134
+The source gives area ratio as 110; the engine gives 110.
+
+48
+00:03:01.134 --> 00:03:06.134
+Every value agrees within the example's relative tolerance of 0.01.
+
+49
+00:03:06.134 --> 00:03:10.064
+You can repeat this in the calculator below the video with Load example.
+
+50
+00:03:11.300 --> 00:03:16.660
+Lesson 1.3: SPT: energy, overburden, correlations.
+
+51
+00:03:16.610 --> 00:03:21.181
+Methods in this lesson: SPT field N corrected to 60% energy;
+
+52
+00:03:21.181 --> 00:03:27.809
+SPT overburden correction60; Friction angle of sand from SPT Schmertmann Kulhawy-Mayne.
+
+53
+00:03:27.809 --> 00:03:32.770
+Peck-Hanson-Thornburn; Clay consistency and unconfined strength from N60.
+
+54
+00:03:34.000 --> 00:03:37.273
+SPT field N corrected to 60% energy.
+
+55
+00:03:37.223 --> 00:03:40.667
+Standardise a measured SPT blow count for hammer
+
+56
+00:03:40.667 --> 00:03:44.542
+efficiency, borehole diameter, sampler and rod length.
+
+57
+00:03:44.542 --> 00:03:46.707
+The governing equations are on screen.
+
+58
+00:03:46.707 --> 00:03:51.785
+The procedure: Record N for last two 150 mm increments.
+
+59
+00:03:51.785 --> 00:03:56.681
+Select factors from DAS-PGE7 Table 18.3.
+
+60
+00:03:56.681 --> 00:03:57.983
+Apply equation.
+
+61
+00:03:57.983 --> 00:04:04.839
+18.5. Key assumption: Factors per Seed et al, Skempton as tabulated in sources.
+
+62
+00:04:06.060 --> 00:04:08.753
+SPT overburden correction60.
+
+63
+00:04:08.703 --> 00:04:14.231
+Normalise N60 in granular soil to an effective overburden of about 1 atmosphere.
+
+64
+00:04:14.231 --> 00:04:16.396
+The governing equations are on screen.
+
+65
+00:04:16.396 --> 00:04:19.888
+The procedure: Compute sigma prime v at test depth.
+
+66
+00:04:19.888 --> 00:04:22.169
+CN equals square root, capped.
+
+67
+00:04:22.169 --> 00:04:24.553
+60 equals CN N60.
+
+68
+00:04:24.553 --> 00:04:27.028
+Key assumption: Granular soils.
+
+69
+00:04:28.260 --> 00:04:32.100
+Friction angle of sand from SPT Schmertmann Kulhawy-Mayne.
+
+70
+00:04:32.050 --> 00:04:33.429
+Peck-Hanson-Thornburn.
+
+71
+00:04:33.429 --> 00:04:37.423
+Estimate drained friction angle of granular soil from SPT N.
+
+72
+00:04:37.423 --> 00:04:39.588
+The governing equations are on screen.
+
+73
+00:04:39.588 --> 00:04:43.506
+The procedure: Compute sigma prime o. Apply equation.
+
+74
+00:04:43.506 --> 00:04:47.784
+18.16 and over or 18.15.
+
+75
+00:04:47.784 --> 00:04:49.344
+Average over the layer.
+
+76
+00:04:49.344 --> 00:04:53.106
+compare with LOOK Tables 5.4-5.5.
+
+77
+00:04:53.106 --> 00:04:55.478
+Key assumption: Clean sands.
+
+78
+00:04:55.478 --> 00:04:57.372
+approximate correlations.
+
+79
+00:04:58.620 --> 00:05:02.292
+Clay consistency and unconfined strength from N60.
+
+80
+00:05:02.242 --> 00:05:05.992
+Approximate consistency class and qu of clay from SPT.
+
+81
+00:05:05.992 --> 00:05:08.157
+The governing equations are on screen.
+
+82
+00:05:08.157 --> 00:05:12.062
+The procedure: Classify from Table 18.4.
+
+83
+00:05:12.062 --> 00:05:16.701
+Regression equation 18.8 for qu. cu about qu over 2.
+
+84
+00:05:16.701 --> 00:05:18.814
+Key assumption: Approximate.
+
+85
+00:05:18.814 --> 00:05:20.644
+sensitivity affects N.
+
+86
+00:05:21.870 --> 00:05:25.400
+Lesson 1.4: CPT and vane.
+
+87
+00:05:25.350 --> 00:05:30.736
+Methods in this lesson: CPT correlations: cu, friction angle, Es, N60
+
+88
+00:05:30.736 --> 00:05:36.201
+and friction ratio; Field vane shear strength with Bjerrum correction.
+
+89
+00:05:37.420 --> 00:05:40.976
+Lesson 1.5: Rock coring and RQD.
+
+90
+00:05:40.926 --> 00:05:42.266
+geophysics.
+
+91
+00:05:42.266 --> 00:05:46.194
+Methods in this lesson: Core recovery ratio and Rock Quality
+
+92
+00:05:46.194 --> 00:05:51.300
+Designation; Seismic refraction - two-layer velocities and depth to refractor.
+
+93
+00:05:52.510 --> 00:05:57.535
+Lesson 1.6: Logs, descriptions and AGS4 data.
+
+94
+00:05:57.485 --> 00:06:04.663
+Boring logs must give depth, sample type, N-values, description, groundwater and test results.
+
+95
+00:06:04.663 --> 00:06:08.838
+Soil description and rock description: Look chapter 2-3.
+
+96
+00:06:08.838 --> 00:06:10.436
+Charles chapter 3.
+
+97
+00:06:10.436 --> 00:06:12.790
+The sources name the AGS but do
+
+98
+00:06:12.790 --> 00:06:16.055
+not describe the AGS4 data transfer format.
+
+99
+00:06:16.055 --> 00:06:20.462
+The AGS4 schema used in is supplementary, not from sources.
+
+100
+00:06:20.462 --> 00:06:22.356
+Contents: scope.
+
+101
+00:06:22.356 --> 00:06:24.173
+description of the structure.
+
+102
+00:06:24.173 --> 00:06:25.307
+geology.
+
+103
+00:06:25.307 --> 00:06:26.313
+drainage.
+
+104
+00:06:26.313 --> 00:06:27.795
+boring details.
+
+105
+00:06:27.795 --> 00:06:29.392
+subsoil description.
+
+106
+00:06:29.392 --> 00:06:30.488
+groundwater.
+
+107
+00:06:30.488 --> 00:06:33.323
+foundation recommendations and alternatives.
+
+108
+00:06:33.323 --> 00:06:35.642
+anticipated construction problems.
+
+109
+00:06:35.642 --> 00:06:36.880
+limitations.
+
+110
+00:06:38.130 --> 00:06:43.993
+To recap, this episode covered Planning: desk study, walk-over survey, phases.
+
+111
+00:06:43.943 --> 00:06:49.788
+number and depth of borings; Boring, sampling and disturbance; SPT:
+
+112
+00:06:49.788 --> 00:06:55.721
+energy, overburden, correlations; CPT and vane; Rock coring and RQD.
+
+113
+00:06:55.721 --> 00:07:00.219
+geophysics; Logs, descriptions and AGS4 data.
+
+114
+00:07:00.219 --> 00:07:04.221
+Below the video you will find the lesson notes with their sources, every
+
+115
+00:07:04.221 --> 00:07:08.389
+equation, the calculators with their worked examples, the quiz and the lab.
+
+116
+00:07:08.389 --> 00:07:13.762
+Next episode: Episode 2: Soil classification and index properties.
+

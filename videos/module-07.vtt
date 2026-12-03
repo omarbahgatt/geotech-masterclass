@@ -1,0 +1,514 @@
+WEBVTT
+
+1
+00:00:00.450 --> 00:00:03.076
+Welcome to episode 7 of the Geotechnical
+
+2
+00:00:03.076 --> 00:00:07.408
+Engineering Masterclass: Bearing capacity and shallow foundations.
+
+3
+00:00:07.358 --> 00:00:12.890
+In this episode we cover 4 lessons: Foundation types and failure modes; Bearing
+
+4
+00:00:12.890 --> 00:00:18.982
+capacity factors and Terzaghi; General equations; Eccentric loads and plate load tests.
+
+5
+00:00:20.200 --> 00:00:24.233
+Lesson 7.1: Foundation types and failure modes.
+
+6
+00:00:24.183 --> 00:00:28.397
+Spread footings, strip, mat or raft, trench fill.
+
+7
+00:00:28.397 --> 00:00:30.098
+selection criteria.
+
+8
+00:00:30.098 --> 00:00:32.637
+General, local and punching shear.
+
+9
+00:00:32.637 --> 00:00:35.137
+Prandtl mechanism and limit theorems.
+
+10
+00:00:35.137 --> 00:00:38.861
+Allowable bearing on rock from classification or RQD.
+
+11
+00:00:40.090 --> 00:00:44.419
+Lesson 7.2: Bearing capacity factors and Terzaghi.
+
+12
+00:00:44.369 --> 00:00:50.339
+Gross versus net, factor of safety versus resistance factors - GEC6 chapter 5,
+
+13
+00:00:50.339 --> 00:00:56.921
+chapter 6 bridge design process, Appendix B service-load examples and Appendix C LRFD.
+
+14
+00:00:56.921 --> 00:00:58.493
+Budhu chapter 12.
+
+15
+00:00:58.493 --> 00:01:00.362
+Settlement usually governs.
+
+16
+00:01:00.362 --> 00:01:02.179
+see topic 05.
+
+17
+00:01:02.179 --> 00:01:06.777
+Methods in this lesson: Bearing capacity factors Nc, Nq, N
+
+18
+00:01:06.777 --> 00:01:14.228
+gamma Prandtl-Reissner, Terzaghi, Meyerhof, Vesic, Hansen; Terzaghi ultimate bearing capacity.
+
+19
+00:01:15.460 --> 00:01:23.926
+Bearing capacity factors Nc, Nq, N gamma Prandtl-Reissner, Terzaghi, Meyerhof, Vesic, Hansen.
+
+20
+00:01:23.876 --> 00:01:26.991
+Compute bearing capacity factors for a friction angle
+
+21
+00:01:26.991 --> 00:01:29.224
+using the closed forms in the sources.
+
+22
+00:01:29.224 --> 00:01:31.389
+The governing equations are on screen.
+
+23
+00:01:31.389 --> 00:01:34.417
+The procedure: Evaluate closed forms.
+
+24
+00:01:34.417 --> 00:01:37.948
+Terzaghi N gamma interpolated from Kumbhojkar values.
+
+25
+00:01:37.948 --> 00:01:40.951
+Key assumption: Rough base, general shear.
+
+26
+00:01:42.170 --> 00:01:47.015
+Worked example, from Principles of Geotechnical Engineering, 7th ed.
+
+27
+00:01:46.965 --> 00:01:50.251
+The inputs are: friction angle, 20 degrees.
+
+28
+00:01:51.480 --> 00:01:52.523
+Step 1.
+
+29
+00:01:52.473 --> 00:01:54.419
+Evaluate closed forms.
+
+30
+00:01:54.419 --> 00:01:57.950
+Terzaghi N gamma interpolated from Kumbhojkar values.
+
+31
+00:01:57.950 --> 00:02:01.365
+Nc terzaghi comes out at 17.69.
+
+32
+00:02:01.365 --> 00:02:04.857
+Nq terzaghi comes out at 7.439.
+
+33
+00:02:06.070 --> 00:02:07.165
+Step 2.
+
+34
+00:02:07.115 --> 00:02:10.117
+Ng terzaghi comes out at 3.64.
+
+35
+00:02:10.117 --> 00:02:12.940
+Nc comes out at 14.83.
+
+36
+00:02:14.150 --> 00:02:15.296
+Step 3.
+
+37
+00:02:15.246 --> 00:02:18.133
+Nq comes out at 6.399.
+
+38
+00:02:18.133 --> 00:02:21.393
+Ng vesic comes out at 5.386.
+
+39
+00:02:22.620 --> 00:02:24.424
+Now compare with the source.
+
+40
+00:02:24.374 --> 00:02:30.843
+The source gives Nc terzaghi as 17.69; the engine gives 17.69.
+
+41
+00:02:30.843 --> 00:02:37.131
+The source gives Nq terzaghi as 7.44; the engine gives 7.439.
+
+42
+00:02:37.131 --> 00:02:42.750
+The source gives Ng terzaghi as 3.64; the engine gives 3.64.
+
+43
+00:02:42.750 --> 00:02:48.227
+Every value agrees within the example's relative tolerance of 0.003.
+
+44
+00:02:48.227 --> 00:02:52.157
+You can repeat this in the calculator below the video with Load example.
+
+45
+00:02:53.380 --> 00:02:55.789
+Terzaghi ultimate bearing capacity.
+
+46
+00:02:55.739 --> 00:03:01.306
+Ultimate and allowable bearing pressure by Terzaghi's equations, with optional local-shear reduction.
+
+47
+00:03:01.306 --> 00:03:03.471
+The governing equations are on screen.
+
+48
+00:03:03.471 --> 00:03:05.688
+The procedure: Choose shape.
+
+49
+00:03:05.688 --> 00:03:08.471
+factors from Das Table 16.1.
+
+50
+00:03:08.471 --> 00:03:13.072
+q equals gamma Df. qu, q all equals qu over FS.
+
+51
+00:03:13.072 --> 00:03:18.574
+Key assumption: Shallow Df at most B, vertical central load, general shear.
+
+52
+00:03:19.800 --> 00:03:22.982
+Lesson 7.3: General equations.
+
+53
+00:03:22.932 --> 00:03:26.064
+Brinch Hansen formulation - covered by factors.
+
+54
+00:03:26.064 --> 00:03:29.621
+Verruijt's specific factor set is not separately coded.
+
+55
+00:03:29.621 --> 00:03:35.004
+Methods in this lesson: General bearing capacity with Meyerhof shape or depth or
+
+56
+00:03:35.004 --> 00:03:40.655
+inclination factors and effective area; General bearing capacity - Vesic N gamma, De
+
+57
+00:03:40.655 --> 00:03:46.846
+Beer shape, Hansen depth, Meyerhof-Hanna inclination; Overburden q and unit weight for water
+
+58
+00:03:46.846 --> 00:03:51.219
+table position; Short-term bearing capacity of clay phi equals 0.
+
+59
+00:03:52.460 --> 00:03:55.507
+General bearing capacity with Meyerhof shape or
+
+60
+00:03:55.507 --> 00:03:58.619
+depth or inclination factors and effective area.
+
+61
+00:03:58.569 --> 00:04:04.243
+Ultimate bearing capacity of rectangular footings including eccentric
+
+62
+00:04:04.243 --> 00:04:07.203
+load - Das PGE7 equation 16.39 form.
+
+63
+00:04:07.203 --> 00:04:09.368
+The governing equations are on screen.
+
+64
+00:04:09.368 --> 00:04:12.680
+The procedure: Effective dimensions for eccentricity.
+
+65
+00:04:12.680 --> 00:04:13.750
+Factors.
+
+66
+00:04:13.750 --> 00:04:18.763
+Depth factors use Df over B prime as in Das Example 16.4.
+
+67
+00:04:18.763 --> 00:04:21.482
+qu, Qu equals qu B primeL prime.
+
+68
+00:04:21.482 --> 00:04:26.072
+Key assumption: phi at least 10 degrees for the friction shape or
+
+69
+00:04:26.072 --> 00:04:30.451
+depth forms phi equals 0: lambda qs equals lambda qd equals 1.
+
+70
+00:04:31.670 --> 00:04:34.573
+General bearing capacity - Vesic N gamma,
+
+71
+00:04:34.573 --> 00:04:38.538
+De Beer shape, Hansen depth, Meyerhof-Hanna inclination.
+
+72
+00:04:38.488 --> 00:04:42.250
+Ultimate bearing capacity with the factor set
+
+73
+00:04:42.250 --> 00:04:45.176
+used in Das FGE3 and FHWA practice.
+
+74
+00:04:45.176 --> 00:04:47.341
+The governing equations are on screen.
+
+75
+00:04:47.341 --> 00:04:53.668
+The procedure: Factors from Das FGE3 Tables 12.2-12.3.
+
+76
+00:04:53.668 --> 00:04:55.022
+qu, q all.
+
+77
+00:04:55.022 --> 00:05:01.504
+Key assumption: phi equals 0: Fcd equals 1 plus 0.4 Df over B.
+
+78
+00:05:02.720 --> 00:05:06.392
+Overburden q and unit weight for water table position.
+
+79
+00:05:06.342 --> 00:05:10.639
+Effective q and gamma for the bearing equation when the water table
+
+80
+00:05:10.639 --> 00:05:14.358
+is above, within B below, or deeper than B below the base.
+
+81
+00:05:14.358 --> 00:05:16.523
+The governing equations are on screen.
+
+82
+00:05:16.523 --> 00:05:20.285
+The procedure: Identify case from water table depth.
+
+83
+00:05:20.285 --> 00:05:23.198
+Return q and gamma for the bearing equation.
+
+84
+00:05:24.410 --> 00:05:28.237
+Short-term bearing capacity of clay phi equals 0.
+
+85
+00:05:28.187 --> 00:05:33.161
+Ultimate bearing capacity of a footing on saturated clay in undrained conditions.
+
+86
+00:05:33.161 --> 00:05:35.326
+The governing equations are on screen.
+
+87
+00:05:35.326 --> 00:05:38.122
+The procedure: Factors per sources.
+
+88
+00:05:38.122 --> 00:05:41.898
+Net allowable equals qu minus gamma Df over FS.
+
+89
+00:05:41.898 --> 00:05:46.653
+Key assumption: phi equals 0, saturated clay, short term.
+
+90
+00:05:47.880 --> 00:05:52.312
+Lesson 7.4: Eccentric loads and plate load tests.
+
+91
+00:05:52.262 --> 00:05:57.775
+Methods in this lesson: Effective footing area for eccentric load Meyerhof B prime
+
+92
+00:05:57.775 --> 00:06:03.087
+equals B minus 2e and applied stress; Plate load test extrapolation to footing.
+
+93
+00:06:04.290 --> 00:06:08.000
+Effective footing area for eccentric load Meyerhof B
+
+94
+00:06:08.000 --> 00:06:11.068
+prime equals B minus 2e and applied stress.
+
+95
+00:06:11.018 --> 00:06:14.884
+Reduce footing to effective dimensions for bearing checks under moments.
+
+96
+00:06:14.884 --> 00:06:17.049
+The governing equations are on screen.
+
+97
+00:06:17.049 --> 00:06:19.497
+The procedure: Eccentricities.
+
+98
+00:06:19.497 --> 00:06:20.992
+Effective dims.
+
+99
+00:06:20.992 --> 00:06:22.384
+Applied stress.
+
+100
+00:06:22.384 --> 00:06:23.672
+check e limits.
+
+101
+00:06:23.672 --> 00:06:25.889
+Key assumption: Rigid footing.
+
+102
+00:06:27.130 --> 00:06:32.426
+Worked example, from FHWA Geotechnical Engineering Circular No. 6.
+
+103
+00:06:32.376 --> 00:06:42.454
+The inputs are: vertical load, 8353 kilonewtons; moment producing eccentricity across B,
+
+104
+00:06:42.454 --> 00:06:48.523
+654; moment across L, 1038; B, 5 metres; L, 5 metres.
+
+105
+00:06:49.730 --> 00:06:50.773
+Step 1.
+
+106
+00:06:50.723 --> 00:06:52.141
+Eccentricities.
+
+107
+00:06:52.141 --> 00:06:55.994
+eB comes out at 0.0783 metres.
+
+108
+00:06:55.994 --> 00:06:59.396
+eL comes out at 0.1243 metres.
+
+109
+00:07:00.620 --> 00:07:01.715
+Step 2.
+
+110
+00:07:01.665 --> 00:07:03.160
+Effective dims.
+
+111
+00:07:03.160 --> 00:07:07.039
+q applied comes out at 363 kilopascals.
+
+112
+00:07:07.039 --> 00:07:10.647
+B eff comes out at 4.843 metres.
+
+113
+00:07:11.870 --> 00:07:13.016
+Step 3.
+
+114
+00:07:12.966 --> 00:07:14.358
+Applied stress.
+
+115
+00:07:14.358 --> 00:07:15.647
+check e limits.
+
+116
+00:07:15.647 --> 00:07:19.474
+L eff comes out at 4.751 metres.
+
+117
+00:07:19.474 --> 00:07:23.701
+A eff comes out at 23.01 square metres.
+
+118
+00:07:24.920 --> 00:07:26.724
+Now compare with the source.
+
+119
+00:07:26.674 --> 00:07:33.529
+The source gives eB as 0.078; the engine gives 0.0783.
+
+120
+00:07:33.529 --> 00:07:39.534
+The source gives eL as 0.124; the engine gives 0.1243.
+
+121
+00:07:39.534 --> 00:07:45.565
+The source gives q applied as 363; the engine gives 363.
+
+122
+00:07:45.565 --> 00:07:50.565
+Every value agrees within the example's relative tolerance of 0.01.
+
+123
+00:07:50.565 --> 00:07:54.496
+You can repeat this in the calculator below the video with Load example.
+
+124
+00:07:55.730 --> 00:08:01.410
+To recap, this episode covered Foundation types and failure modes; Bearing capacity
+
+125
+00:08:01.410 --> 00:08:06.748
+factors and Terzaghi; General equations; Eccentric loads and plate load tests.
+
+126
+00:08:06.698 --> 00:08:10.700
+Below the video you will find the lesson notes with their sources, every
+
+127
+00:08:10.700 --> 00:08:14.868
+equation, the calculators with their worked examples, the quiz and the lab.
+
+128
+00:08:14.868 --> 00:08:18.695
+Next episode: Episode 8: Deep foundations.
+

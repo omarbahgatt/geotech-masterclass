@@ -1,0 +1,486 @@
+WEBVTT
+
+1
+00:00:00.450 --> 00:00:06.017
+Welcome to episode 14 of the Geotechnical Engineering Masterclass: Numerical modelling.
+
+2
+00:00:05.967 --> 00:00:11.227
+In this episode we cover 4 lessons: FE basics and geotechnical considerations;
+
+3
+00:00:11.227 --> 00:00:17.835
+Elasticity and invariants; Mohr-Coulomb and modified Cam clay; PLAXIS and open-source integration.
+
+4
+00:00:17.835 --> 00:00:20.271
+verification against hand methods.
+
+5
+00:00:21.490 --> 00:00:26.361
+Lesson 14.1: FE basics and geotechnical considerations.
+
+6
+00:00:26.311 --> 00:00:28.050
+Requirements for a solution.
+
+7
+00:00:28.050 --> 00:00:35.692
+closed-form, limit equilibrium, stress field, limit analysis, beam-spring and full numerical methods compared.
+
+8
+00:00:35.692 --> 00:00:41.484
+Element discretisation, displacement approximation, isoparametric elements, Gaussian
+
+9
+00:00:41.484 --> 00:00:46.311
+integration, global stiffness assembly, boundary conditions, solution.
+
+10
+00:00:46.311 --> 00:00:51.189
+Geotechnical considerations: drained or undrained analysis, structural
+
+11
+00:00:51.189 --> 00:00:56.066
+elements, boundary conditions, excavation and construction simulation.
+
+12
+00:00:57.320 --> 00:01:01.301
+Lesson 14.2: Elasticity and invariants.
+
+13
+00:01:01.251 --> 00:01:06.619
+Methods in this lesson: Isotropic linear elastic constitutive matrix D and
+
+14
+00:01:06.619 --> 00:01:11.625
+elastic constants; Stress invariants p prime, J and Lode angle theta.
+
+15
+00:01:12.840 --> 00:01:17.955
+Isotropic linear elastic constitutive matrix D and elastic constants.
+
+16
+00:01:17.905 --> 00:01:19.967
+Build D for FE stiffness.
+
+17
+00:01:19.967 --> 00:01:24.104
+convert E, nu to K, G and to undrained parameters.
+
+18
+00:01:24.104 --> 00:01:26.269
+The governing equations are on screen.
+
+19
+00:01:26.269 --> 00:01:29.413
+The procedure: Compute factor and assemble.
+
+20
+00:01:29.413 --> 00:01:32.661
+Key assumption: Isotropic linear elasticity.
+
+21
+00:01:33.880 --> 00:01:38.867
+This is a constructed check, labelled supplementary: it is not from the sources.
+
+22
+00:01:38.817 --> 00:01:46.226
+The inputs are: Young's modulus, 10000 kilopascals; Poisson's ratio, 0.25.
+
+23
+00:01:47.460 --> 00:01:48.503
+Step 1.
+
+24
+00:01:48.453 --> 00:01:50.477
+Compute factor and assemble.
+
+25
+00:01:50.477 --> 00:01:54.819
+K comes out at 6667 kilopascals.
+
+26
+00:01:54.819 --> 00:01:57.693
+G comes out at 4000 kilopascals.
+
+27
+00:01:58.900 --> 00:01:59.995
+Step 2.
+
+28
+00:01:59.945 --> 00:02:03.476
+undrained modulus comes out at 12000 kilopascals.
+
+29
+00:02:04.700 --> 00:02:06.504
+Now compare with the source.
+
+30
+00:02:06.454 --> 00:02:12.858
+The expected value is K as 6667; the engine gives 6667.
+
+31
+00:02:12.858 --> 00:02:17.485
+The expected value is G as 4000; the engine gives 4000.
+
+32
+00:02:17.485 --> 00:02:22.961
+The expected value is undrained modulus as 12000; the engine gives 12000.
+
+33
+00:02:22.961 --> 00:02:26.942
+Every value agrees within the example's relative tolerance of
+
+34
+00:02:26.942 --> 00:02:29.095
+1 times ten to the power minus 6.
+
+35
+00:02:29.095 --> 00:02:33.026
+You can repeat this in the calculator below the video with Load example.
+
+36
+00:02:34.260 --> 00:02:38.190
+Stress invariants p prime, J and Lode angle theta.
+
+37
+00:02:38.140 --> 00:02:42.392
+Invariants used to write yield functions of FE constitutive models.
+
+38
+00:02:42.392 --> 00:02:44.557
+The governing equations are on screen.
+
+39
+00:02:44.557 --> 00:02:47.032
+The procedure: Compute invariants.
+
+40
+00:02:48.250 --> 00:02:53.237
+This is a constructed check, labelled supplementary: it is not from the sources.
+
+41
+00:02:53.187 --> 00:02:57.620
+The inputs are: major principal effective stress, 300
+
+42
+00:02:57.620 --> 00:03:03.225
+kilopascals; intermediate, 100 kilopascals; minor, 100 kilopascals.
+
+43
+00:03:04.450 --> 00:03:05.493
+Step 1.
+
+44
+00:03:05.443 --> 00:03:07.003
+Compute invariants.
+
+45
+00:03:07.003 --> 00:03:11.101
+p comes out at 166.7 kilopascals.
+
+46
+00:03:11.101 --> 00:03:15.121
+J comes out at 115.5 kilopascals.
+
+47
+00:03:16.350 --> 00:03:17.445
+Step 2.
+
+48
+00:03:17.395 --> 00:03:22.846
+30 triaxial compression, plus 30 extension comes out at minus 30 degrees.
+
+49
+00:03:22.846 --> 00:03:25.964
+deviator comes out at 200 kilopascals.
+
+50
+00:03:27.170 --> 00:03:28.974
+Now compare with the source.
+
+51
+00:03:28.924 --> 00:03:36.140
+The expected value is p as 166.7; the engine gives 166.7.
+
+52
+00:03:36.140 --> 00:03:43.138
+The expected value is J as 115.5; the engine gives 115.5.
+
+53
+00:03:43.138 --> 00:03:47.225
+The expected value is 30 triaxial compression, plus 30
+
+54
+00:03:47.225 --> 00:03:50.934
+extension as minus 30; the engine gives minus 30.
+
+55
+00:03:50.934 --> 00:03:55.805
+The expected value is deviator as 200; the engine gives 200.
+
+56
+00:03:55.805 --> 00:03:59.769
+Every value agrees within the example's relative tolerance of
+
+57
+00:03:59.769 --> 00:04:01.913
+1 times ten to the power minus 5.
+
+58
+00:04:01.913 --> 00:04:05.844
+You can repeat this in the calculator below the video with Load example.
+
+59
+00:04:07.080 --> 00:04:11.461
+Lesson 14.3: Mohr-Coulomb and modified Cam clay.
+
+60
+00:04:11.411 --> 00:04:14.388
+Real soil behaviour that models must capture.
+
+61
+00:04:14.388 --> 00:04:19.929
+Elastic models: linear isotropic, anisotropic, nonlinear small-strain.
+
+62
+00:04:19.929 --> 00:04:26.785
+Elasto-plasticity: yield function, plastic potential, hardening, flow rule, Dep matrix.
+
+63
+00:04:26.785 --> 00:04:31.542
+Simple elasto-plastic models: Tresca, von Mises, Mohr-Coulomb,
+
+64
+00:04:31.542 --> 00:04:35.148
+Drucker-Prager, Cam clay and modified Cam clay.
+
+65
+00:04:35.148 --> 00:04:38.594
+Methods in this lesson: Mohr-Coulomb yield function in
+
+66
+00:04:38.594 --> 00:04:41.720
+invariant form; Modified Cam clay yield function.
+
+67
+00:04:42.960 --> 00:04:45.833
+Mohr-Coulomb yield function in invariant form.
+
+68
+00:04:45.783 --> 00:04:50.361
+Evaluate F for the elastic-perfectly plastic Mohr-Coulomb model F
+
+69
+00:04:50.361 --> 00:04:53.038
+less than 0 elastic, F equals 0 yield.
+
+70
+00:04:53.038 --> 00:04:55.203
+The governing equations are on screen.
+
+71
+00:04:55.203 --> 00:04:57.484
+The procedure: Invariants.
+
+72
+00:04:57.484 --> 00:05:01.695
+g. F. Key assumption: Five parameters E,
+
+73
+00:05:01.695 --> 00:05:05.590
+nu, c prime, phi prime, dilation psi.
+
+74
+00:05:06.810 --> 00:05:09.245
+Modified Cam clay yield function.
+
+75
+00:05:09.195 --> 00:05:14.994
+Evaluate the MCC yield surface for a stress state and hardening parameter p0'.
+
+76
+00:05:14.994 --> 00:05:17.159
+The governing equations are on screen.
+
+77
+00:05:17.159 --> 00:05:20.948
+The procedure: Compute F. negative inside the surface.
+
+78
+00:05:20.948 --> 00:05:24.182
+Key assumption: Circular deviatoric section.
+
+79
+00:05:25.410 --> 00:05:29.688
+Lesson 14.4: PLAXIS and open-source integration.
+
+80
+00:05:29.638 --> 00:05:32.073
+verification against hand methods.
+
+81
+00:05:32.073 --> 00:05:38.388
+Tangent stiffness, visco-plastic and modified Newton-Raphson schemes, stress-point algorithms.
+
+82
+00:05:38.388 --> 00:05:40.604
+Seepage and coupled consolidation.
+
+83
+00:05:40.604 --> 00:05:42.267
+3D analysis.
+
+84
+00:05:42.267 --> 00:05:44.341
+Fourier series aided FE.
+
+85
+00:05:44.341 --> 00:05:48.542
+Commercial or open-source codes: Verruijt mentions PLAXIS.
+
+86
+00:05:48.542 --> 00:05:55.411
+Integration with PLAXIS or open-source FE or LEM codes is described in ARCHITECTURE.md.
+
+87
+00:05:56.650 --> 00:06:01.116
+The verification loop compares each finite element result with the closed-form
+
+88
+00:06:01.116 --> 00:06:04.151
+or chart methods in the package before it goes into a
+
+89
+00:06:04.151 --> 00:06:08.789
+report, for example footing capacity against the general bearing capacity method.
+
+90
+00:06:08.739 --> 00:06:11.226
+Here is a sourced example of that benchmark.
+
+91
+00:06:12.440 --> 00:06:15.343
+General bearing capacity - Vesic N gamma,
+
+92
+00:06:15.343 --> 00:06:19.308
+De Beer shape, Hansen depth, Meyerhof-Hanna inclination.
+
+93
+00:06:19.258 --> 00:06:23.020
+Ultimate bearing capacity with the factor set
+
+94
+00:06:23.020 --> 00:06:25.946
+used in Das FGE3 and FHWA practice.
+
+95
+00:06:25.946 --> 00:06:28.111
+The governing equations are on screen.
+
+96
+00:06:28.111 --> 00:06:34.438
+The procedure: Factors from Das FGE3 Tables 12.2-12.3.
+
+97
+00:06:34.438 --> 00:06:35.792
+qu, q all.
+
+98
+00:06:35.792 --> 00:06:42.274
+Key assumption: phi equals 0: Fcd equals 1 plus 0.4 Df over B.
+
+99
+00:06:43.490 --> 00:06:48.283
+Worked example, from Fundamentals of Geotechnical Engineering, 3rd ed.
+
+100
+00:06:48.233 --> 00:06:56.477
+The inputs are: cohesion, 0 kilopascals; friction angle, 32 degrees; unit weight below
+
+101
+00:06:56.477 --> 00:07:05.008
+base, 9.69 kilonewtons per cubic metre; width, 1.2 metres; length, 1.2 metres; embedment,
+
+102
+00:07:05.008 --> 00:07:11.622
+1 metres; overburden at base, 12.84 kilopascals; factor of safety, 3.
+
+103
+00:07:12.840 --> 00:07:13.883
+Step 1.
+
+104
+00:07:13.833 --> 00:07:18.769
+Factors from Das FGE3 Tables 12.2-12.3.
+
+105
+00:07:18.769 --> 00:07:22.751
+ultimate comes out at 700.5 kilopascals.
+
+106
+00:07:22.751 --> 00:07:27.789
+allowable load B x L comes out at 336.2 kilonewtons.
+
+107
+00:07:29.010 --> 00:07:30.105
+Step 2.
+
+108
+00:07:30.055 --> 00:07:31.408
+qu, q all.
+
+109
+00:07:31.408 --> 00:07:35.944
+allowable comes out at 233.5 kilopascals.
+
+110
+00:07:37.170 --> 00:07:38.974
+Now compare with the source.
+
+111
+00:07:38.924 --> 00:07:44.839
+The source gives ultimate as 700.5; the engine gives 700.5.
+
+112
+00:07:44.839 --> 00:07:48.573
+The source gives allowable load B x
+
+113
+00:07:48.573 --> 00:07:52.094
+L as 336; the engine gives 336.2.
+
+114
+00:07:52.094 --> 00:07:57.094
+Every value agrees within the example's relative tolerance of 0.01.
+
+115
+00:07:57.094 --> 00:08:01.024
+You can repeat this in the calculator below the video with Load example.
+
+116
+00:08:02.270 --> 00:08:07.898
+To recap, this episode covered FE basics and geotechnical considerations; Elasticity
+
+117
+00:08:07.898 --> 00:08:13.726
+and invariants; Mohr-Coulomb and modified Cam clay; PLAXIS and open-source integration.
+
+118
+00:08:13.676 --> 00:08:16.111
+verification against hand methods.
+
+119
+00:08:16.111 --> 00:08:20.113
+Below the video you will find the lesson notes with their sources, every
+
+120
+00:08:20.113 --> 00:08:24.281
+equation, the calculators with their worked examples, the quiz and the lab.
+
+121
+00:08:24.281 --> 00:08:29.488
+Next episode: Episode 15: Difficult ground and foundation damage.
+

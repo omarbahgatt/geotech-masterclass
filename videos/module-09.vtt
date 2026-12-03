@@ -1,0 +1,482 @@
+WEBVTT
+
+1
+00:00:00.450 --> 00:00:02.983
+Welcome to episode 9 of the Geotechnical
+
+2
+00:00:02.983 --> 00:00:07.099
+Engineering Masterclass: Earth pressure and retaining structures.
+
+3
+00:00:07.049 --> 00:00:12.298
+In this episode we cover 8 lessons: At-rest, Rankine and Coulomb; Seismic earth
+
+4
+00:00:12.298 --> 00:00:17.878
+pressure; Gravity and cantilever walls; Sheet piles and braced cuts; Trial wedge and
+
+5
+00:00:17.878 --> 00:00:25.851
+surcharge pressures spreadsheet cross-checks; Soil nail walls; Mechanically stabilised earth walls; Cellular cofferdams.
+
+6
+00:00:27.060 --> 00:00:30.938
+Lesson 9.1: At-rest, Rankine and Coulomb.
+
+7
+00:00:30.888 --> 00:00:33.118
+At-rest, active, passive.
+
+8
+00:00:33.118 --> 00:00:35.940
+wall movement required to mobilise each state.
+
+9
+00:00:35.940 --> 00:00:41.636
+Rankine smooth wall, c prime-phi prime, surcharge, tension crack, water -.
+
+10
+00:00:41.636 --> 00:00:43.156
+Coulomb wedge -.
+
+11
+00:00:43.156 --> 00:00:44.948
+tables of coefficients.
+
+12
+00:00:44.948 --> 00:00:47.770
+curved failure surfaces for passive pressure.
+
+13
+00:00:47.770 --> 00:00:49.896
+Kerisel-Absi coefficients.
+
+14
+00:00:49.896 --> 00:00:53.814
+Seismic: Mononobe-Okabe with Seed-Whitman line of action.
+
+15
+00:00:53.814 --> 00:00:58.064
+Methods in this lesson: At-rest earth pressure coefficient K0
+
+16
+00:00:58.064 --> 00:01:02.105
+and force; Rankine active and passive pressure c prime-phi
+
+17
+00:01:02.105 --> 00:01:06.842
+prime soil, surcharge, tension crack; Coulomb active earth pressure.
+
+18
+00:01:08.070 --> 00:01:11.910
+At-rest earth pressure coefficient K0 and force.
+
+19
+00:01:11.860 --> 00:01:14.849
+Lateral earth pressure for walls that do not move.
+
+20
+00:01:14.849 --> 00:01:17.014
+The governing equations are on screen.
+
+21
+00:01:17.014 --> 00:01:19.605
+The procedure: Compute K0.
+
+22
+00:01:19.605 --> 00:01:21.473
+Force acts at H over 3.
+
+23
+00:01:21.473 --> 00:01:24.746
+Key assumption: Level ground, no wall movement.
+
+24
+00:01:25.970 --> 00:01:31.807
+Rankine active and passive pressure c prime-phi prime soil, surcharge, tension crack.
+
+25
+00:01:31.757 --> 00:01:35.700
+Rankine coefficients, pressure at base, crack depth and resultants
+
+26
+00:01:35.700 --> 00:01:38.806
+for a vertical smooth wall with horizontal backfill.
+
+27
+00:01:38.806 --> 00:01:40.971
+The governing equations are on screen.
+
+28
+00:01:40.971 --> 00:01:44.747
+The procedure: Ka, Kp. Pressure diagram.
+
+29
+00:01:44.747 --> 00:01:46.976
+Resultants with or without crack.
+
+30
+00:01:46.976 --> 00:01:52.414
+Key assumption: Smooth vertical wall, level backfill, dry homogeneous soil.
+
+31
+00:01:53.640 --> 00:01:55.585
+Coulomb active earth pressure.
+
+32
+00:01:55.535 --> 00:02:00.175
+Active thrust on a rough wall with inclined back and sloping granular backfill.
+
+33
+00:02:00.175 --> 00:02:02.339
+The governing equations are on screen.
+
+34
+00:02:02.339 --> 00:02:04.891
+The procedure: Ka from formula.
+
+35
+00:02:04.891 --> 00:02:08.615
+Pa. Key assumption: Granular backfill, planar wedge.
+
+36
+00:02:09.860 --> 00:02:13.107
+Lesson 9.2: Seismic earth pressure.
+
+37
+00:02:13.057 --> 00:02:18.764
+Methods in this lesson: Mononobe-Okabe seismic active thrust with Seed-Whitman line
+
+38
+00:02:18.764 --> 00:02:23.920
+of action; Mononobe-Okabe seismic passive thrust Coulomb-type, with kh, kv.
+
+39
+00:02:25.140 --> 00:02:29.508
+Mononobe-Okabe seismic active thrust with Seed-Whitman line of action.
+
+40
+00:02:29.458 --> 00:02:33.724
+Pseudo-static active thrust during earthquakes and its point of application.
+
+41
+00:02:33.724 --> 00:02:35.888
+The governing equations are on screen.
+
+42
+00:02:35.888 --> 00:02:37.796
+The procedure: psi.
+
+43
+00:02:37.796 --> 00:02:38.569
+Kae.
+
+44
+00:02:38.569 --> 00:02:40.360
+Static Pa and increment.
+
+45
+00:02:40.360 --> 00:02:41.610
+Line of action.
+
+46
+00:02:41.610 --> 00:02:45.463
+Key assumption: Dry cohesionless backfill, yielding wall.
+
+47
+00:02:46.690 --> 00:02:50.066
+Worked example, from Geotechnical Engineering Design.
+
+48
+00:02:50.016 --> 00:02:57.452
+The inputs are: phi degrees, 30 degrees; delta degrees, 20 degrees; theta degrees,
+
+49
+00:02:57.452 --> 00:03:04.525
+0 degrees; alpha degrees, 10 degrees; gamma, 18 kilonewtons per cubic metre; H
+
+50
+00:03:04.525 --> 00:03:12.142
+m, 5 metres; horizontal seismic coefficient, 0.2; vertical seismic coefficient, 0.1.
+
+51
+00:03:13.370 --> 00:03:14.413
+Step 1.
+
+52
+00:03:14.363 --> 00:03:15.201
+psi.
+
+53
+00:03:15.201 --> 00:03:18.500
+Kae comes out at 0.6099.
+
+54
+00:03:18.500 --> 00:03:23.629
+Pae kN per m comes out at 123.5 kilonewtons per metre.
+
+55
+00:03:24.860 --> 00:03:25.955
+Step 2.
+
+56
+00:03:25.905 --> 00:03:26.678
+Kae.
+
+57
+00:03:26.678 --> 00:03:31.485
+static Coulomb comes out at 76.51 kilonewtons per metre.
+
+58
+00:03:31.485 --> 00:03:36.562
+dPae kN per m comes out at 46.99 kilonewtons per metre.
+
+59
+00:03:37.790 --> 00:03:38.936
+Step 3.
+
+60
+00:03:38.886 --> 00:03:40.678
+Static Pa and increment.
+
+61
+00:03:40.678 --> 00:03:45.008
+height of resultant above base comes out at 2.174 metres.
+
+62
+00:03:46.210 --> 00:03:48.014
+Now compare with the source.
+
+63
+00:03:47.964 --> 00:03:54.716
+The source gives Kae as 0.609; the engine gives 0.6099.
+
+64
+00:03:54.716 --> 00:04:02.474
+The source gives Pae kN per m as 123.3; the engine gives 123.5.
+
+65
+00:04:02.474 --> 00:04:08.840
+The source gives static Coulomb as 76.5; the engine gives 76.51.
+
+66
+00:04:08.840 --> 00:04:15.373
+The source gives dPae kN per m as 46.8; the engine gives 46.99.
+
+67
+00:04:15.373 --> 00:04:18.929
+The source gives height of resultant above
+
+68
+00:04:18.929 --> 00:04:22.062
+base as 2.17; the engine gives 2.174.
+
+69
+00:04:22.062 --> 00:04:27.719
+Every value agrees within the example's relative tolerance of 0.005.
+
+70
+00:04:27.719 --> 00:04:31.649
+You can repeat this in the calculator below the video with Load example.
+
+71
+00:04:32.890 --> 00:04:38.018
+Mononobe-Okabe seismic passive thrust Coulomb-type, with kh, kv.
+
+72
+00:04:37.968 --> 00:04:41.113
+Pseudo-static passive resistance during earthquakes.
+
+73
+00:04:41.113 --> 00:04:43.278
+The governing equations are on screen.
+
+74
+00:04:43.278 --> 00:04:45.185
+The procedure: beta.
+
+75
+00:04:45.185 --> 00:04:46.950
+Kp and KPE.
+
+76
+00:04:46.950 --> 00:04:47.917
+Increment.
+
+77
+00:04:47.917 --> 00:04:50.842
+Key assumption: Dry cohesionless backfill.
+
+78
+00:04:52.060 --> 00:04:55.874
+Lesson 9.3: Gravity and cantilever walls.
+
+79
+00:04:55.824 --> 00:04:58.672
+Gravity, cantilever, counterfort walls.
+
+80
+00:04:58.672 --> 00:05:02.383
+stability against overturning, sliding, bearing.
+
+81
+00:05:02.383 --> 00:05:03.388
+drainage.
+
+82
+00:05:03.388 --> 00:05:09.561
+Methods in this lesson: Retaining wall stability: overturning, sliding, base pressure.
+
+83
+00:05:10.780 --> 00:05:15.406
+Retaining wall stability: overturning, sliding, base pressure.
+
+84
+00:05:15.356 --> 00:05:19.170
+External stability checks of gravity or cantilever walls.
+
+85
+00:05:19.170 --> 00:05:21.335
+The governing equations are on screen.
+
+86
+00:05:21.335 --> 00:05:24.209
+The procedure: Tabulate weights and arms.
+
+87
+00:05:24.209 --> 00:05:25.240
+Moments.
+
+88
+00:05:25.240 --> 00:05:27.186
+FS and base pressures.
+
+89
+00:05:27.186 --> 00:05:31.284
+check e less than B over 6 and q toe versus bearing capacity.
+
+90
+00:05:31.284 --> 00:05:34.853
+Key assumption: Rigid wall, linear base pressure.
+
+91
+00:05:36.100 --> 00:05:39.888
+Lesson 9.4: Sheet piles and braced cuts.
+
+92
+00:05:39.838 --> 00:05:44.791
+Methods in this lesson: Cantilever sheet pile wall in coarse-grained soil - simplified
+
+93
+00:05:44.791 --> 00:05:50.031
+embedment; Braced cut strut loads from Peck apparent pressure envelopes simple-beam method.
+
+94
+00:05:51.260 --> 00:05:56.375
+Lesson 9.5: Trial wedge and surcharge pressures spreadsheet cross-checks.
+
+95
+00:05:56.325 --> 00:06:01.445
+Methods in this lesson: Coulomb trial wedge graphical or force-polygon
+
+96
+00:06:01.445 --> 00:06:06.858
+active thrust, cohesionless backfill; Lateral pressure on rigid walls from
+
+97
+00:06:06.858 --> 00:06:11.905
+point, line and strip surcharges modified Boussinesq, NAVFAC DM-7.02.
+
+98
+00:06:13.120 --> 00:06:16.122
+Lesson 9.6: Soil nail walls.
+
+99
+00:06:16.072 --> 00:06:20.926
+Methods in this lesson: Soil nail wall preliminary design: normalised
+
+100
+00:06:20.926 --> 00:06:24.796
+pullout, nail length or force, sliding and basal heave.
+
+101
+00:06:26.000 --> 00:06:30.136
+Lesson 9.7: Mechanically stabilised earth walls.
+
+102
+00:06:30.086 --> 00:06:32.187
+Cantilever sheet piles -.
+
+103
+00:06:32.187 --> 00:06:34.532
+anchored sheet piles and Blum's method.
+
+104
+00:06:34.532 --> 00:06:36.053
+layered soil walls.
+
+105
+00:06:36.053 --> 00:06:40.421
+Braced cuts: Peck apparent pressure envelopes, strut loads -.
+
+106
+00:06:40.421 --> 00:06:42.805
+basal heave and stability of cuts.
+
+107
+00:06:42.805 --> 00:06:47.238
+Soil nail walls: drilled-and-grouted, driven and hollow-bar nails.
+
+108
+00:06:47.238 --> 00:06:52.586
+FHWA preliminary charts L over H, tmax-s against normalised bond mu
+
+109
+00:06:52.586 --> 00:06:58.334
+and c, correction factors, sliding of the reinforced block, basal heave.
+
+110
+00:06:58.334 --> 00:07:02.354
+Mechanically stabilised earth: geosynthetic walls -.
+
+111
+00:07:02.354 --> 00:07:04.712
+metal-strip reinforced earth -.
+
+112
+00:07:05.980 --> 00:07:09.214
+Lesson 9.8: Cellular cofferdams.
+
+113
+00:07:09.164 --> 00:07:12.754
+Methods in this lesson: Cellular cofferdam on rock:
+
+114
+00:07:12.754 --> 00:07:16.625
+sliding, overturning, cell shear and interlock tension.
+
+115
+00:07:17.860 --> 00:07:24.014
+To recap, this episode covered At-rest, Rankine and Coulomb; Seismic earth pressure; Gravity
+
+116
+00:07:24.014 --> 00:07:29.767
+and cantilever walls; Sheet piles and braced cuts; Trial wedge and surcharge pressures
+
+117
+00:07:29.767 --> 00:07:36.456
+spreadsheet cross-checks; Soil nail walls; Mechanically stabilised earth walls; Cellular cofferdams.
+
+118
+00:07:36.456 --> 00:07:40.458
+Below the video you will find the lesson notes with their sources, every
+
+119
+00:07:40.458 --> 00:07:44.627
+equation, the calculators with their worked examples, the quiz and the lab.
+
+120
+00:07:44.627 --> 00:07:48.273
+Next episode: Episode 10: Slope stability.
+

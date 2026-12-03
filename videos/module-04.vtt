@@ -1,0 +1,422 @@
+WEBVTT
+
+1
+00:00:00.450 --> 00:00:06.584
+Welcome to episode 4 of the Geotechnical Engineering Masterclass: Permeability and seepage.
+
+2
+00:00:06.534 --> 00:00:10.227
+In this episode we cover 4 lessons: Darcy and lab
+
+3
+00:00:10.227 --> 00:00:15.352
+tests; Empirical and layered k. pumping tests; Flow nets, anisotropy
+
+4
+00:00:15.352 --> 00:00:18.969
+and earth dams; Seepage force, heave and piping.
+
+5
+00:00:20.170 --> 00:00:23.765
+Lesson 4.1: Darcy and lab tests.
+
+6
+00:00:23.715 --> 00:00:30.751
+Bernoulli head, hydraulic gradient, Darcy velocity versus seepage velocity, laminar flow limits.
+
+7
+00:00:30.751 --> 00:00:32.607
+Laboratory tests -.
+
+8
+00:00:32.607 --> 00:00:34.836
+intrinsic permeability -.
+
+9
+00:00:34.836 --> 00:00:38.754
+empirical relations Hazen, void-ratio scaling -.
+
+10
+00:00:38.754 --> 00:00:40.442
+layered soils -.
+
+11
+00:00:40.442 --> 00:00:42.052
+field pumping tests.
+
+12
+00:00:42.052 --> 00:00:46.524
+Methods in this lesson: Constant-head permeability test; Falling-head
+
+13
+00:00:46.524 --> 00:00:50.996
+permeability test; Absolute permeability from hydraulic conductivity.
+
+14
+00:00:52.230 --> 00:00:54.433
+Constant-head permeability test.
+
+15
+00:00:54.383 --> 00:00:58.326
+Hydraulic conductivity of coarse soils from a constant-head test.
+
+16
+00:00:58.326 --> 00:01:00.491
+The governing equations are on screen.
+
+17
+00:01:00.491 --> 00:01:04.127
+The procedure: Measure Q in t at constant h.
+
+18
+00:01:04.127 --> 00:01:08.507
+k equals QL. Key assumption: Laminar flow, saturated.
+
+19
+00:01:09.750 --> 00:01:14.595
+Worked example, from Principles of Geotechnical Engineering, 7th ed.
+
+20
+00:01:14.545 --> 00:01:21.497
+The inputs are: volume collected, 350; specimen length, 30 centimetres;
+
+21
+00:01:21.497 --> 00:01:28.449
+area, 177; constant head difference, 50 centimetres; time, 300 seconds.
+
+22
+00:01:29.670 --> 00:01:30.713
+Step 1.
+
+23
+00:01:30.663 --> 00:01:34.233
+Measure Q in t at constant h. k cm
+
+24
+00:01:34.233 --> 00:01:39.168
+s comes out at 0.003955 centimetres per second.
+
+25
+00:01:40.370 --> 00:01:42.174
+Now compare with the source.
+
+26
+00:01:42.124 --> 00:01:51.428
+The source gives k cm s as 0.00395; the engine gives 0.003955.
+
+27
+00:01:51.428 --> 00:01:56.905
+Every value agrees within the example's relative tolerance of 0.003.
+
+28
+00:01:56.905 --> 00:02:00.835
+You can repeat this in the calculator below the video with Load example.
+
+29
+00:02:02.060 --> 00:02:04.302
+Falling-head permeability test.
+
+30
+00:02:04.252 --> 00:02:08.182
+Hydraulic conductivity of fine soils from a falling-head test.
+
+31
+00:02:08.182 --> 00:02:10.347
+The governing equations are on screen.
+
+32
+00:02:10.347 --> 00:02:13.865
+The procedure: Record heads at t1, t2.
+
+33
+00:02:13.865 --> 00:02:15.205
+Apply formula.
+
+34
+00:02:15.205 --> 00:02:18.131
+Key assumption: Saturated, laminar.
+
+35
+00:02:19.360 --> 00:02:22.852
+Absolute permeability from hydraulic conductivity.
+
+36
+00:02:22.802 --> 00:02:25.134
+Fluid-independent permeability K.
+
+37
+00:02:25.134 --> 00:02:27.299
+The governing equations are on screen.
+
+38
+00:02:27.299 --> 00:02:31.320
+The procedure: K equals k eta gamma w.
+
+39
+00:02:32.530 --> 00:02:37.091
+Lesson 4.2: Empirical and layered k. pumping tests.
+
+40
+00:02:37.041 --> 00:02:44.053
+Methods in this lesson: Empirical hydraulic conductivity: Hazen and void-ratio Kozeny-Carman type scaling;
+
+41
+00:02:44.053 --> 00:02:50.933
+Equivalent hydraulic conductivity of layered soil; Field hydraulic conductivity from pumping well tests.
+
+42
+00:02:52.160 --> 00:02:58.010
+Empirical hydraulic conductivity: Hazen and void-ratio Kozeny-Carman type scaling.
+
+43
+00:02:57.960 --> 00:03:01.781
+Estimate k from D10 or rescale a measured k to another
+
+44
+00:03:01.781 --> 00:03:05.460
+void ratio using k proportional to e cubed 1 plus e.
+
+45
+00:03:05.460 --> 00:03:07.625
+The governing equations are on screen.
+
+46
+00:03:07.625 --> 00:03:10.537
+The procedure: Hazen for clean sands.
+
+47
+00:03:10.537 --> 00:03:12.973
+Void-ratio scaling for same sand.
+
+48
+00:03:12.973 --> 00:03:15.756
+Key assumption: Clean uniform sands.
+
+49
+00:03:17.000 --> 00:03:20.324
+Equivalent hydraulic conductivity of layered soil.
+
+50
+00:03:20.274 --> 00:03:24.437
+Horizontal and vertical equivalent k for stratified deposits.
+
+51
+00:03:24.437 --> 00:03:26.602
+The governing equations are on screen.
+
+52
+00:03:26.602 --> 00:03:29.462
+The procedure: Weighted mean harmonic mean.
+
+53
+00:03:29.462 --> 00:03:32.078
+Key assumption: Isotropic layers.
+
+54
+00:03:33.290 --> 00:03:36.704
+Field hydraulic conductivity from pumping well tests.
+
+55
+00:03:36.654 --> 00:03:40.855
+Average k of an aquifer from steady pumping with two observation wells.
+
+56
+00:03:40.855 --> 00:03:43.020
+The governing equations are on screen.
+
+57
+00:03:43.020 --> 00:03:45.855
+The procedure: Measure steady drawdowns.
+
+58
+00:03:45.855 --> 00:03:47.904
+Apply Dupuit or Thiem form.
+
+59
+00:03:47.904 --> 00:03:52.144
+Key assumption: Steady radial flow, fully penetrating well.
+
+60
+00:03:53.370 --> 00:03:58.254
+Lesson 4.3: Flow nets, anisotropy and earth dams.
+
+61
+00:03:58.204 --> 00:04:04.801
+Laplace equation, flow nets, seepage under sheet piles and dams, anisotropic transformation.
+
+62
+00:04:04.801 --> 00:04:06.606
+Seepage through earth dams.
+
+63
+00:04:06.606 --> 00:04:09.002
+Uplift under hydraulic structures.
+
+64
+00:04:09.002 --> 00:04:10.948
+filter design criteria.
+
+65
+00:04:10.948 --> 00:04:15.179
+Methods in this lesson: Seepage from a flow net and piezometric
+
+66
+00:04:15.179 --> 00:04:20.149
+heads; L. Casagrande solution for seepage through a homogeneous earth dam.
+
+67
+00:04:21.400 --> 00:04:24.724
+Seepage from a flow net and piezometric heads.
+
+68
+00:04:24.674 --> 00:04:28.398
+Seepage rate, head per drop and gradient from a flow net.
+
+69
+00:04:28.398 --> 00:04:30.563
+The governing equations are on screen.
+
+70
+00:04:30.563 --> 00:04:32.780
+The procedure: Draw net.
+
+71
+00:04:32.780 --> 00:04:37.599
+Count Nf, Nd. Key assumption: Steady 2-D Laplace flow.
+
+72
+00:04:38.820 --> 00:04:43.665
+Worked example, from Principles of Geotechnical Engineering, 7th ed.
+
+73
+00:04:43.615 --> 00:04:48.068
+The inputs are: kx, 5 times ten to the power minus
+
+74
+00:04:48.068 --> 00:04:52.432
+5 metres per second; kz, 5 times ten to the power
+
+75
+00:04:52.432 --> 00:04:58.667
+minus 5 metres per second; upstream head, 5.6 metres; downstream head,
+
+76
+00:04:58.667 --> 00:05:04.812
+2.2 metres; number of flow channels, 2.38; number of potential drops,
+
+77
+00:05:04.812 --> 00:05:08.731
+6; drops passed at points of interest, 1, 5.
+
+78
+00:05:09.940 --> 00:05:10.983
+Step 1.
+
+79
+00:05:10.933 --> 00:05:12.054
+Draw net.
+
+80
+00:05:12.054 --> 00:05:15.055
+q comes out at 6.743 times ten to the
+
+81
+00:05:15.055 --> 00:05:18.949
+power minus 5 cubic metres per second per metre.
+
+82
+00:05:18.949 --> 00:05:23.459
+head loss per drop comes out at 0.5667 metres.
+
+83
+00:05:24.700 --> 00:05:25.795
+Step 2.
+
+84
+00:05:25.745 --> 00:05:30.114
+Count Nf, Nd. piezometric head after n
+
+85
+00:05:30.114 --> 00:05:34.598
+drops comes out at 5.033, 2.767 metres.
+
+86
+00:05:35.810 --> 00:05:37.614
+Now compare with the source.
+
+87
+00:05:37.564 --> 00:05:42.322
+The source gives q as 6.74 times ten to the power minus
+
+88
+00:05:42.322 --> 00:05:47.254
+5; the engine gives 6.743 times ten to the power minus 5.
+
+89
+00:05:47.254 --> 00:05:54.561
+The source gives head loss per drop as 0.567; the engine gives 0.5667.
+
+90
+00:05:54.561 --> 00:05:59.149
+The source gives piezometric head after n drops
+
+91
+00:05:59.149 --> 00:06:03.053
+as 5.033, 2.765, and so does the engine.
+
+92
+00:06:03.053 --> 00:06:08.530
+Every value agrees within the example's relative tolerance of 0.003.
+
+93
+00:06:08.530 --> 00:06:12.461
+You can repeat this in the calculator below the video with Load example.
+
+94
+00:06:13.700 --> 00:06:17.836
+Lesson 4.4: Seepage force, heave and piping.
+
+95
+00:06:17.786 --> 00:06:21.036
+Seepage force per unit volume igamma w, critical
+
+96
+00:06:21.036 --> 00:06:24.964
+hydraulic gradient, quick condition, Terzaghi heave check.
+
+97
+00:06:24.964 --> 00:06:29.031
+FE formulation for steady or transient seepage and coupled
+
+98
+00:06:29.031 --> 00:06:34.010
+consolidation, permeability models, unconfined flow - Potts chapter 10.
+
+99
+00:06:34.010 --> 00:06:37.598
+Methods in this lesson: Seepage force, critical gradient
+
+100
+00:06:37.598 --> 00:06:40.673
+and Terzaghi heave FS downstream of sheet piles.
+
+101
+00:06:41.900 --> 00:06:47.563
+To recap, this episode covered Darcy and lab tests; Empirical and layered k.
+
+102
+00:06:47.563 --> 00:06:53.897
+pumping tests; Flow nets, anisotropy and earth dams; Seepage force, heave and piping.
+
+103
+00:06:53.847 --> 00:06:57.849
+Below the video you will find the lesson notes with their sources, every
+
+104
+00:06:57.849 --> 00:07:02.017
+equation, the calculators with their worked examples, the quiz and the lab.
+
+105
+00:07:02.017 --> 00:07:06.257
+Next episode: Episode 5: Consolidation and settlement.
+

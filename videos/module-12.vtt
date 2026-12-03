@@ -1,0 +1,534 @@
+WEBVTT
+
+1
+00:00:00.450 --> 00:00:03.821
+Welcome to episode 12 of the Geotechnical Engineering
+
+2
+00:00:03.821 --> 00:00:07.447
+Masterclass: Rock mechanics and rock mass classification.
+
+3
+00:00:07.397 --> 00:00:11.798
+In this episode we cover 10 lessons: Intact strength and point
+
+4
+00:00:11.798 --> 00:00:16.909
+load; RMR and Q; Hoek-Brown; Discontinuity shear strength; Rock slopes -
+
+5
+00:00:16.909 --> 00:00:22.020
+plane failure; Tunnels in weak rock; Tunnel strain with support pressure
+
+6
+00:00:22.020 --> 00:00:27.344
+and support capacities; Rock wedges and their support; Rockbolts and cables
+
+7
+00:00:27.344 --> 00:00:32.668
+- grout properties; Rockfall hazard: RHRS, risk event trees, impact energy.
+
+8
+00:00:33.880 --> 00:00:37.630
+Lesson 12.1: Intact strength and point load.
+
+9
+00:00:37.580 --> 00:00:40.363
+Rock classification: Look chapter 3.
+
+10
+00:00:40.363 --> 00:00:42.554
+Charles section 3.8.
+
+11
+00:00:42.554 --> 00:00:45.170
+Murthy chapter 2 rock classification.
+
+12
+00:00:45.170 --> 00:00:48.572
+Intact strength from field tests and point load index.
+
+13
+00:00:48.572 --> 00:00:51.226
+UCS or Is50 multipliers.
+
+14
+00:00:51.226 --> 00:00:53.610
+Rock properties: Look chapter 9.
+
+15
+00:00:53.610 --> 00:00:55.427
+Recovery and RQD.
+
+16
+00:00:55.427 --> 00:01:00.324
+Methods in this lesson: UCS from point load index Is with size correction.
+
+17
+00:01:01.570 --> 00:01:05.152
+UCS from point load index Is with size correction.
+
+18
+00:01:05.102 --> 00:01:08.504
+Estimate intact rock UCS from point load testing.
+
+19
+00:01:08.504 --> 00:01:10.411
+classify field strength.
+
+20
+00:01:10.411 --> 00:01:12.576
+The governing equations are on screen.
+
+21
+00:01:12.576 --> 00:01:19.032
+The procedure: Correct to 50 mm. Multiply by k site-specific calibration recommended.
+
+22
+00:01:19.032 --> 00:01:22.074
+Key assumption: Multiplier varies widely.
+
+23
+00:01:22.074 --> 00:01:24.870
+Look Table 6.5 for weak rocks.
+
+24
+00:01:26.120 --> 00:01:35.810
+Lesson 12.2: RMR and Q. RMR: strength, RQD, spacing, condition, groundwater, orientation.
+
+25
+00:01:35.760 --> 00:01:39.420
+classes, stand-up time, mass c and phi.
+
+26
+00:01:39.420 --> 00:01:41.250
+tunnel support guidelines.
+
+27
+00:01:41.250 --> 00:01:47.049
+Q-system: RQD over Jn, Jr over Ja, Jw over SRF.
+
+28
+00:01:47.049 --> 00:01:55.258
+equivalent dimension, support, Vp, Lugeon, advance rate, cost, CC and FC strength components.
+
+29
+00:01:55.258 --> 00:01:57.603
+GSI and Hoek-Brown criterion.
+
+30
+00:01:57.603 --> 00:02:02.722
+Methods in this lesson: Rock Mass Rating RMR with class and strength
+
+31
+00:02:02.722 --> 00:02:08.518
+ranges; Barton Q-system rock mass quality, Qc, CC and FC strength components.
+
+32
+00:02:09.750 --> 00:02:13.358
+Rock Mass Rating RMR with class and strength ranges.
+
+33
+00:02:13.308 --> 00:02:18.114
+Classify rock mass and estimate stand-up time, mass cohesion and friction.
+
+34
+00:02:18.114 --> 00:02:20.279
+The governing equations are on screen.
+
+35
+00:02:20.279 --> 00:02:23.514
+The procedure: Rate each parameter from tables.
+
+36
+00:02:23.514 --> 00:02:25.821
+Sum, adjust for orientation.
+
+37
+00:02:25.821 --> 00:02:27.457
+Class and properties.
+
+38
+00:02:27.457 --> 00:02:32.017
+Key assumption: Tables per Bieniawski as reproduced by
+
+39
+00:02:32.017 --> 00:02:35.395
+Look Look prints 10 for UCS 100-250 MPa.
+
+40
+00:02:35.395 --> 00:02:41.697
+the original Bieniawski 1989 chart gives 12 minus supplementary, not from sources.
+
+41
+00:02:42.960 --> 00:02:48.694
+Barton Q-system rock mass quality, Qc, CC and FC strength components.
+
+42
+00:02:48.644 --> 00:02:52.832
+Rock mass quality for tunnel support, and Barton's strength components.
+
+43
+00:02:52.832 --> 00:02:54.997
+The governing equations are on screen.
+
+44
+00:02:54.997 --> 00:02:57.549
+The procedure: Rate each parameter.
+
+45
+00:02:57.549 --> 00:02:59.211
+Q and description.
+
+46
+00:02:59.211 --> 00:03:01.556
+Support from De versus Q chart.
+
+47
+00:03:01.556 --> 00:03:09.618
+Key assumption: Description sub-bands 1-4 poor, 4-10 fair, 10-40 good, 40-100 very good,
+
+48
+00:03:09.618 --> 00:03:17.497
+100-400 extremely good, greater than 400 exceptionally good follow Barton et al. 1974.
+
+49
+00:03:17.497 --> 00:03:19.391
+Look groups them by decade.
+
+50
+00:03:20.640 --> 00:03:23.281
+Lesson 12.3: Hoek-Brown.
+
+51
+00:03:23.231 --> 00:03:30.012
+Methods in this lesson: Generalised Hoek-Brown failure criterion; Generalised Hoek-Brown parameters
+
+52
+00:03:30.012 --> 00:03:35.834
+from GSI, mi, D. rock-mass strength, equivalent Mohr-Coulomb and deformation modulus.
+
+53
+00:03:37.050 --> 00:03:39.794
+Generalised Hoek-Brown failure criterion.
+
+54
+00:03:39.744 --> 00:03:43.894
+Rock mass major principal stress at failure for a given confinement.
+
+55
+00:03:43.894 --> 00:03:46.059
+The governing equations are on screen.
+
+56
+00:03:46.059 --> 00:03:48.688
+The procedure: Apply criterion.
+
+57
+00:03:48.688 --> 00:03:51.536
+Key assumption: Isotropic rock mass.
+
+58
+00:03:52.770 --> 00:03:56.379
+Generalised Hoek-Brown parameters from GSI, mi, D.
+
+59
+00:03:56.379 --> 00:04:01.288
+rock-mass strength, equivalent Mohr-Coulomb and deformation modulus.
+
+60
+00:04:01.238 --> 00:04:06.392
+Rock mass strength and stiffness input for slope, tunnel and foundation analyses.
+
+61
+00:04:06.392 --> 00:04:08.557
+The governing equations are on screen.
+
+62
+00:04:08.557 --> 00:04:12.513
+The procedure: GSI, mi, D from charts.
+
+63
+00:04:12.513 --> 00:04:13.699
+Parameters.
+
+64
+00:04:13.699 --> 00:04:16.044
+sigma3max for application.
+
+65
+00:04:16.044 --> 00:04:18.467
+Equivalent phi prime, c prime.
+
+66
+00:04:18.467 --> 00:04:21.315
+Key assumption: Isotropic rock mass.
+
+67
+00:04:22.550 --> 00:04:26.235
+Lesson 12.4: Discontinuity shear strength.
+
+68
+00:04:26.185 --> 00:04:29.479
+Methods in this lesson: Barton-Bandis joint shear strength
+
+69
+00:04:29.479 --> 00:04:33.170
+with scale corrections and instantaneous friction angle cohesion.
+
+70
+00:04:34.380 --> 00:04:39.972
+Barton-Bandis joint shear strength with scale corrections and instantaneous friction angle cohesion.
+
+71
+00:04:39.922 --> 00:04:42.964
+Non-linear shear strength of rough rock joints and
+
+72
+00:04:42.964 --> 00:04:46.675
+equivalent Mohr-Coulomb parameters at a design normal stress.
+
+73
+00:04:46.675 --> 00:04:48.840
+The governing equations are on screen.
+
+74
+00:04:48.840 --> 00:04:54.471
+The procedure: JRC from profiles or Fig 6, JCS from Schmidt hammer.
+
+75
+00:04:54.471 --> 00:04:55.992
+Scale corrections.
+
+76
+00:04:55.992 --> 00:05:00.980
+Shear strength and instantaneous phi, c at the average sigma n. Key
+
+77
+00:05:00.980 --> 00:05:05.223
+assumption: Valid for sigma n min at most sigma n at most
+
+78
+00:05:05.223 --> 00:05:08.350
+JCS phi r plus JRC log at most 70 degrees.
+
+79
+00:05:09.580 --> 00:05:12.556
+Worked example, from Practical Rock Engineering.
+
+80
+00:05:12.506 --> 00:05:20.428
+The inputs are: effective normal stress, 0.36 megapascals; residual friction
+
+81
+00:05:20.428 --> 00:05:27.725
+angle, 29 degrees; lab-scale JRC, 16.9; lab-scale JCS, 96 megapascals.
+
+82
+00:05:28.940 --> 00:05:29.983
+Step 1.
+
+83
+00:05:29.933 --> 00:05:34.457
+JRC from profiles or Fig 6, JCS from Schmidt hammer.
+
+84
+00:05:34.457 --> 00:05:40.036
+sigma n min MPa comes out at 0.3599 megapascals.
+
+85
+00:05:40.036 --> 00:05:44.482
+tau MPa comes out at 0.989 megapascals.
+
+86
+00:05:45.710 --> 00:05:46.805
+Step 2.
+
+87
+00:05:46.755 --> 00:05:48.275
+Scale corrections.
+
+88
+00:05:48.275 --> 00:05:51.884
+phi i degrees comes out at 58.82 degrees.
+
+89
+00:05:51.884 --> 00:05:56.742
+c i MPa comes out at 0.3942 megapascals.
+
+90
+00:05:57.970 --> 00:05:59.116
+Step 3.
+
+91
+00:05:59.066 --> 00:06:02.522
+Shear strength and instantaneous phi, c at the
+
+92
+00:06:02.522 --> 00:06:05.677
+average sigma n. scaled comes out at 16.9.
+
+93
+00:06:05.677 --> 00:06:08.731
+scaled comes out at 96 megapascals.
+
+94
+00:06:09.940 --> 00:06:11.744
+Now compare with the source.
+
+95
+00:06:11.694 --> 00:06:19.168
+The source gives sigma n min MPa as 0.36; the engine gives 0.3599.
+
+96
+00:06:19.168 --> 00:06:25.547
+The source gives tau MPa as 0.989; the engine gives 0.989.
+
+97
+00:06:25.547 --> 00:06:31.719
+The source gives phi i degrees as 58.82; the engine gives 58.82.
+
+98
+00:06:31.719 --> 00:06:38.820
+The source gives c i MPa as 0.394; the engine gives 0.3942.
+
+99
+00:06:38.820 --> 00:06:43.820
+Every value agrees within the example's relative tolerance of 0.01.
+
+100
+00:06:43.820 --> 00:06:47.750
+You can repeat this in the calculator below the video with Load example.
+
+101
+00:06:48.980 --> 00:06:52.910
+Lesson 12.5: Rock slopes - plane failure.
+
+102
+00:06:52.860 --> 00:06:56.170
+Methods in this lesson: Rock slope plane failure with
+
+103
+00:06:56.170 --> 00:07:00.167
+or without water-filled tension crack, seismic and anchor force.
+
+104
+00:07:01.380 --> 00:07:04.588
+Lesson 12.6: Tunnels in weak rock.
+
+105
+00:07:04.538 --> 00:07:07.594
+Methods in this lesson: Circular tunnel in weak
+
+106
+00:07:07.594 --> 00:07:10.389
+rock: plastic zone radius and wall closure.
+
+107
+00:07:11.600 --> 00:07:16.947
+Lesson 12.7: Tunnel strain with support pressure and support capacities.
+
+108
+00:07:16.897 --> 00:07:20.852
+Methods in this lesson: Tunnel strain and plastic zone in weak rock
+
+109
+00:07:20.852 --> 00:07:25.751
+with internal support pressure; Maximum support pressure of tunnel support systems.
+
+110
+00:07:26.980 --> 00:07:30.485
+Lesson 12.8: Rock wedges and their support.
+
+111
+00:07:30.435 --> 00:07:32.033
+Look chapter 22.
+
+112
+00:07:32.033 --> 00:07:34.932
+GEC6 Appendix B Example 5.
+
+113
+00:07:34.932 --> 00:07:40.645
+Methods in this lesson: Rock wedge: line of intersection of two discontinuities, kinematic
+
+114
+00:07:40.645 --> 00:07:45.659
+test and friction-only factor of safety; Roof wedge support: number of bolts or
+
+115
+00:07:45.659 --> 00:07:50.293
+cables for a target factor of safety and shotcrete punching contribution.
+
+116
+00:07:51.500 --> 00:07:56.190
+Lesson 12.9: Rockbolts and cables - grout properties.
+
+117
+00:07:56.140 --> 00:08:00.050
+Methods in this lesson: Cement grout strength for grouted cables
+
+118
+00:08:00.050 --> 00:08:04.143
+or rockbolts versus water or cement ratio with Hoek-Brown envelope.
+
+119
+00:08:05.370 --> 00:08:12.187
+Lesson 12.10: Rockfall hazard: RHRS, risk event trees, impact energy.
+
+120
+00:08:12.137 --> 00:08:16.972
+Generalised Hoek-Brown with disturbance factor D, rock-mass strength, equivalent
+
+121
+00:08:16.972 --> 00:08:20.719
+Mohr-Coulomb for tunnels or slopes, Hoek-Diederichs modulus -.
+
+122
+00:08:20.719 --> 00:08:26.131
+GSI charts: Hoek PRE PDF page about 200-203.
+
+123
+00:08:26.131 --> 00:08:31.752
+Shear strength of discontinuities: Barton-Bandis JRC-JCS criterion, scale
+
+124
+00:08:31.752 --> 00:08:35.448
+effects, instantaneous c and phi, filled joints.
+
+125
+00:08:35.448 --> 00:08:39.494
+Rock slopes: structurally controlled failure, plane failure
+
+126
+00:08:39.494 --> 00:08:42.923
+with tension crack, water, earthquake and anchors.
+
+127
+00:08:42.923 --> 00:08:46.544
+probabilistic analysis of the Sau Mau Ping slope -.
+
+128
+00:08:47.770 --> 00:08:52.647
+To recap, this episode covered Intact strength and point load; RMR and Q;
+
+129
+00:08:52.647 --> 00:08:58.793
+Hoek-Brown; Discontinuity shear strength; Rock slopes - plane failure; Tunnels in weak rock;
+
+130
+00:08:58.793 --> 00:09:04.806
+Tunnel strain with support pressure and support capacities; Rock wedges and their support.
+
+131
+00:09:04.756 --> 00:09:08.758
+Below the video you will find the lesson notes with their sources, every
+
+132
+00:09:08.758 --> 00:09:12.926
+equation, the calculators with their worked examples, the quiz and the lab.
+
+133
+00:09:12.926 --> 00:09:17.359
+Next episode: Episode 13: Earthquake geotechnics.
+
